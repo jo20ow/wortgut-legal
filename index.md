@@ -5,25 +5,24 @@ title: Wortgut
 
 # Wortgut
 
-**Gehobener deutscher Wortschatz, kuratiert.**
+**Drück aus, was du wirklich meinst.**
 
-Wortgut ist eine iOS-App zum Erlernen anspruchsvoller deutscher Wörter — von „Aperçu" bis „Zäsur". 1.149 sorgfältig ausgewählte Begriffe auf C1- und C2-Niveau, mit präzisen Definitionen, Beispielsätzen und Übungen in drei Modi.
+Wortgut ist für deutsche Muttersprachler — kein Sprachkurs. Es macht deinen Wortschatz *größer und schärfer*: neue treffende Wörter, und die Grenze zum Nachbarwort, damit du genau das sagst, was du meinst.
 
-## Funktionen
+[**Im App Store laden**](https://apps.apple.com/app/id6763940052) · Für Android bald verfügbar
 
-- **1.149 Wörter** in drei Niveaus: Zugänglich, Gehoben, Distinktiv
-- **Drei Übungsmodi:** Wort-zu-Definition, Definition-zu-Wort, Synonyme
-- **Spaced Repetition** mit dem bewährten SM-2-Algorithmus
-- **Wort des Tages** mit kulturell reichen Begriffen wie *Sisyphusarbeit* oder *Weltschmerz*
-- **Editorial-Design** für ruhiges, fokussiertes Lernen
+## Zwei Dinge, die Wortgut kann
 
-## Wortgut Plus
+**Erweitern.** Gehobene Wörter, die du noch nicht aktiv nutzt — von „Aperçu" bis „Zäsur". Jeden Tag ein paar, verankert statt nachgeschlagen.
 
-- Zugriff auf alle 1.149 Wörter
-- Schwierigkeitsfilter
-- Detaillierte Lernhistorie pro Wort
-- 30-Tage-Heatmap
-- Regelmäßig neue Wörter
+**Treffen.** „Stichhaltig", „plausibel", „zwingend" — vier passen grammatisch, nur eines trifft die Nuance. Wortgut ordnet den Wortschatz nach genau diesen **Unterscheidungen** und sagt dir bei jedem Wort, wann es greift.
+
+## Ehrlich gezählt
+
+- **543 Unterscheidungen** — Wortfelder, jedes lehrt eine echte Grenze
+- **1.183 Wörter, die du wirklich brauchst** — nicht aufgebläht
+- Kein XP, keine Ligen — Präzision statt Punkte
+- Fünf Items pro Tag gratis, die ganze Bibliothek offen
 
 ## Rechtliches
 
