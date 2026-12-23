@@ -15,14 +15,23 @@ Wortgut ist für deutsche Muttersprachler — kein Sprachkurs. Es macht deinen W
 
 **Erweitern.** Gehobene Wörter, die du noch nicht aktiv nutzt — von „Aperçu" bis „Zäsur". Jeden Tag ein paar, verankert statt nachgeschlagen.
 
-**Treffen.** „Stichhaltig", „plausibel", „zwingend" — vier passen grammatisch, nur eines trifft die Nuance. Wortgut ordnet den Wortschatz nach genau diesen **Unterscheidungen** und sagt dir bei jedem Wort, wann es greift.
+**Treffen.** „Plausibel“, „schlüssig“, „stichhaltig“, „triftig“: Vier passen grammatisch, nur eines trifft die Nuance. Wortgut ordnet den Wortschatz nach genau diesen **Unterscheidungen** und sagt dir bei jedem Wort, wann es greift.
 
 ## Ehrlich gezählt
 
 - **543 Unterscheidungen** — Wortfelder, jedes lehrt eine echte Grenze
 - **1.183 Wörter, die du wirklich brauchst** — nicht aufgebläht
 - Kein XP, keine Ligen — Präzision statt Punkte
-- Fünf Items pro Tag gratis, die ganze Bibliothek offen
+- Jeden Tag fünf neue Wörter und fünf Übungen gratis, die ganze Bibliothek offen
+
+## Probier es gleich aus
+
+Zu 30 ähnlichen Wörtern findest du hier die kurze Antwort, Beispiele und eine kleine Übung:
+
+- [Anscheinend oder scheinbar?](/unterschied/anscheinend-scheinbar/)
+- [Kohärent, konsistent oder stringent?](/unterschied/kohaerent-konsistent-stringent/)
+- [Ironisch, sarkastisch oder zynisch?](/unterschied/ironisch-sarkastisch-zynisch/)
+- [Alle Wortunterschiede](/unterschied/)
 
 ## Rechtliches
 

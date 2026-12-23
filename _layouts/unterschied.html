@@ -1,0 +1,61 @@
+---
+layout: default
+---
+<article class="u">
+  <p class="pfad"><a href="/unterschied/">Wortunterschiede</a></p>
+  <h1>{{ page.h1 }}</h1>
+  <p class="kurz">{{ page.kurz }}</p>
+
+  <div class="woerter n{{ page.woerter | size }}">
+  {% for w in page.woerter %}
+    <section>
+      <h2>{{ w.wort }}</h2>
+      <p class="kern">{{ w.kern }}</p>
+      <p>{{ w.text }}</p>
+      <p class="beispiel">{{ w.beispiel }}</p>
+    </section>
+  {% endfor %}
+  </div>
+
+  <h2>So merkst du es dir</h2>
+  <p class="merk">{{ page.merk }}</p>
+
+  <h2>Probier es aus</h2>
+  <ol class="aufgaben">
+  {% for a in page.aufgaben %}
+    <li data-antwort="{{ a.antwort | escape }}">
+      <p class="satz">{{ a.satz | replace: "___", '<span class="luecke">…</span>' }}</p>
+      <div class="wahl" hidden>{% for o in a.optionen %}<button type="button">{{ o }}</button>{% endfor %}</div>
+      <p class="urteil" role="status"></p>
+      <details><summary>Lösung zeigen</summary><p><b>{{ a.antwort }}.</b> {{ a.warum }}</p></details>
+    </li>
+  {% endfor %}
+  </ol>
+
+  <h2>Wo es knifflig wird</h2>
+  <div class="knifflig">{{ content }}</div>
+
+  {% include app.html %}
+
+  <h2>Verwandte Unterschiede</h2>
+  <ul class="liste">
+  {% for v in page.verwandt %}{% for s in site.unterschied %}{% if s.slug == v %}
+    <li><a href="{{ s.url }}">{{ s.h1 }}</a></li>
+  {% endif %}{% endfor %}{% endfor %}
+  </ul>
+</article>
+<script>
+for (const li of document.querySelectorAll('.aufgaben li')) {
+  const wahl = li.querySelector('.wahl'), loesung = li.querySelector('details');
+  const luecke = li.querySelector('.luecke'), urteil = li.querySelector('.urteil');
+  wahl.hidden = false; loesung.hidden = true;
+  wahl.addEventListener('click', e => {
+    const b = e.target.closest('button'); if (!b || b.disabled) return;
+    const richtig = b.textContent === li.dataset.antwort;
+    for (const x of wahl.children) { x.disabled = true; if (x.textContent === li.dataset.antwort) x.className = 'ja'; }
+    if (!richtig) b.className = 'nein';
+    luecke.textContent = li.dataset.antwort; luecke.classList.add('voll');
+    urteil.textContent = (richtig ? 'Richtig. ' : 'Hier passt „' + li.dataset.antwort + '“. ') + loesung.querySelector('p').lastChild.textContent.trim();
+  });
+}
+</script>

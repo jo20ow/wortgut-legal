@@ -2,4 +2,22 @@ title: Wortgut
 description: Drück aus, was du wirklich meinst.
 url: "https://wortgut.app"
 lang: de
-theme: jekyll-theme-cayman
+app_id: "6763940052"
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+collections:
+  unterschied:
+    output: true
+    permalink: /unterschied/:name/
+
+defaults:
+  - scope:
+      type: unterschied
+    values:
+      layout: unterschied
+
+exclude:
+  - README.md

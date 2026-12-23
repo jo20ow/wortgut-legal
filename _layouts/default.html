@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="apple-itunes-app" content="app-id={{ site.app_id }}">
+{% seo %}
+<link rel="stylesheet" href="{{ '/assets/stil.css' | relative_url }}">
+</head>
+<body>
+<a class="sprung" href="#inhalt">Zum Inhalt</a>
+<header class="kopf">
+  <a class="marke" href="/">Wortgut</a>
+  <nav aria-label="Hauptmenü">
+    <a href="/unterschied/">Wortunterschiede</a>
+    <a href="https://apps.apple.com/de/app/id{{ site.app_id }}">App laden</a>
+  </nav>
+</header>
+<main id="inhalt">
+{{ content }}
+</main>
+<footer class="fuss">
+  <a href="/unterschied/">Wortunterschiede</a>
+  <a href="/privacy/">Datenschutz</a>
+  <a href="/terms/">Nutzungsbedingungen</a>
+  <a href="/support/">Support</a>
+</footer>
+</body>
+</html>
