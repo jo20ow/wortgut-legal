@@ -1,0 +1,75 @@
+---
+layout: default
+title: "Wortschatz-Test Deutsch: Welches Wort trifft?"
+description: "Kostenloser Wortschatz-Test für Muttersprachler: 12 Sätze, mehrere Wörter passen, eines trifft. Mit Erklärung zu jeder Antwort, ohne Anmeldung."
+permalink: /test/
+---
+<div class="t" id="test">
+  <section data-teil="start">
+    <h1>Welches Wort trifft?</h1>
+    <p class="kurz">Zwölf Sätze. Oft passen mehrere Wörter, aber nur eines trifft genau. Der Wortschatz-Test für alle, die Deutsch schon können.</p>
+    <p class="fordert" hidden></p>
+    <button type="button" class="los" hidden>Test starten</button>
+    <p class="leise">Etwa vier Minuten, ohne Anmeldung. Nach jeder Antwort erfährst du, warum.</p>
+    <noscript>
+      <p>Der Test braucht JavaScript. Hier sind ein paar Aufgaben ohne:</p>
+      <ol class="aufgaben">
+      {% for a in site.data.test %}{% assign rest = forloop.index0 | modulo: 21 %}{% if rest == 4 %}
+        <li>
+          <p class="satz">{{ a.satz | replace: "___", '<span class="luecke">…</span>' }}</p>
+          <p>{% for w in a.woerter %}{{ w.wort }}{% unless forloop.last %} · {% endunless %}{% endfor %}</p>
+          <details><summary>Lösung zeigen</summary>{% for w in a.woerter %}{% if w.wort == a.antwort %}<p><b>{{ w.wort }}.</b> {{ w.regel }}</p>{% endif %}{% endfor %}</details>
+        </li>
+      {% endif %}{% endfor %}
+      </ol>
+    </noscript>
+  </section>
+
+  <section data-teil="frage" hidden>
+    <h2 class="nr" tabindex="-1"></h2>
+    <div class="balken" aria-hidden="true"><i></i></div>
+    <p class="satz gross"></p>
+    <div class="wahl" role="group" aria-label="Antworten"></div>
+    <div class="antwort" role="status"></div>
+    <button type="button" class="los weiter" hidden>Weiter</button>
+  </section>
+
+  <section data-teil="ende" hidden>
+    <h2 class="punkte" tabindex="-1"></h2>
+    <p class="kurz fazit"></p>
+    <p class="reihe" aria-hidden="true"></p>
+    <div class="tun">
+      <button type="button" class="los teilen">Test weiterschicken</button>
+      <button type="button" class="zweit neu">Zwölf andere Fragen</button>
+    </div>
+    <p class="leise geteilt" role="status">Wer deinen Link öffnet, bekommt dieselben zwölf Fragen.</p>
+    <aside class="app fuer-iphone">
+      <p class="app-satz">In der App Wortgut übst du solche Unterschiede jeden Tag ein paar Minuten.</p>
+      <p>543 Unterscheidungen, jeden Tag fünf neue Wörter und fünf Übungen gratis. Ohne Konto und ohne Werbung.</p>
+      <a class="knopf" href="{% include applink.html ct="web-test" %}">Im App Store laden</a>
+      <p class="klein">Für iPhone. Android? <a href="mailto:support@wortgut.app?subject=Android-Test">Wir suchen Testpersonen.</a></p>
+    </aside>
+    <aside class="app fuer-android" hidden>
+      <p class="app-satz">Wortgut gibt es bisher nur fürs iPhone. Für Android suchen wir zwölf Testpersonen.</p>
+      <p>Schreib uns eine kurze Mail, am besten von der Adresse deines Google-Kontos. Wir melden uns, wenn der Test beginnt. Einen Termin gibt es noch nicht.</p>
+      <a class="knopf" href="mailto:support@wortgut.app?subject=Android-Test">Für den Android-Test melden</a>
+    </aside>
+    <div class="daneben" hidden>
+      <h2>Hier lag das Nachbarwort näher</h2>
+      <ul class="fehler"></ul>
+    </div>
+  </section>
+</div>
+
+<section class="ueber">
+  <h2>Was der Test misst</h2>
+  <p>Er fragt nicht, ob du ein Wort kennst, sondern ob du es vom Nachbarwort unterscheidest. „Dilemma“, „Zwickmühle“ und „Bredouille“ hat jeder schon gehört. Welches davon in einen bestimmten Satz gehört, ist die eigentliche Frage.</p>
+  <h2>Gut zu wissen</h2>
+  <p><b>Gibt es eine Note?</b> Nein. Du siehst, wie oft du getroffen hast, und zu jedem Satz den Grund. Einen Vergleich mit anderen gibt es nicht, weil wir keine Ergebnisse sammeln.</p>
+  <p><b>Wird etwas gespeichert?</b> Nein. Der Test läuft nur in deinem Browser. Im Link zum Weiterschicken stehen die Nummer des Tests und deine Punktzahl, sonst nichts.</p>
+  <p><b>Woher kommen die Aufgaben?</b> Aus der App Wortgut. Der Test zieht jedes Mal zwölf aus {{ site.data.test | size }} Sätzen, von leicht bis schwer.</p>
+  <p><b>Du willst einzelne Wörter nachlesen?</b> Dann hilft die Übersicht der <a href="/unterschied/">Wortunterschiede</a>.</p>
+</section>
+
+<script type="application/json" id="aufgaben">{{ site.data.test | jsonify | replace: "</", "<\/" }}</script>
+<script src="/assets/test.js"></script>

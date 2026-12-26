@@ -1,0 +1,3318 @@
+[
+ {
+  "id": 307,
+  "feld": 15,
+  "stufe": 1,
+  "satz": "Der Rektor führte ___: Anweisungen wurden verlesen, nicht begründet, und Nachfragen galten als Illoyalität.",
+  "antwort": "autoritär",
+  "frage": "Woran misst sie sich — an Widerspruch, Alleingang, Willkür oder Leid?",
+  "woerter": [
+   {
+    "wort": "autoritär",
+    "regel": "Kriterium ist der Umgang mit Widerspruch: Gehorsam wird verlangt, Widerrede ist unerwünscht. Über Willkür sagt das Wort nichts."
+   },
+   {
+    "wort": "autokratisch",
+    "regel": "Kriterium ist die Zahl der Entscheider: Er entscheidet allein, kein Gremium wird gefragt – sachlich richtig liegen kann er dabei trotzdem."
+   },
+   {
+    "wort": "despotisch",
+    "regel": "Kriterium ist die Bindung: Keine Regel bindet ihn mehr, die Laune entscheidet – Willkür ist der Kern."
+   },
+   {
+    "wort": "tyrannisch",
+    "regel": "Das moralische Urteil ist gefällt: Die Herrschaft quält. Als einziges der vier auch im Privaten brauchbar – der tyrannische Vater."
+   }
+  ]
+ },
+ {
+  "id": 1650,
+  "feld": 16,
+  "stufe": 1,
+  "satz": "Die Garantie war seit vier Wochen abgelaufen; der Händler blieb ___ und tauschte das Gerät kostenlos um.",
+  "antwort": "kulant",
+  "frage": "Worin besteht das Entgegenkommen — im Mitmachen, in der Sache, im Ton oder in der Gabe?",
+  "woerter": [
+   {
+    "wort": "kooperativ",
+    "regel": "Er blockiert nicht: Er liefert, erscheint, gibt Auskunft. Über Zugeständnisse in der Sache ist nichts gesagt — der Zeuge ist kooperativ, nicht kompromissbereit."
+   },
+   {
+    "wort": "kompromissbereit",
+    "regel": "Er gibt in der Sache etwas her: Ein Teil der eigenen Forderung fällt, damit eine Einigung zustande kommt. Ohne Streitpunkt kein Kompromiss."
+   },
+   {
+    "wort": "konziliant",
+    "regel": "Nur der Ton gibt nach: verbindlich im Umgang, während die Position stehen bleibt — man kann konziliant hart bleiben."
+   },
+   {
+    "wort": "kulant",
+    "regel": "Einseitig und ohne Verhandlung: Er gewährt mehr, als er müsste. Wo verhandelt wird, ist es das falsche Wort."
+   }
+  ]
+ },
+ {
+  "id": 1282,
+  "feld": 21,
+  "stufe": 1,
+  "satz": "Trauer sei ein Kostenfaktor, sagte er ___, als die Belegschaft für die Witwe sammelte.",
+  "antwort": "zynisch",
+  "frage": "Worauf zielt der Spott — auf niemanden, eine Person, den Glauben, die ganze Lage?",
+  "woerter": [
+   {
+    "wort": "ironisch",
+    "regel": "Zielt auf niemanden: Man sagt das Gegenteil und lädt zum Mitlächeln ein."
+   },
+   {
+    "wort": "sarkastisch",
+    "regel": "Zielt auf eine Person: Die Spitze soll treffen, nicht zwinkern."
+   },
+   {
+    "wort": "zynisch",
+    "regel": "Zielt auf den Wert, nicht auf die Person: Verhöhnt wird, woran andere glauben — dafür braucht es keinen Witz."
+   },
+   {
+    "wort": "sardonisch",
+    "regel": "Zielt auf die Lage im Ganzen: bitteres, freudloses Lachen ohne Adressat."
+   }
+  ]
+ },
+ {
+  "id": 1133,
+  "feld": 533,
+  "stufe": 1,
+  "satz": "Am Bericht wurde kein Wort geändert; erst der Vergleich mit der Inflation konnte den Rekord ___.",
+  "antwort": "relativieren",
+  "frage": "Eine These angreifen — wie weit geht man?",
+  "woerter": [
+   {
+    "wort": "hinterfragen",
+    "regel": "Man fragt nach den Voraussetzungen, ohne schon zu behaupten, sie seien falsch."
+   },
+   {
+    "wort": "problematisieren",
+    "regel": "Man macht sichtbar, dass hier überhaupt ein Problem liegt — wo alle nur Selbstverständliches sahen."
+   },
+   {
+    "wort": "relativieren",
+    "regel": "Die These bleibt stehen, verliert aber ihre Reichweite: So allgemein gilt sie nicht."
+   },
+   {
+    "wort": "dekonstruieren",
+    "regel": "Nicht die These fällt, ihr Fundament: Der Begriff selbst wird zerlegt und sein stiller Untergrund freigelegt."
+   },
+   {
+    "wort": "widerlegen",
+    "regel": "Ende der Debatte: Die These ist als falsch nachgewiesen."
+   }
+  ]
+ },
+ {
+  "id": 1276,
+  "feld": 44,
+  "stufe": 1,
+  "satz": "Der Zwischenrufer wollte sie vorführen — ihre Antwort kam so ___, dass der Saal ihn auslachte.",
+  "antwort": "schlagfertig",
+  "frage": "Ganze Rede, flüssiger Vortrag, treffende Wendung oder schneller Konter?",
+  "woerter": [
+   {
+    "wort": "eloquent",
+    "regel": "Die Rede — oder der geschriebene Text — überzeugt als Ganzes: Fülle plus Treffsicherheit, nicht bloß Fluss oder die einzelne Wendung."
+   },
+   {
+    "wort": "redegewandt",
+    "regel": "Gilt dem Vortrag und dem Gespräch: sicher und flüssig, nie um eine Antwort verlegen — über Witz oder Formulierungskunst sagt es nichts."
+   },
+   {
+    "wort": "wortgewandt",
+    "regel": "Gilt der einzelnen Formulierung: Die passende Wendung ist sofort da — klingt leicht ambivalent (kann auch heißen: redet sich geschickt heraus)."
+   },
+   {
+    "wort": "schlagfertig",
+    "regel": "Rein reaktiv: Der Konter kommt in der Sekunde und meist mit Witz — ohne Gegenüber gibt es keine Schlagfertigkeit."
+   }
+  ]
+ },
+ {
+  "id": 1441,
+  "feld": 56,
+  "stufe": 1,
+  "satz": "Wer im Grußwort den Namen der Jubilarin verwechselt, kann sich ___: Gelächter, aber kein Misstrauen.",
+  "antwort": "blamieren",
+  "frage": "Geht es um Wahrheit, Scham, Verdacht oder Peinlichkeit?",
+  "woerter": [
+   {
+    "wort": "entlarven",
+    "regel": "Setzt eine Maske voraus: Nur wer etwas vorgemacht hat, kann entlarvt werden. Es geht um die Wahrheit — der Schaden ist bloß die Folge."
+   },
+   {
+    "wort": "bloßstellen",
+    "regel": "Es geht um Scham: Der Getroffene steht vorgeführt vor Publikum. Ob der Vorwurf stimmt, ist gleichgültig."
+   },
+   {
+    "wort": "kompromittieren",
+    "regel": "Es geht um Verdacht: Ein Foto, eine Verbindung genügt — der Fleck haftet, auch ganz ohne Publikum."
+   },
+   {
+    "wort": "blamieren",
+    "regel": "Es geht um Peinlichkeit: Man steht als Trottel da, nicht als Schurke. Der Schaden ist Gelächter, kein Misstrauen."
+   }
+  ]
+ },
+ {
+  "id": 779,
+  "feld": 45,
+  "stufe": 1,
+  "satz": "Niemand hatte den Garten gepflegt, und gerade darum wucherte er so ___ wie nie.",
+  "antwort": "üppig",
+  "frage": "Die Fülle einfach da, als Prunk oder als Rausch?",
+  "woerter": [
+   {
+    "wort": "üppig",
+    "regel": "Das Grundwort für die Fülle selbst: reichlich vorhanden, sinnlich spürbar — wertet weder ab noch auf."
+   },
+   {
+    "wort": "opulent",
+    "regel": "Die Fülle als Aufwand: kostspielig hergerichtet und darauf angelegt, gesehen zu werden."
+   },
+   {
+    "wort": "schwelgerisch",
+    "regel": "Die Fülle als Rausch: Sie lädt zum Sich-Verlieren ein — nicht die Menge zählt, sondern die Hingabe an sie."
+   }
+  ]
+ },
+ {
+  "id": 1321,
+  "feld": 39,
+  "stufe": 1,
+  "satz": "Wie er sich ___ zu den Studenten setzte und ihren Jargon nachahmte, war kaum mit anzusehen.",
+  "antwort": "anbiedernd",
+  "frage": "Womit wirbt er um Gunst — mit Eifer, Lob, Nähe, Selbsterniedrigung oder Kalkül?",
+  "woerter": [
+   {
+    "wort": "beflissen",
+    "regel": "Das Mittel ist der Eifer: Er dient zu viel und zu schnell, ehe man ihn bittet. Gearbeitet wird, nicht geredet — ohne sichtbare Handlung greift das Wort nicht."
+   },
+   {
+    "wort": "schmeichlerisch",
+    "regel": "Das Mittel ist das Lob: Nicht die Tat wirbt um Gunst, sondern das Wort — es redet den anderen groß und ist stets eine Nummer zu warm."
+   },
+   {
+    "wort": "anbiedernd",
+    "regel": "Das Mittel ist die Vertraulichkeit: Er drängt sich ungebeten als Vertrauter auf, duzt, witzelt, gehört dazu. Peinlich, nicht demütig — klein macht er sich nicht."
+   },
+   {
+    "wort": "unterwürfig",
+    "regel": "Das Mittel ist die Selbsterniedrigung als Haltung: Ton, Körper, vorauseilender Gehorsam gegenüber jedem, der über ihm steht. Ohne Kalkül — wer rechnet, ist servil."
+   },
+   {
+    "wort": "servil",
+    "regel": "Das Mittel ist berechnete Dienerhaftigkeit nach oben: Katzbuckeln vor den Mächtigen, weil es sich auszahlt. Wer sich aus Angst oder Demut klein macht, ist unterwürfig."
+   }
+  ]
+ },
+ {
+  "id": 287,
+  "feld": 318,
+  "stufe": 1,
+  "satz": "Die beiden kleinen Fraktionen schlossen einen ___, unterschrieben, um den Bürgermeister zu stürzen.",
+  "antwort": "Pakt",
+  "frage": "Worauf ruht eine Übereinkunft?",
+  "woerter": [
+   {
+    "wort": "Pakt",
+    "regel": "Auf Papier und Bindung: Zwei Seiten legen sich fest, meist gegen einen Dritten."
+   },
+   {
+    "wort": "Absichtserklärung",
+    "regel": "Auf Papier ohne Bindung: Du erklärst, was du vorhast — und darfst es trotzdem lassen."
+   },
+   {
+    "wort": "Einvernehmen",
+    "regel": "Auf gar nichts Schriftlichem: Man versteht sich still, und genau das genügt."
+   },
+   {
+    "wort": "Konsens",
+    "regel": "Auf der Zustimmung aller: Nicht die Form trägt, sondern dass keiner überstimmt wurde."
+   }
+  ]
+ },
+ {
+  "id": 1657,
+  "feld": 318,
+  "stufe": 1,
+  "satz": "Unterschrieben ist bislang nur eine ___; springt einer der Konzerne ab, klagt niemand.",
+  "antwort": "Absichtserklärung",
+  "frage": "Worauf ruht eine Übereinkunft?",
+  "woerter": [
+   {
+    "wort": "Pakt",
+    "regel": "Auf Papier und Bindung: Zwei Seiten legen sich fest, meist gegen einen Dritten."
+   },
+   {
+    "wort": "Absichtserklärung",
+    "regel": "Auf Papier ohne Bindung: Du erklärst, was du vorhast — und darfst es trotzdem lassen."
+   },
+   {
+    "wort": "Einvernehmen",
+    "regel": "Auf gar nichts Schriftlichem: Man versteht sich still, und genau das genügt."
+   },
+   {
+    "wort": "Konsens",
+    "regel": "Auf der Zustimmung aller: Nicht die Form trägt, sondern dass keiner überstimmt wurde."
+   }
+  ]
+ },
+ {
+  "id": 289,
+  "feld": 320,
+  "stufe": 1,
+  "satz": "Drei Zeilen, kein Wort zur Begründung: Das ___ der Pressestelle kam noch am selben Abend.",
+  "antwort": "Dementi",
+  "frage": "Wie antwortet man auf den Angriff — bestreiten, rechtfertigen oder zurückschlagen?",
+  "woerter": [
+   {
+    "wort": "Dementi",
+    "regel": "Sie bestreiten die Tatsache: An der Sache sei nichts dran — knapp, amtlich, ohne Argument."
+   },
+   {
+    "wort": "Apologie",
+    "regel": "Du bestreitest nichts, du rechtfertigst: Die angegriffene Person oder Lehre wird ausführlich verteidigt."
+   },
+   {
+    "wort": "Polemik",
+    "regel": "Du verteidigst nicht, du schlägst zurück — der Hieb geht auf den Gegner, oft auf die Person."
+   }
+  ]
+ },
+ {
+  "id": 877,
+  "feld": 271,
+  "stufe": 1,
+  "satz": "Der Gutachter hielt Aktien der Firma, die er prüfen sollte, und meldete den ___ zu spät.",
+  "antwort": "Interessenkonflikt",
+  "frage": "Was verbiegt das Urteil — ein Interesse, eine Nähe, das Ergebnis oder alter Groll?",
+  "woerter": [
+   {
+    "wort": "Interessenkonflikt",
+    "regel": "Die Lage, nicht die Haltung: Ein eigenes Interesse steht der Pflicht im Weg – auch wenn man ihm nicht nachgibt."
+   },
+   {
+    "wort": "Befangenheit",
+    "regel": "Nicht das Interesse, die Beziehung: Man steht zu nah, um zu urteilen. Ein Ausschlussgrund, keine bloße Stimmung."
+   },
+   {
+    "wort": "Schlagseite",
+    "regel": "Nicht die Person, das Ergebnis: Die Darstellung selbst kippt sichtbar zu einer Seite."
+   },
+   {
+    "wort": "Ressentiment",
+    "regel": "Kein Interesse, keine Nähe: alter, verdeckter Groll, der den Maßstab von innen verbiegt."
+   }
+  ]
+ },
+ {
+  "id": 171,
+  "feld": 289,
+  "stufe": 1,
+  "satz": "Noch fehlte jede gefestigte Linie; das Karlsruher Urteil wurde über Nacht zum ___.",
+  "antwort": "Präzedenzfall",
+  "frage": "Bindendes Recht ohne Gesetzgeber — woher stammt die Bindung?",
+  "woerter": [
+   {
+    "wort": "Gewohnheitsrecht",
+    "regel": "Aus gelebter Praxis: Niemand hat es je entschieden, es ist über die Zeit hineingewachsen."
+   },
+   {
+    "wort": "Präzedenzfall",
+    "regel": "Aus einem einzigen früheren Fall, an dem sich alle späteren ausrichten müssen."
+   },
+   {
+    "wort": "Rechtsprechung",
+    "regel": "Aus der Linie vieler Urteile: Ein Fall reicht nicht — erst die Summe ergibt die Regel."
+   }
+  ]
+ },
+ {
+  "id": 174,
+  "feld": 289,
+  "stufe": 1,
+  "satz": "Ein einzelnes Urteil half der Kanzlei nicht; erst die ___ der letzten zehn Jahre trug den Antrag.",
+  "antwort": "Rechtsprechung",
+  "frage": "Bindendes Recht ohne Gesetzgeber — woher stammt die Bindung?",
+  "woerter": [
+   {
+    "wort": "Gewohnheitsrecht",
+    "regel": "Aus gelebter Praxis: Niemand hat es je entschieden, es ist über die Zeit hineingewachsen."
+   },
+   {
+    "wort": "Präzedenzfall",
+    "regel": "Aus einem einzigen früheren Fall, an dem sich alle späteren ausrichten müssen."
+   },
+   {
+    "wort": "Rechtsprechung",
+    "regel": "Aus der Linie vieler Urteile: Ein Fall reicht nicht — erst die Summe ergibt die Regel."
+   }
+  ]
+ },
+ {
+  "id": 615,
+  "feld": 384,
+  "stufe": 1,
+  "satz": "Als der Name des Käufers fiel, war es in der Kantine ___ still.",
+  "antwort": "schlagartig",
+  "frage": "Wie schnell kommt es — und merkt man es dabei?",
+  "woerter": [
+   {
+    "wort": "schlagartig",
+    "regel": "Kein Vorlauf: Von einer Sekunde auf die andere steht die volle Wirkung da."
+   },
+   {
+    "wort": "allmählich",
+    "regel": "Langsam, aber offen sichtbar: Man kann die Stufen mitzählen, während es geschieht."
+   },
+   {
+    "wort": "schleichend",
+    "regel": "Ebenfalls langsam, aber unbemerkt: Man erkennt es erst, wenn der Schaden schon da ist."
+   }
+  ]
+ },
+ {
+  "id": 561,
+  "feld": 464,
+  "stufe": 1,
+  "satz": "Der Verein behielt Namen und Satzung, tauschte aber den ganzen Vorstand aus — eine ___ von innen.",
+  "antwort": "Erneuerung",
+  "frage": "Umbau, Wesenswechsel, subjektloses Geschehen oder bloßer Austausch?",
+  "woerter": [
+   {
+    "wort": "Restrukturierung",
+    "regel": "Beschlossen und meist schmerzhaft, aber das Geschäft bleibt dasselbe: Bereiche werden zusammengelegt, Stellen fallen weg."
+   },
+   {
+    "wort": "Transformation",
+    "regel": "Kein Umbau, sondern ein Wesenswechsel: Am Ende tut das Haus etwas anderes als vorher."
+   },
+   {
+    "wort": "Umbruch",
+    "regel": "Hat kein Subjekt: Niemand beschließt einen Umbruch, er geschieht — die alten Strukturen halten dem Druck nicht mehr stand."
+   },
+   {
+    "wort": "Erneuerung",
+    "regel": "Ersetzen statt Umbauen: Was verbraucht war, wird ausgetauscht — Struktur und Ausrichtung bleiben."
+   }
+  ]
+ },
+ {
+  "id": 571,
+  "feld": 370,
+  "stufe": 1,
+  "satz": "Seit die Enkel wieder Schallplatten kaufen, erlebt der Plattenladen an der Ecke eine späte ___.",
+  "antwort": "Renaissance",
+  "frage": "Was geschieht mit dem Alten — und wer treibt es?",
+  "woerter": [
+   {
+    "wort": "Erneuerung",
+    "regel": "Die Sache bleibt, ihre Substanz wird ausgetauscht — repariert, aufgefrischt, ersetzt."
+   },
+   {
+    "wort": "Renaissance",
+    "regel": "Niemand stellt sie her: Etwas längst Aufgegebenes kommt von selbst zurück und wird wieder geschätzt."
+   },
+   {
+    "wort": "Restauration",
+    "regel": "Das Alte wird wieder eingesetzt — von oben und gegen den Lauf der Dinge. Wer das Wort benutzt, meint meist Rückschritt."
+   }
+  ]
+ },
+ {
+  "id": 572,
+  "feld": 465,
+  "stufe": 1,
+  "satz": "Zehn Jahre ging nichts verloren und nichts voran — die ___ kostete das Land eine Generation.",
+  "antwort": "Stagnation",
+  "frage": "Es läuft nicht — ist es die Stimmung, der messbare Befund oder bloßer Stillstand?",
+  "woerter": [
+   {
+    "wort": "Malaise",
+    "regel": "Die Zahlen müssen gar nicht schlecht sein — schlecht ist das Gefühl. Wähle es nur, wenn niemand benennen kann, woran es liegt."
+   },
+   {
+    "wort": "Misere",
+    "regel": "Nicht die Stimmung, der Befund: Es geht messbar schlecht, und das schon lange. Falsch, wenn bloß die Laune gedrückt ist."
+   },
+   {
+    "wort": "Stagnation",
+    "regel": "Nichts wird schlechter — es bewegt sich nur nichts mehr. Falsch, sobald es tatsächlich abwärtsgeht."
+   }
+  ]
+ },
+ {
+  "id": 878,
+  "feld": 457,
+  "stufe": 1,
+  "satz": "Im Projektplan stand der Termin seit zwei Jahren; nun war der zweite ___ abgehakt, drei fehlten noch.",
+  "antwort": "Meilenstein",
+  "frage": "Geplanter Fortschritt, gebrochener Widerstand, gewendete Richtung oder neue Epoche?",
+  "woerter": [
+   {
+    "wort": "Meilenstein",
+    "regel": "Vorher geplant und im Plan eingetragen: Er misst Fortschritt auf dem Weg — und ist ausdrücklich nicht das Ziel."
+   },
+   {
+    "wort": "Durchbruch",
+    "regel": "Ungeplant und befreiend: Der Widerstand gibt nach langem Anrennen endlich nach. Über die Richtung sagt er nichts."
+   },
+   {
+    "wort": "Wendepunkt",
+    "regel": "Die Richtung kehrt sich um: Dieselbe Sache läuft weiter, nur andersherum."
+   },
+   {
+    "wort": "Zäsur",
+    "regel": "Nicht die Richtung ändert sich, sondern die Epoche: Ein Schnitt trennt ein Davor von einem Danach, die nicht mehr zusammenpassen."
+   }
+  ]
+ },
+ {
+  "id": 552,
+  "feld": 518,
+  "stufe": 1,
+  "satz": "Bis zu jenem Abend hatte die Kampagne nur verloren; der Auftritt wurde ihr ___.",
+  "antwort": "Wendepunkt",
+  "frage": "Was genau bricht: die Richtung, der Zusammenhang, die Strukturen, die Epoche, die Deutung?",
+  "woerter": [
+   {
+    "wort": "Wendepunkt",
+    "regel": "Ein Punkt im Verlauf, an dem die Richtung kippt: Dieselbe Größe fällt jetzt, statt zu steigen. Ohne ein Vorher und Nachher derselben Sache kein Wendepunkt."
+   },
+   {
+    "wort": "Zäsur",
+    "regel": "Kein Richtungswechsel, sondern ein Schnitt: ein Davor und ein Danach, ab hier zählt man neu. Wohin es danach geht, sagt das Wort gerade nicht."
+   },
+   {
+    "wort": "Umbruch",
+    "regel": "Kein Punkt, sondern eine Phase: Die alten Strukturen lösen sich auf, während man zusieht — das Neue steht noch nicht."
+   },
+   {
+    "wort": "Zeitenwende",
+    "regel": "Nicht ein Verlauf endet, sondern die Regeln, unter denen alle Verläufe liefen: Danach zählt man anders. Für ein einzelnes Ereignis zu dick aufgetragen."
+   },
+   {
+    "wort": "Paradigmenwechsel",
+    "regel": "Nicht die Welt ändert sich, sondern die Brille: Dieselben Tatsachen werden plötzlich anders gedeutet. Falsch, wo sich die Verhältnisse selbst wandeln."
+   }
+  ]
+ },
+ {
+  "id": 424,
+  "feld": 344,
+  "stufe": 1,
+  "satz": "Am Telefon mit der Behörde wechselte er sofort das ___: kein Du mehr, keine halben Sätze.",
+  "antwort": "Register",
+  "frage": "Sprachlicher Stil — auf welcher Ebene beschreibst du ihn?",
+  "woerter": [
+   {
+    "wort": "Wortwahl",
+    "regel": "Das einzelne Wort, Stück für Stück: Warum „Freisetzung“ und nicht „Entlassung“? Die kleinste Einheit der Kritik."
+   },
+   {
+    "wort": "Register",
+    "regel": "Nicht das Wort, sondern die Ebene: Kanzleiton oder Umgangssprache — nach der Situation gewählt, nicht nach der Person."
+   },
+   {
+    "wort": "Duktus",
+    "regel": "Die persönliche Handschrift: was in allen Texten dieses Autors wiederkehrt, gleich welches Thema, gleich welche Situation."
+   },
+   {
+    "wort": "Terminologie",
+    "regel": "Der Wortschatz eines Fachs, nicht die Entscheidung eines Sprechers: Terminologie hat man, Wortwahl trifft man."
+   }
+  ]
+ },
+ {
+  "id": 404,
+  "feld": 342,
+  "stufe": 1,
+  "satz": "Auf ein ___ brachte sie die Reform — verkürzt, aber es traf genau den Streitpunkt der Fraktion.",
+  "antwort": "Schlagwort",
+  "frage": "Vorgeprägte Rede — trägt sie noch etwas, ist sie abgenutzt oder war sie nie gefüllt?",
+  "woerter": [
+   {
+    "wort": "Topos",
+    "regel": "Das wiederkehrende Denk- oder Bildmuster, das man feststellt, ohne zu tadeln: der Wald als Zuflucht. Falsch, wo man Leere rügen will — im Topos steckt der ganze Gehalt noch drin."
+   },
+   {
+    "wort": "Schlagwort",
+    "regel": "Verkürzt, aber wirksam: Es sagt etwas und kann eine Debatte prägen. Hohl ist es nicht von selbst — falsch, wo gerade der fehlende Gehalt der Vorwurf sein soll."
+   },
+   {
+    "wort": "Floskel",
+    "regel": "Die ganze abgegriffene Wendung, die einmal Sinn hatte und heute nur den Redefluss füllt: „Wir nehmen das sehr ernst.“ Falsch beim einzelnen großen Wort."
+   },
+   {
+    "wort": "Höflichkeitsfloskel",
+    "regel": "Hier ist die Leere der Zweck, nicht der Mangel: „Mit freundlichen Grüßen“ soll nichts bedeuten, sondern den Umgang glätten. Niemand erwartet Gehalt, niemand wird getäuscht."
+   },
+   {
+    "wort": "Worthülse",
+    "regel": "Das einzelne große Wort, das Gehalt verspricht und keinen liefert: „Zukunftsfähigkeit“, „Wertigkeit“. Nicht abgenutzt, sondern nie gefüllt — falsch bei der bloß abgeschliffenen Wendung."
+   }
+  ]
+ },
+ {
+  "id": 403,
+  "feld": 342,
+  "stufe": 1,
+  "satz": "Was der Minister „Zukunftsfähigkeit“ nannte, blieb eine ___: Niemand konnte sagen, was gemeint war.",
+  "antwort": "Worthülse",
+  "frage": "Vorgeprägte Rede — trägt sie noch etwas, ist sie abgenutzt oder war sie nie gefüllt?",
+  "woerter": [
+   {
+    "wort": "Topos",
+    "regel": "Das wiederkehrende Denk- oder Bildmuster, das man feststellt, ohne zu tadeln: der Wald als Zuflucht. Falsch, wo man Leere rügen will — im Topos steckt der ganze Gehalt noch drin."
+   },
+   {
+    "wort": "Schlagwort",
+    "regel": "Verkürzt, aber wirksam: Es sagt etwas und kann eine Debatte prägen. Hohl ist es nicht von selbst — falsch, wo gerade der fehlende Gehalt der Vorwurf sein soll."
+   },
+   {
+    "wort": "Floskel",
+    "regel": "Die ganze abgegriffene Wendung, die einmal Sinn hatte und heute nur den Redefluss füllt: „Wir nehmen das sehr ernst.“ Falsch beim einzelnen großen Wort."
+   },
+   {
+    "wort": "Höflichkeitsfloskel",
+    "regel": "Hier ist die Leere der Zweck, nicht der Mangel: „Mit freundlichen Grüßen“ soll nichts bedeuten, sondern den Umgang glätten. Niemand erwartet Gehalt, niemand wird getäuscht."
+   },
+   {
+    "wort": "Worthülse",
+    "regel": "Das einzelne große Wort, das Gehalt verspricht und keinen liefert: „Zukunftsfähigkeit“, „Wertigkeit“. Nicht abgenutzt, sondern nie gefüllt — falsch bei der bloß abgeschliffenen Wendung."
+   }
+  ]
+ },
+ {
+  "id": 413,
+  "feld": 344,
+  "stufe": 1,
+  "satz": "Der Betriebsrat stolperte über die ___: Aus Entlassungen waren in der Mail Freisetzungen geworden.",
+  "antwort": "Wortwahl",
+  "frage": "Sprachlicher Stil — auf welcher Ebene beschreibst du ihn?",
+  "woerter": [
+   {
+    "wort": "Wortwahl",
+    "regel": "Das einzelne Wort, Stück für Stück: Warum „Freisetzung“ und nicht „Entlassung“? Die kleinste Einheit der Kritik."
+   },
+   {
+    "wort": "Register",
+    "regel": "Nicht das Wort, sondern die Ebene: Kanzleiton oder Umgangssprache — nach der Situation gewählt, nicht nach der Person."
+   },
+   {
+    "wort": "Duktus",
+    "regel": "Die persönliche Handschrift: was in allen Texten dieses Autors wiederkehrt, gleich welches Thema, gleich welche Situation."
+   },
+   {
+    "wort": "Terminologie",
+    "regel": "Der Wortschatz eines Fachs, nicht die Entscheidung eines Sprechers: Terminologie hat man, Wortwahl trifft man."
+   }
+  ]
+ },
+ {
+  "id": 458,
+  "feld": 349,
+  "stufe": 1,
+  "satz": "Die Fehlzeiten allein sind ___ genug: Wer sie liest, weiß, welche Abteilung führungslos ist.",
+  "antwort": "aussagekräftig",
+  "frage": "Substanz — gemessen woran?",
+  "woerter": [
+   {
+    "wort": "aussagekräftig",
+    "regel": "Viel Aussage auf wenig Raum: Aus der Zahl, dem Satz lässt sich etwas schließen — er trägt als Beleg."
+   },
+   {
+    "wort": "gehaltvoll",
+    "regel": "Der Umfang spielt keine Rolle: Es gibt dem Denken zu tun. Gehalt ist Nahrung, keine Beweiskraft."
+   },
+   {
+    "wort": "inhaltsarm",
+    "regel": "Ein Missverhältnis: Außen Fülle, innen wenig — der Vorwurf gilt dem Verhältnis von Umfang zu Sache."
+   },
+   {
+    "wort": "nichtssagend",
+    "regel": "Nicht wenig, sondern nichts: keine Position, nichts, woran man sich reiben könnte."
+   }
+  ]
+ },
+ {
+  "id": 520,
+  "feld": 356,
+  "stufe": 1,
+  "satz": "Vollmachten, Nebenabreden, Rückdatierungen: Erst nach drei Wochen konnte der Notar dieses Gestrüpp ___.",
+  "antwort": "entwirren",
+  "frage": "Du zerlegst etwas — um selbst zu verstehen, für andere, zur Klärung oder um es zu erledigen?",
+  "woerter": [
+   {
+    "wort": "analysieren",
+    "regel": "Der neutrale Standard: Du zerlegst mit Methode, um selbst zu erkennen. Ergebnis ist Wissen — der Gegenstand bleibt unversehrt, kein Urteil, kein Publikum."
+   },
+   {
+    "wort": "aufschlüsseln",
+    "regel": "Du zerlegst für andere: Nicht du sollst verstehen, dein Publikum soll es nachvollziehen können. Falsch, wo niemand adressiert ist."
+   },
+   {
+    "wort": "entwirren",
+    "regel": "Setzt ein Knäuel voraus: Vorher muss es verworren gewesen sein. Ergebnis ist Klarheit, nicht Erkenntnis. Falsch für alles, was von vornherein geordnet war."
+   },
+   {
+    "wort": "dekonstruieren",
+    "regel": "Sie zerlegen gegen den Text: Seine stillschweigenden Voraussetzungen sollen fallen, die scheinbare Einheit war nie eine. Falsch, wo der Begriff heil bleiben soll."
+   }
+  ]
+ },
+ {
+  "id": 519,
+  "feld": 356,
+  "stufe": 1,
+  "satz": "Die Zahlen lagen längst vor; der Kämmerer musste sie nur nach Stadtteilen ___, damit der Rat mitkam.",
+  "antwort": "aufschlüsseln",
+  "frage": "Du zerlegst etwas — um selbst zu verstehen, für andere, zur Klärung oder um es zu erledigen?",
+  "woerter": [
+   {
+    "wort": "analysieren",
+    "regel": "Der neutrale Standard: Du zerlegst mit Methode, um selbst zu erkennen. Ergebnis ist Wissen — der Gegenstand bleibt unversehrt, kein Urteil, kein Publikum."
+   },
+   {
+    "wort": "aufschlüsseln",
+    "regel": "Du zerlegst für andere: Nicht du sollst verstehen, dein Publikum soll es nachvollziehen können. Falsch, wo niemand adressiert ist."
+   },
+   {
+    "wort": "entwirren",
+    "regel": "Setzt ein Knäuel voraus: Vorher muss es verworren gewesen sein. Ergebnis ist Klarheit, nicht Erkenntnis. Falsch für alles, was von vornherein geordnet war."
+   },
+   {
+    "wort": "dekonstruieren",
+    "regel": "Sie zerlegen gegen den Text: Seine stillschweigenden Voraussetzungen sollen fallen, die scheinbare Einheit war nie eine. Falsch, wo der Begriff heil bleiben soll."
+   }
+  ]
+ },
+ {
+  "id": 56,
+  "feld": 599,
+  "stufe": 1,
+  "satz": "Als der Reifen platzte, hielt ihre ___ den Wagen auf der Spur – nachgedacht hat sie nicht.",
+  "antwort": "Geistesgegenwart",
+  "frage": "Kluger Kopf – worin zeigt sich die Klugheit?",
+  "woerter": [
+   {
+    "wort": "Scharfsinn",
+    "regel": "Er durchdringt die Sache: Das Argument hat ein Loch, und er findet es. Zeit darf er sich nehmen."
+   },
+   {
+    "wort": "Geistesgegenwart",
+    "regel": "Er hat keine Zeit: Im entscheidenden Augenblick fällt ihm das Richtige ein. Tempo, nicht Tiefe."
+   },
+   {
+    "wort": "Esprit",
+    "regel": "Er prüft gar nichts: Er glänzt. Klugheit, die funkelt und unterhält."
+   },
+   {
+    "wort": "Augenmaß",
+    "regel": "Er durchschaut nichts und glänzt nicht – er trifft das rechte Verhältnis der Dinge."
+   }
+  ]
+ },
+ {
+  "id": 1404,
+  "feld": 605,
+  "stufe": 1,
+  "satz": "Vor ___ räumte der neue Kollege auch die Akten weg, die der Prüfer am Montag sehen wollte.",
+  "antwort": "Übereifer",
+  "frage": "Das Zuviel einer Tugend — was genau wird übertrieben?",
+  "woerter": [
+   {
+    "wort": "Übereifer",
+    "regel": "Übertrieben wird der Eifer: Er tut zu viel, zu schnell, ungefragt — und schießt übers Ziel hinaus."
+   },
+   {
+    "wort": "Pedanterie",
+    "regel": "Übertrieben wird die Genauigkeit im Ausführen: Jede Kleinigkeit muss stimmen, das Ganze gerät aus dem Blick."
+   },
+   {
+    "wort": "Prinzipienreiterei",
+    "regel": "Übertrieben wird der Grundsatz: Er gilt auch dort, wo er dem Einzelfall sichtbar nicht passt."
+   },
+   {
+    "wort": "Haarspalterei",
+    "regel": "Übertrieben wird das Unterscheiden im Streitgespräch: Getrennt wird, wo der Unterschied längst nichts mehr trägt."
+   }
+  ]
+ },
+ {
+  "id": 1398,
+  "feld": 601,
+  "stufe": 1,
+  "satz": "Er hatte ihr nie etwas getan – doch hinter jeder Gefälligkeit witterte ihr ___ eine Absicht.",
+  "antwort": "Argwohn",
+  "frage": "Was du gegen diese Person hegst — woraus speist es sich?",
+  "woerter": [
+   {
+    "wort": "Argwohn",
+    "regel": "Aus dem Verdacht: Er hat dir nichts getan – du traust ihm nur nicht und vermutest hinter allem eine Absicht."
+   },
+   {
+    "wort": "Animosität",
+    "regel": "Aus nichts: keine Tat, kein Verdacht, keine Geschichte – du kannst diese Person schlicht nicht ausstehen."
+   },
+   {
+    "wort": "Missgunst",
+    "regel": "Aus seinem Haben: Er hat etwas erreicht, und du gönnst es ihm nicht – haben willst du es selbst gar nicht."
+   },
+   {
+    "wort": "Groll",
+    "regel": "Aus einer erlittenen Kränkung: Er hat dir etwas angetan, du trägst es nach – aber du planst nichts."
+   },
+   {
+    "wort": "Ranküne",
+    "regel": "Aus derselben Kränkung – doch heimlich genährt und auf die Gelegenheit wartend: Hier bleibt eine Rechnung offen."
+   }
+  ]
+ },
+ {
+  "id": 1396,
+  "feld": 601,
+  "stufe": 1,
+  "satz": "Dass man ihn damals überging, hat er nie verwunden; sein ___ schwelt, doch geplant hat er nichts.",
+  "antwort": "Groll",
+  "frage": "Was du gegen diese Person hegst — woraus speist es sich?",
+  "woerter": [
+   {
+    "wort": "Argwohn",
+    "regel": "Aus dem Verdacht: Er hat dir nichts getan – du traust ihm nur nicht und vermutest hinter allem eine Absicht."
+   },
+   {
+    "wort": "Animosität",
+    "regel": "Aus nichts: keine Tat, kein Verdacht, keine Geschichte – du kannst diese Person schlicht nicht ausstehen."
+   },
+   {
+    "wort": "Missgunst",
+    "regel": "Aus seinem Haben: Er hat etwas erreicht, und du gönnst es ihm nicht – haben willst du es selbst gar nicht."
+   },
+   {
+    "wort": "Groll",
+    "regel": "Aus einer erlittenen Kränkung: Er hat dir etwas angetan, du trägst es nach – aber du planst nichts."
+   },
+   {
+    "wort": "Ranküne",
+    "regel": "Aus derselben Kränkung – doch heimlich genährt und auf die Gelegenheit wartend: Hier bleibt eine Rechnung offen."
+   }
+  ]
+ },
+ {
+  "id": 554,
+  "feld": 387,
+  "stufe": 1,
+  "satz": "Nach der Flaute kommt zwingend wieder die Euphorie: Der ___ schließt sich, ob die Bank will oder nicht.",
+  "antwort": "Zyklus",
+  "frage": "Was treibt die Wiederkehr — ein Plan, ein geschlossener Kreis oder ein spürbarer Puls?",
+  "woerter": [
+   {
+    "wort": "Turnus",
+    "regel": "Ein Plan regelt sie: Jemand hat den Abstand festgelegt, wer wann drankommt, steht fest. Nimm den Plan weg, und die Wiederkehr hört auf."
+   },
+   {
+    "wort": "Zyklus",
+    "regel": "Die Sache selbst treibt: Die Phasen kehren in derselben Reihenfolge wieder, das Ende ist der Anfang. Niemand ordnet ihn an, man kann ihn nur feststellen."
+   },
+   {
+    "wort": "Rhythmus",
+    "regel": "Weder Plan noch Kreis: Die Wiederkehr wird gespürt — Betonung und Pause gliedern. Er darf schneller werden, ohne aufzuhören, einer zu sein."
+   }
+  ]
+ },
+ {
+  "id": 1384,
+  "feld": 242,
+  "stufe": 1,
+  "satz": "Beide Lager hatten 45 Sitze, keines fand einen Partner – ein ___, das den Haushalt monatelang aufhielt.",
+  "antwort": "Patt",
+  "frage": "Es geht nicht weiter — woran hakt es?",
+  "woerter": [
+   {
+    "wort": "Gemengelage",
+    "regel": "Nichts zwingt dich; es ist nur zu unübersichtlich — zu viele Interessen greifen ineinander."
+   },
+   {
+    "wort": "Zielkonflikt",
+    "regel": "Die Lage ist völlig klar — nur schließen zwei berechtigte Ziele einander aus. Kein Leiden, sondern Sachlogik."
+   },
+   {
+    "wort": "Dilemma",
+    "regel": "Du musst wählen, und beide Wege sind schlecht. Die Entscheidung steht noch aus."
+   },
+   {
+    "wort": "Zwickmühle",
+    "regel": "Du steckst schon drin: Jeder Zug, den du jetzt machst, verschlechtert deine Lage weiter."
+   },
+   {
+    "wort": "Patt",
+    "regel": "Es liegt nicht an dir: Zwei Seiten blockieren sich gegenseitig, keiner kann noch ziehen."
+   }
+  ]
+ },
+ {
+  "id": 1383,
+  "feld": 99,
+  "stufe": 1,
+  "satz": "Mit der Notlüge über den angeblich verpassten Zug brachte er sich erst richtig in die ___.",
+  "antwort": "Bredouille",
+  "frage": "Klemmt die Wahl, die Lage oder ist man einfach hineingeraten?",
+  "woerter": [
+   {
+    "wort": "Dilemma",
+    "regel": "Genau zwei Wege, beide schlecht — nicht die Lage ist das Übel, sondern die Wahl selbst. Begrifflich, oft moralisch."
+   },
+   {
+    "wort": "Zwickmühle",
+    "regel": "Nicht die Wahl klemmt, die Lage klemmt: Zwischen zwei Ansprüchen eingezwängt, jede Bewegung macht es schlimmer. Bildhaft, alltagsnah."
+   },
+   {
+    "wort": "Bredouille",
+    "regel": "Gar keine Wahlstruktur: Man ist hineingeraten und windet sich wieder heraus — peinlich, akut, überlebbar."
+   }
+  ]
+ },
+ {
+  "id": 927,
+  "feld": 257,
+  "stufe": 1,
+  "satz": "Bis zum Unfall war die Fortbildung freiwillig, seither ist sie für jeden Monteur ___.",
+  "antwort": "obligatorisch",
+  "frage": "Wie zwingend gilt eine Regel?",
+  "woerter": [
+   {
+    "wort": "obligatorisch",
+    "regel": "Immer und für alle: Es gibt keinen Fall, in dem man es weglassen darf."
+   },
+   {
+    "wort": "dispositiv",
+    "regel": "Gilt nur, solange die Beteiligten nichts anderes vereinbaren — die Regel ist abwählbar."
+   },
+   {
+    "wort": "subsidiär",
+    "regel": "Greift nur im Ausfall: Erst wenn die untere Ebene nicht mehr reicht, kommt die höhere. Ausnahme, nicht Regel."
+   },
+   {
+    "wort": "komplementär",
+    "regel": "Tritt gleichrangig NEBEN das andere und ergänzt es — sie ersetzt nichts und springt für nichts ein."
+   }
+  ]
+ },
+ {
+  "id": 346,
+  "feld": 159,
+  "stufe": 1,
+  "satz": "Die Abmahnung lag seit Monaten fertig in der Schublade – zu ___ war der Abteilungsleiter.",
+  "antwort": "konfliktscheu",
+  "frage": "Warum bringt er die Sache nicht durch?",
+  "woerter": [
+   {
+    "wort": "kleinmütig",
+    "regel": "Greift, wenn ihm das Zutrauen fehlt: Er weiß, was er will, hält die Sache aber für zu groß für sich. Der Wille steht, der Glaube ans Gelingen nicht."
+   },
+   {
+    "wort": "wankelmütig",
+    "regel": "Greift nur, wenn er umkippt: Er legt sich fest und fällt beim nächsten Gegenargument wieder um. Wer bei seiner Linie bleibt und bloß zaudert, ist es nicht."
+   },
+   {
+    "wort": "konfliktscheu",
+    "regel": "Greift nur, wo ein Widerpart im Spiel ist: Nicht die Aufgabe schreckt ihn, sondern der Streit darüber. Ohne Gegner ist niemand konfliktscheu."
+   }
+  ]
+ },
+ {
+  "id": 235,
+  "feld": 159,
+  "stufe": 1,
+  "satz": "Dreimal hatte er zugesagt, dreimal zurückgezogen; die Fraktion nannte ihren Vorsitzenden nur noch ___.",
+  "antwort": "wankelmütig",
+  "frage": "Warum bringt er die Sache nicht durch?",
+  "woerter": [
+   {
+    "wort": "kleinmütig",
+    "regel": "Greift, wenn ihm das Zutrauen fehlt: Er weiß, was er will, hält die Sache aber für zu groß für sich. Der Wille steht, der Glaube ans Gelingen nicht."
+   },
+   {
+    "wort": "wankelmütig",
+    "regel": "Greift nur, wenn er umkippt: Er legt sich fest und fällt beim nächsten Gegenargument wieder um. Wer bei seiner Linie bleibt und bloß zaudert, ist es nicht."
+   },
+   {
+    "wort": "konfliktscheu",
+    "regel": "Greift nur, wo ein Widerpart im Spiel ist: Nicht die Aufgabe schreckt ihn, sondern der Streit darüber. Ohne Gegner ist niemand konfliktscheu."
+   }
+  ]
+ },
+ {
+  "id": 1318,
+  "feld": 561,
+  "stufe": 1,
+  "satz": "Über die Arbeit sprach er gern, über sich selbst blieb er auch nach Jahren ___.",
+  "antwort": "zugeknöpft",
+  "frage": "Er sagt wenig — warum?",
+  "woerter": [
+   {
+    "wort": "lakonisch",
+    "regel": "Die Kürze ist Haltung. Trocken, ohne Umschweife, oft mit einer Pointe im Understatement — es fehlen die Wörter, nicht die Sache."
+   },
+   {
+    "wort": "lapidar",
+    "regel": "Die Kürze ist Gleichgültigkeit. Die Sache wird mit einem Satz abgetan; im Lakonischen steckt Witz, im Lapidaren ein Schulterzucken."
+   },
+   {
+    "wort": "prägnant",
+    "regel": "Die Kürze ist Gewinn. Nichts geht verloren, der ganze Inhalt steht scharf darin — das einzige Wort der Reihe, das reines Lob ist."
+   },
+   {
+    "wort": "zugeknöpft",
+    "regel": "Gar keine Kürze, sondern Verschlossenheit. Hier wird zurückgehalten, nicht verdichtet: Beim Zugeknöpften fehlt die Auskunft, beim Lakonischen nur das Wort."
+   }
+  ]
+ },
+ {
+  "id": 994,
+  "feld": 503,
+  "stufe": 1,
+  "satz": "Formal tagte der Aufsichtsrat, ___ entschied der Großaktionär beim Abendessen.",
+  "antwort": "de facto",
+  "frage": "Leerer Titel, leere Formsache, die Wirklichkeit gegen die Form — oder ein Irrtum?",
+  "woerter": [
+   {
+    "wort": "nominell",
+    "regel": "Der Titel stimmt, die Sache dahinter nicht: Nominell hat er das Amt — die Macht hat ein anderer. Es geht um die Bezeichnung, nicht um einen Irrtum."
+   },
+   {
+    "wort": "pro forma",
+    "regel": "Kein Titel, sondern eine Handlung, die vollzogen wird, damit sie vollzogen ist: Die Anhörung fand pro forma statt — das Ergebnis stand schon fest."
+   },
+   {
+    "wort": "de facto",
+    "regel": "Zeigt in die Gegenrichtung: Nicht der Schein wird benannt, sondern die Wirklichkeit gegen die Form. Nur sinnvoll, wo eine formale Ordnung dagegensteht."
+   },
+   {
+    "wort": "vermeintlich",
+    "regel": "Kein Formalismus, sondern ein Irrtum: Jemand hält es dafür, du weißt es besser. Wo sich niemand täuscht, ist nichts vermeintlich."
+   }
+  ]
+ },
+ {
+  "id": 995,
+  "feld": 503,
+  "stufe": 1,
+  "satz": "Der Betriebsrat wurde ___ befragt; die Kündigungen waren am Vortag schon verschickt worden.",
+  "antwort": "pro forma",
+  "frage": "Leerer Titel, leere Formsache, die Wirklichkeit gegen die Form — oder ein Irrtum?",
+  "woerter": [
+   {
+    "wort": "nominell",
+    "regel": "Der Titel stimmt, die Sache dahinter nicht: Nominell hat er das Amt — die Macht hat ein anderer. Es geht um die Bezeichnung, nicht um einen Irrtum."
+   },
+   {
+    "wort": "pro forma",
+    "regel": "Kein Titel, sondern eine Handlung, die vollzogen wird, damit sie vollzogen ist: Die Anhörung fand pro forma statt — das Ergebnis stand schon fest."
+   },
+   {
+    "wort": "de facto",
+    "regel": "Zeigt in die Gegenrichtung: Nicht der Schein wird benannt, sondern die Wirklichkeit gegen die Form. Nur sinnvoll, wo eine formale Ordnung dagegensteht."
+   },
+   {
+    "wort": "vermeintlich",
+    "regel": "Kein Formalismus, sondern ein Irrtum: Jemand hält es dafür, du weißt es besser. Wo sich niemand täuscht, ist nichts vermeintlich."
+   }
+  ]
+ },
+ {
+  "id": 1548,
+  "feld": 506,
+  "stufe": 1,
+  "satz": "Nach zwölf Jahren wollte sie endlich ___ und räumte die gemeinsame Wohnung.",
+  "antwort": "einen Schlussstrich ziehen",
+  "frage": "Was wird da beendet — ein Vorgang, ein Plan, eine Beziehung, ein Kapitel — oder nur pausiert?",
+  "woerter": [
+   {
+    "wort": "auf Eis legen",
+    "regel": "Gerade nicht beendet: Das Vorhaben bleibt unversehrt liegen und kann jederzeit wiederkommen. Falsch, sobald die Entscheidung dagegen gefallen ist."
+   },
+   {
+    "wort": "über Bord werfen",
+    "regel": "Es trifft eigene Pläne, Regeln, Überzeugungen — nie Menschen, nie fremde Vorgänge: Man gibt preis, was einen behindert, abrupt und ohne Verfahren."
+   },
+   {
+    "wort": "zu den Akten legen",
+    "regel": "Der nüchterne Haken unter einen Vorgang: erledigt, abgeheftet, wird nicht wieder aufgemacht — ohne Groll, ohne Gefühl. Ob er gelöst wurde, sagt die Wendung gerade nicht."
+   },
+   {
+    "wort": "einen Schlussstrich ziehen",
+    "regel": "Beendet wird nicht der Vorgang, sondern das Sich-damit-Befassen: Der Strich gilt einem belastenden eigenen Kapitel — eine Entscheidung mit sich selbst, egal was andere tun."
+   },
+   {
+    "wort": "das Tischtuch zerschneiden",
+    "regel": "Nur für Beziehungen zwischen Menschen — und demonstrativ: Es soll gesehen werden, dass Schluss ist. Für ein Projekt oder eine Akte unbrauchbar."
+   }
+  ]
+ },
+ {
+  "id": 1350,
+  "feld": 477,
+  "stufe": 1,
+  "satz": "Dass die Stadt schon 1990 Land für Schulen kaufte, erwies sich dreißig Jahre später als ___.",
+  "antwort": "weitsichtig",
+  "frage": "Rundumblick, Fernblick, kühler Kopf oder reines Kalkül?",
+  "woerter": [
+   {
+    "wort": "umsichtig",
+    "regel": "Der Rundumblick: Bedacht wird, was die Entscheidung nach allen Seiten anrichtet — hier und jetzt."
+   },
+   {
+    "wort": "weitsichtig",
+    "regel": "Der Fernblick: Bedacht werden Folgen, die erst in Jahren fällig werden."
+   },
+   {
+    "wort": "besonnen",
+    "regel": "Kein Blick, sondern ein Temperament: Unter Druck bleibt der Kopf kühl — Ruhe mit Urteilskraft."
+   },
+   {
+    "wort": "taktisch",
+    "regel": "Kein Abwägen, sondern Kalkül: gewählt für genau diese eine Situation — die Weite fehlt absichtlich."
+   }
+  ]
+ },
+ {
+  "id": 206,
+  "feld": 606,
+  "stufe": 1,
+  "satz": "Am Grab weinte er hörbar, im Wagen fragte er nach dem Testament: ___, ganz ohne frommen Anstrich.",
+  "antwort": "Heuchelei",
+  "frage": "Was fehlt der Haltung — die Aufrichtigkeit, die Festigkeit oder die Überzeugung?",
+  "woerter": [
+   {
+    "wort": "Heuchelei",
+    "regel": "Der Oberbegriff: Er zeigt eine Tugend, die er gar nicht besitzt — in Politik, Freundschaft, Moral. Die Position wechselt dabei nicht, sie war nie echt."
+   },
+   {
+    "wort": "Bigotterie",
+    "regel": "Nur wenn die gespielte Tugend sittenstreng auftritt: Er predigt anderen die Moral, an die er sich selbst nicht hält. Fehlt das fromm-strenge Gewand, ist es bloße Heuchelei."
+   },
+   {
+    "wort": "Opportunismus",
+    "regel": "Das Schwanken hat eine Richtung: immer dorthin, wo gerade der Vorteil liegt. Nicht Haltlosigkeit, sondern Rechnen ohne Überzeugung."
+   },
+   {
+    "wort": "Wankelmut",
+    "regel": "Kein Kalkül, sondern Schwäche: Er hält keine Position, weil er keine halten kann — Vorteil hat er davon keinen. Wer wechselt, um zu gewinnen, ist nicht wankelmütig."
+   }
+  ]
+ },
+ {
+  "id": 714,
+  "feld": 415,
+  "stufe": 1,
+  "satz": "Der Sonnenuntergang über dem Waisenhaus rührte das Publikum zuverlässig — und war doch reiner ___.",
+  "antwort": "Kitsch",
+  "frage": "Woran scheitert der Stil — am Gefühl, an der Feinheit, an der Wiederholung oder am Prunk?",
+  "woerter": [
+   {
+    "wort": "Kitsch",
+    "regel": "Der Fehlgriff liegt im Gefühl: Rührung auf Bestellung, ohne Substanz dahinter."
+   },
+   {
+    "wort": "Preziosität",
+    "regel": "Der Fehlgriff liegt in der Feinheit: Es wollte zu erlesen sein. Das Gesuchte selbst ist die Peinlichkeit."
+   },
+   {
+    "wort": "Manierismus",
+    "regel": "Der Fehlgriff liegt in der Wiederholung: Der Stil dreht sich um sich selbst, wo Erfindung nötig wäre."
+   },
+   {
+    "wort": "Ostentation",
+    "regel": "Der Fehlgriff liegt im Aufwand: Der Prunk ist da, damit er gesehen wird."
+   }
+  ]
+ },
+ {
+  "id": 940,
+  "feld": 2,
+  "stufe": 2,
+  "satz": "Der Vortrag hielt vierzig Minuten die Linie, ohne einen einzigen Exkurs: ___ von der ersten Folie an.",
+  "antwort": "stringent",
+  "frage": "Woran hängt die Stimmigkeit — kein Widerspruch, gleiche Linie, Zusammenhang oder Zug?",
+  "woerter": [
+   {
+    "wort": "widerspruchsfrei",
+    "regel": "Die bloße Mindestforderung, rein negativ: Kein Satz hebt einen anderen auf. Ein Verbindungsanspruch steckt nicht darin."
+   },
+   {
+    "wort": "konsistent",
+    "regel": "Dieselbe Linie über alle Fälle und über die Zeit: Wer heute so urteilt, urteilt morgen im gleichen Fall genauso."
+   },
+   {
+    "wort": "kohärent",
+    "regel": "Positiv statt negativ: Die Teile greifen ineinander, ein roter Faden trägt das Ganze – nicht bloß kein Widerspruch, sondern Zusammenhang."
+   },
+   {
+    "wort": "stringent",
+    "regel": "Zwingend und schlüssig: Jeder Schritt folgt notwendig aus dem vorigen, sodass der Schluss unausweichlich wird und die Beweisführung ohne Lücke durchzieht."
+   }
+  ]
+ },
+ {
+  "id": 1076,
+  "feld": 530,
+  "stufe": 2,
+  "satz": "Erst nach der dritten Gegenprüfung nannte die Statistikerin die Zahlen ___.",
+  "antwort": "belastbar",
+  "frage": "Eine Begründung trägt — woran: am Schluss, an den Belegen, am Gewicht oder nur am Eindruck?",
+  "woerter": [
+   {
+    "wort": "plausibel",
+    "regel": "Greift nur für den ersten Eindruck: Es leuchtet ein, geprüft hat es niemand. Falsch, sobald du Ableitung, Beleg oder bestandene Prüfung tatsächlich vorweisen kannst."
+   },
+   {
+    "wort": "schlüssig",
+    "regel": "Greift allein für den Schritt von den Prämissen zum Schluss: Er folgt zwingend. Falsch, wo die Prämissen strittig sind — auch aus falschen Voraussetzungen folgert man schlüssig."
+   },
+   {
+    "wort": "stichhaltig",
+    "regel": "Greift erst, wenn Einwände erhoben wurden und die Begründung sie ausgehalten hat. Falsch, wo nur formal korrekt gefolgert wurde — und zu früh, wo noch niemand widersprochen hat."
+   },
+   {
+    "wort": "belastbar",
+    "regel": "Geprüft ist nicht der Gedankengang, sondern seine Grundlage: Zahlen, Belege, Befunde halten der Nachprüfung stand. Ohne solche Grundlage falsch."
+   },
+   {
+    "wort": "triftig",
+    "regel": "Kein Logik-, sondern ein Gewichtsurteil: Der Grund wiegt schwer genug, um die Entscheidung zu rechtfertigen. Falsch, wo es nur um die Richtigkeit einer Ableitung geht."
+   }
+  ]
+ },
+ {
+  "id": 1345,
+  "feld": 592,
+  "stufe": 2,
+  "satz": "Der Beweis füllt sechzig Seiten, der letzte Schritt ist ___ – und trotzdem übersieht ihn jeder.",
+  "antwort": "trivial",
+  "frage": "Ohne Substanz – woran fehlt es?",
+  "woerter": [
+   {
+    "wort": "seicht",
+    "regel": "Es gefällt und unterhält, nur denken muss man nicht dabei – Roman, Film, Talkrunde."
+   },
+   {
+    "wort": "banal",
+    "regel": "Es ist abgegriffen: Gesagt wurde durchaus etwas – aber nichts, was nicht jeder schon gesagt hätte."
+   },
+   {
+    "wort": "trivial",
+    "regel": "Es ist nicht abgegriffen, sondern selbstverständlich: Es stimmt so offensichtlich, dass das Aussprechen die Peinlichkeit ist."
+   },
+   {
+    "wort": "nichtssagend",
+    "regel": "Es klingt nach Aussage und ist keine – nach dem Satz weißt du exakt so viel wie davor."
+   },
+   {
+    "wort": "inhaltsarm",
+    "regel": "Der Umfang täuscht Fülle vor: Es ist viel, und je länger es dauert, desto weniger bleibt hängen."
+   }
+  ]
+ },
+ {
+  "id": 351,
+  "feld": 15,
+  "stufe": 2,
+  "satz": "Er verkaufte die Sparte, ohne den Aufsichtsrat zu fragen — ___, aber betriebswirtschaftlich richtig.",
+  "antwort": "autokratisch",
+  "frage": "Woran misst sie sich — an Widerspruch, Alleingang, Willkür oder Leid?",
+  "woerter": [
+   {
+    "wort": "autoritär",
+    "regel": "Kriterium ist der Umgang mit Widerspruch: Gehorsam wird verlangt, Widerrede ist unerwünscht. Über Willkür sagt das Wort nichts."
+   },
+   {
+    "wort": "autokratisch",
+    "regel": "Kriterium ist die Zahl der Entscheider: Er entscheidet allein, kein Gremium wird gefragt – sachlich richtig liegen kann er dabei trotzdem."
+   },
+   {
+    "wort": "despotisch",
+    "regel": "Kriterium ist die Bindung: Keine Regel bindet ihn mehr, die Laune entscheidet – Willkür ist der Kern."
+   },
+   {
+    "wort": "tyrannisch",
+    "regel": "Das moralische Urteil ist gefällt: Die Herrschaft quält. Als einziges der vier auch im Privaten brauchbar – der tyrannische Vater."
+   }
+  ]
+ },
+ {
+  "id": 473,
+  "feld": 562,
+  "stufe": 2,
+  "satz": "Seine Kündigungsmail endete ___ — er kannte den Grund, wollte ihn aber nur den Eingeweihten zeigen.",
+  "antwort": "kryptisch",
+  "frage": "Ich verstehe es nicht — woran liegt es?",
+  "woerter": [
+   {
+    "wort": "hermetisch",
+    "regel": "Am verriegelten Zugang. Das Werk lässt niemanden herein; einen Schlüssel gibt es nicht, auch für den Kenner nicht. Kein Vorwurf — hermetische Dichtung will so sein."
+   },
+   {
+    "wort": "kryptisch",
+    "regel": "An der Verschlüsselung. Einen Schlüssel gibt es, du hast ihn nur nicht — wer eingeweiht ist, versteht sofort."
+   },
+   {
+    "wort": "nebulös",
+    "regel": "An der Absicht des Sprechers. Mit Bedacht im Vagen gehalten, damit niemand ihn festnageln kann."
+   },
+   {
+    "wort": "dunkel",
+    "regel": "An der Darstellung. Unklar formuliert, ohne jede Absicht, etwas zu verbergen — es ist einfach misslungen."
+   },
+   {
+    "wort": "abstrus",
+    "regel": "Am Inhalt selbst. Da ist nichts zu verstehen: wirr und inhaltlich daneben. Nicht du scheiterst, der Text scheitert."
+   }
+  ]
+ },
+ {
+  "id": 1357,
+  "feld": 808,
+  "stufe": 2,
+  "satz": "Das Unbehagen im Team war ___: Keiner konnte einen Vorfall nennen, und doch ging niemand gern ins Büro.",
+  "antwort": "diffus",
+  "frage": "Warum bleibt etwas unverständlich?",
+  "woerter": [
+   {
+    "wort": "opak",
+    "regel": "Wenn nichts hindurchdringt und niemand daran schuld ist: Die Sache selbst lässt keinen Blick hinein — Wege, Zuständigkeiten, Zahlen liegen einfach zu."
+   },
+   {
+    "wort": "nebulös",
+    "regel": "Wenn jemand die Unklarheit herstellt: bewusst vage gehalten, damit man sich nicht festlegen muss. Hier steckt eine Absicht dahinter."
+   },
+   {
+    "wort": "kryptisch",
+    "regel": "Wenn ein Sinn da ist, aber verriegelt: Die Äußerung ist verschlüsselt und verlangt Entzifferung — wer den Schlüssel hat, versteht sie."
+   },
+   {
+    "wort": "obskur",
+    "regel": "Wenn zur Unklarheit der Verdacht tritt: nicht nur undurchschaubar, sondern von zwielichtiger Herkunft. Das Wort urteilt schon mit."
+   },
+   {
+    "wort": "diffus",
+    "regel": "Wenn nichts verborgen ist, sondern nur unscharf: Man sieht alles, aber ohne Kontur und Grenze — kein Vorhang, nur kein Rand."
+   }
+  ]
+ },
+ {
+  "id": 489,
+  "feld": 31,
+  "stufe": 2,
+  "satz": "Ihre Notizen waren ___; wer sie las, musste die halben Sätze selbst zu Ende denken.",
+  "antwort": "elliptisch",
+  "frage": "Reduzierter Ausdruck — was genau fehlt?",
+  "woerter": [
+   {
+    "wort": "nüchtern",
+    "regel": "Greift, wenn die Ausschmückung fehlt: sachlich, kühl, ohne Bild und ohne Ton — der Satz ist vollständig, nur ungeschmückt."
+   },
+   {
+    "wort": "lapidar",
+    "regel": "Greift, wenn die Worte fehlen: wenige, knapp gesetzt — die Sache steht in einem kurzen, treffsicheren Satz, der auch Gewichtiges wuchtig auf den Punkt bringt, wie in Stein gemeißelt."
+   },
+   {
+    "wort": "elliptisch",
+    "regel": "Greift, wenn Satzteile fehlen: Das Weggelassene muss der Leser selbst ergänzen."
+   }
+  ]
+ },
+ {
+  "id": 470,
+  "feld": 352,
+  "stufe": 2,
+  "satz": "Der Hinweis, dass Zahlen zu prüfen seien, war ___: Genau dafür saß die Revision im Raum.",
+  "antwort": "redundant",
+  "frage": "Zu viel gesagt — doppelt das Wort, doppelt der Satz, war es schon bekannt oder dauert es nur?",
+  "woerter": [
+   {
+    "wort": "pleonastisch",
+    "regel": "Die Doppelung sitzt in der Fügung: Ein Zusatz wiederholt, was im Wort schon steckt — weißer Schimmel, tote Leiche. Streich den Zusatz, und nichts fehlt."
+   },
+   {
+    "wort": "tautologisch",
+    "regel": "Nicht ein Wort doppelt, sondern die ganze Aussage: Sie sagt dasselbe noch einmal und kommt nirgends an — „Sicher ist sicher“. Nicht die stärkere Stufe von pleonastisch."
+   },
+   {
+    "wort": "redundant",
+    "regel": "Die Information war schon da — aus dem Vorherigen oder aus dem Kontext. Ein Urteil über den Informationswert, nicht über die Form: Der Satz kann tadellos gebaut sein."
+   },
+   {
+    "wort": "weitschweifig",
+    "regel": "Nichts wird gedoppelt, es dauert nur: Der Weg zum Punkt mäandert. Streichen ließe sich hier kein Wort, sondern nur der Umweg."
+   }
+  ]
+ },
+ {
+  "id": 453,
+  "feld": 352,
+  "stufe": 2,
+  "satz": "Sein Antrag war ___: drei Seiten Kindheitserinnerungen, bevor er zur Höhe der Summe kam.",
+  "antwort": "weitschweifig",
+  "frage": "Zu viel gesagt — doppelt das Wort, doppelt der Satz, war es schon bekannt oder dauert es nur?",
+  "woerter": [
+   {
+    "wort": "pleonastisch",
+    "regel": "Die Doppelung sitzt in der Fügung: Ein Zusatz wiederholt, was im Wort schon steckt — weißer Schimmel, tote Leiche. Streich den Zusatz, und nichts fehlt."
+   },
+   {
+    "wort": "tautologisch",
+    "regel": "Nicht ein Wort doppelt, sondern die ganze Aussage: Sie sagt dasselbe noch einmal und kommt nirgends an — „Sicher ist sicher“. Nicht die stärkere Stufe von pleonastisch."
+   },
+   {
+    "wort": "redundant",
+    "regel": "Die Information war schon da — aus dem Vorherigen oder aus dem Kontext. Ein Urteil über den Informationswert, nicht über die Form: Der Satz kann tadellos gebaut sein."
+   },
+   {
+    "wort": "weitschweifig",
+    "regel": "Nichts wird gedoppelt, es dauert nur: Der Weg zum Punkt mäandert. Streichen ließe sich hier kein Wort, sondern nur der Umweg."
+   }
+  ]
+ },
+ {
+  "id": 1437,
+  "feld": 56,
+  "stufe": 2,
+  "satz": "Erst das Fotoalbum konnte den vermeintlichen Kriegsgegner als früheren Waffenhändler ___.",
+  "antwort": "entlarven",
+  "frage": "Geht es um Wahrheit, Scham, Verdacht oder Peinlichkeit?",
+  "woerter": [
+   {
+    "wort": "entlarven",
+    "regel": "Setzt eine Maske voraus: Nur wer etwas vorgemacht hat, kann entlarvt werden. Es geht um die Wahrheit — der Schaden ist bloß die Folge."
+   },
+   {
+    "wort": "bloßstellen",
+    "regel": "Es geht um Scham: Der Getroffene steht vorgeführt vor Publikum. Ob der Vorwurf stimmt, ist gleichgültig."
+   },
+   {
+    "wort": "kompromittieren",
+    "regel": "Es geht um Verdacht: Ein Foto, eine Verbindung genügt — der Fleck haftet, auch ganz ohne Publikum."
+   },
+   {
+    "wort": "blamieren",
+    "regel": "Es geht um Peinlichkeit: Man steht als Trottel da, nicht als Schurke. Der Schaden ist Gelächter, kein Misstrauen."
+   }
+  ]
+ },
+ {
+  "id": 456,
+  "feld": 67,
+  "stufe": 2,
+  "satz": "Sein Kompliment war ___: Es hieß Anerkennung oder Spott, und für eine dritte Lesart war kein Platz.",
+  "antwort": "doppeldeutig",
+  "frage": "Wie viele Lesarten stehen offen — zwei, mehrere oder viele?",
+  "woerter": [
+   {
+    "wort": "doppeldeutig",
+    "regel": "Genau zwei Lesarten stehen nebeneinander — der pikante Nebensinn gehört zu 'zweideutig', nicht hierher."
+   },
+   {
+    "wort": "mehrdeutig",
+    "regel": "Mehr als eine Lesart, ohne Zahl und ohne Wertung — der nüchterne Oberbegriff, auch fachsprachlich brauchbar."
+   },
+   {
+    "wort": "vieldeutig",
+    "regel": "Viele Lesarten zugleich, keine legt sich fest — taugt als Lob (ein vieldeutiges Gedicht) wie als Vorwurf (eine vieldeutige Zusage)."
+   }
+  ]
+ },
+ {
+  "id": 1317,
+  "feld": 585,
+  "stufe": 2,
+  "satz": "Niemand im Haus wagte, die Chefdirigentin zu duzen; sie blieb bewundert, gefeiert und ___.",
+  "antwort": "unnahbar",
+  "frage": "Kalter Ton, höfliche Zurückhaltung, Distanz von Rang oder bloße Verschlossenheit?",
+  "woerter": [
+   {
+    "wort": "unterkühlt",
+    "regel": "Die Kälte ist die Botschaft: Der Ton sagt, dass hier keine Wärme kommen wird — gewollt, und es wird verstanden."
+   },
+   {
+    "wort": "reserviert",
+    "regel": "Die Distanz ist höflich und vorläufig: Zurückhaltung, noch kein Urteil. Es kann sich noch ändern."
+   },
+   {
+    "wort": "unnahbar",
+    "regel": "Die Distanz kommt von oben: Rang und Autorität halten den anderen auf Abstand — nicht der Ton, sondern die Stellung."
+   },
+   {
+    "wort": "zugeknöpft",
+    "regel": "Es geht allein um die Preisgabe: Er sagt nichts über sich. Freundlich und warm kann er dabei trotzdem sein."
+   }
+  ]
+ },
+ {
+  "id": 117,
+  "feld": 271,
+  "stufe": 2,
+  "satz": "Keinem Redakteur war persönlich ein Vorwurf zu machen, und doch hatte die Sendung eine deutliche ___.",
+  "antwort": "Schlagseite",
+  "frage": "Was verbiegt das Urteil — ein Interesse, eine Nähe, das Ergebnis oder alter Groll?",
+  "woerter": [
+   {
+    "wort": "Interessenkonflikt",
+    "regel": "Die Lage, nicht die Haltung: Ein eigenes Interesse steht der Pflicht im Weg – auch wenn man ihm nicht nachgibt."
+   },
+   {
+    "wort": "Befangenheit",
+    "regel": "Nicht das Interesse, die Beziehung: Man steht zu nah, um zu urteilen. Ein Ausschlussgrund, keine bloße Stimmung."
+   },
+   {
+    "wort": "Schlagseite",
+    "regel": "Nicht die Person, das Ergebnis: Die Darstellung selbst kippt sichtbar zu einer Seite."
+   },
+   {
+    "wort": "Ressentiment",
+    "regel": "Kein Interesse, keine Nähe: alter, verdeckter Groll, der den Maßstab von innen verbiegt."
+   }
+  ]
+ },
+ {
+  "id": 86,
+  "feld": 271,
+  "stufe": 2,
+  "satz": "Nicht Geld, die alte Freundschaft zum Angeklagten: Der Richter wurde wegen ___ abgelehnt.",
+  "antwort": "Befangenheit",
+  "frage": "Was verbiegt das Urteil — ein Interesse, eine Nähe, das Ergebnis oder alter Groll?",
+  "woerter": [
+   {
+    "wort": "Interessenkonflikt",
+    "regel": "Die Lage, nicht die Haltung: Ein eigenes Interesse steht der Pflicht im Weg – auch wenn man ihm nicht nachgibt."
+   },
+   {
+    "wort": "Befangenheit",
+    "regel": "Nicht das Interesse, die Beziehung: Man steht zu nah, um zu urteilen. Ein Ausschlussgrund, keine bloße Stimmung."
+   },
+   {
+    "wort": "Schlagseite",
+    "regel": "Nicht die Person, das Ergebnis: Die Darstellung selbst kippt sichtbar zu einer Seite."
+   },
+   {
+    "wort": "Ressentiment",
+    "regel": "Kein Interesse, keine Nähe: alter, verdeckter Groll, der den Maßstab von innen verbiegt."
+   }
+  ]
+ },
+ {
+  "id": 219,
+  "feld": 271,
+  "stufe": 2,
+  "satz": "Die verweigerte Beförderung von damals wuchs sich zu einem ___ gegen alle Akademiker aus.",
+  "antwort": "Ressentiment",
+  "frage": "Was verbiegt das Urteil — ein Interesse, eine Nähe, das Ergebnis oder alter Groll?",
+  "woerter": [
+   {
+    "wort": "Interessenkonflikt",
+    "regel": "Die Lage, nicht die Haltung: Ein eigenes Interesse steht der Pflicht im Weg – auch wenn man ihm nicht nachgibt."
+   },
+   {
+    "wort": "Befangenheit",
+    "regel": "Nicht das Interesse, die Beziehung: Man steht zu nah, um zu urteilen. Ein Ausschlussgrund, keine bloße Stimmung."
+   },
+   {
+    "wort": "Schlagseite",
+    "regel": "Nicht die Person, das Ergebnis: Die Darstellung selbst kippt sichtbar zu einer Seite."
+   },
+   {
+    "wort": "Ressentiment",
+    "regel": "Kein Interesse, keine Nähe: alter, verdeckter Groll, der den Maßstab von innen verbiegt."
+   }
+  ]
+ },
+ {
+  "id": 1395,
+  "feld": 291,
+  "stufe": 2,
+  "satz": "Auf Schadenersatz verzichtete er; ihm reichte die ___, den Widerruf schwarz auf weiß zu lesen.",
+  "antwort": "Genugtuung",
+  "frage": "Nach dem Unrecht — was verlangt der Geschädigte?",
+  "woerter": [
+   {
+    "wort": "Restitution",
+    "regel": "Die entzogene Sache selbst: Das Bild geht an die Erben zurück. Geld ersetzt sie nicht."
+   },
+   {
+    "wort": "Regress",
+    "regel": "Geld, und zwar von einem Dritten: Wer gezahlt hat, holt es sich beim Verantwortlichen. Es geht um die Haftungskette, nicht um Rückgabe."
+   },
+   {
+    "wort": "Genugtuung",
+    "regel": "Nichts Materielles: das Gefühl, dass Gerechtigkeit geschehen ist. Eine Entschuldigung, ein Urteil, eine Geste genügt."
+   }
+  ]
+ },
+ {
+  "id": 899,
+  "feld": 291,
+  "stufe": 2,
+  "satz": "Die Versicherung zahlte den Schaden zunächst selbst und nahm dann ___ beim betrunkenen Fahrer.",
+  "antwort": "Regress",
+  "frage": "Nach dem Unrecht — was verlangt der Geschädigte?",
+  "woerter": [
+   {
+    "wort": "Restitution",
+    "regel": "Die entzogene Sache selbst: Das Bild geht an die Erben zurück. Geld ersetzt sie nicht."
+   },
+   {
+    "wort": "Regress",
+    "regel": "Geld, und zwar von einem Dritten: Wer gezahlt hat, holt es sich beim Verantwortlichen. Es geht um die Haftungskette, nicht um Rückgabe."
+   },
+   {
+    "wort": "Genugtuung",
+    "regel": "Nichts Materielles: das Gefühl, dass Gerechtigkeit geschehen ist. Eine Entschuldigung, ein Urteil, eine Geste genügt."
+   }
+  ]
+ },
+ {
+  "id": 1256,
+  "feld": 300,
+  "stufe": 2,
+  "satz": "Dass der Praktikant den Vergleich im Namen der Kanzlei unterschrieb, war schlichte ___.",
+  "antwort": "Anmaßung",
+  "frage": "Woran zeigt sich das Sich-Erheben — am Blick von oben, am Griff oder am Maß selbst?",
+  "woerter": [
+   {
+    "wort": "Hochmut",
+    "regel": "Eine Haltung gegenüber Menschen: Man sieht auf sie herab. Es braucht keine Tat — der Blick genügt."
+   },
+   {
+    "wort": "Anmaßung",
+    "regel": "Ein konkreter Griff nach fremdem Recht: Man nimmt sich eine Rolle, ein Urteil, eine Zuständigkeit, die anderen gehört. Man kann benennen, was angemaßt wurde."
+   },
+   {
+    "wort": "Vermessenheit",
+    "regel": "Nicht Menschen werden übergangen, sondern das Maß selbst: Man traut sich zu, was keinem Menschen zusteht — gegenüber Schicksal, Natur, Geschichte."
+   }
+  ]
+ },
+ {
+  "id": 1403,
+  "feld": 301,
+  "stufe": 2,
+  "satz": "Der Prüfer hätte die zwei Minuten durchgehen lassen können; seine ___ kostete den Jungen das Jahr.",
+  "antwort": "Prinzipienreiterei",
+  "frage": "Am Eigenen festhalten — wo kippt Festigkeit in Starre?",
+  "woerter": [
+   {
+    "wort": "Standhaftigkeit",
+    "regel": "Gehalten wird eine Überzeugung, und zwar gegen Druck von außen. Deshalb ist das Wort ein Lob."
+   },
+   {
+    "wort": "Eigensinn",
+    "regel": "Gehalten wird der eigene Wille, nicht ein Grundsatz. Ob Stärke oder Sturheit, lässt das Wort offen — es lobt nicht und tadelt nicht."
+   },
+   {
+    "wort": "Prinzipienreiterei",
+    "regel": "Kein Druck von außen nötig: Der Grundsatz steht, und der Einzelfall wird ihm geopfert. Recht behalten zählt mehr als richtig liegen."
+   },
+   {
+    "wort": "Verstocktheit",
+    "regel": "Nicht mehr Halten, sondern Abwehr: Keine Einsicht dringt durch, kein Argument, kein Schuldeingeständnis. Hier ist nichts mehr Haltung."
+   }
+  ]
+ },
+ {
+  "id": 1258,
+  "feld": 301,
+  "stufe": 2,
+  "satz": "Die Beweise lagen offen, die Familie bat, der Anwalt riet: An seiner ___ prallte alles ab.",
+  "antwort": "Verstocktheit",
+  "frage": "Am Eigenen festhalten — wo kippt Festigkeit in Starre?",
+  "woerter": [
+   {
+    "wort": "Standhaftigkeit",
+    "regel": "Gehalten wird eine Überzeugung, und zwar gegen Druck von außen. Deshalb ist das Wort ein Lob."
+   },
+   {
+    "wort": "Eigensinn",
+    "regel": "Gehalten wird der eigene Wille, nicht ein Grundsatz. Ob Stärke oder Sturheit, lässt das Wort offen — es lobt nicht und tadelt nicht."
+   },
+   {
+    "wort": "Prinzipienreiterei",
+    "regel": "Kein Druck von außen nötig: Der Grundsatz steht, und der Einzelfall wird ihm geopfert. Recht behalten zählt mehr als richtig liegen."
+   },
+   {
+    "wort": "Verstocktheit",
+    "regel": "Nicht mehr Halten, sondern Abwehr: Keine Einsicht dringt durch, kein Argument, kein Schuldeingeständnis. Hier ist nichts mehr Haltung."
+   }
+  ]
+ },
+ {
+  "id": 1322,
+  "feld": 304,
+  "stufe": 2,
+  "satz": "Der Zeuge antwortete ___: eine Stunde Befragung, und kein Satz war ihm hinterher vorzuhalten.",
+  "antwort": "aalglatt",
+  "frage": "Unaufrichtig — was genau ist unecht?",
+  "woerter": [
+   {
+    "wort": "verlogen",
+    "regel": "Die ganze Person: Kein einzelner Betrug, sondern ein Dauerzustand, an dem nichts mehr echt ist."
+   },
+   {
+    "wort": "scheinheilig",
+    "regel": "Vorgespielt wird ausgerechnet Tugend — moralische Überlegenheit, die man nicht besitzt. Ohne diesen Tugend-Anspruch ist es bloß 'verlogen'."
+   },
+   {
+    "wort": "salbungsvoll",
+    "regel": "Nur der Ton: Weihe, Ergriffenheit, Predigtklang. Der Inhalt darf sogar wahr sein — falsch ist die Stimmlage."
+   },
+   {
+    "wort": "aalglatt",
+    "regel": "Es wird gar nichts behauptet: Er entzieht sich jeder Festlegung. Genau deshalb kann man ihn nie der Lüge überführen."
+   }
+  ]
+ },
+ {
+  "id": 1713,
+  "feld": 284,
+  "stufe": 2,
+  "satz": "Der Streik verstieß gegen die Friedenspflicht, und doch hielten ihn selbst die Gegner für ___.",
+  "antwort": "legitim",
+  "frage": "Ein Anspruch — worauf beruft er sich?",
+  "woerter": [
+   {
+    "wort": "regelkonform",
+    "regel": "Nur die Form stimmt: Er verstößt gegen keine Vorschrift. Ob er berechtigt ist, sagt das Wort nicht — auch Schädliches kann regelkonform sein."
+   },
+   {
+    "wort": "legitim",
+    "regel": "Er wird als berechtigt anerkannt — dafür braucht es keinen Paragrafen. Legitimes kann sogar gegen die geltende Regel stehen."
+   },
+   {
+    "wort": "justiziabel",
+    "regel": "Ein Gericht kann darüber entscheiden. Das sagt nichts darüber, wer recht bekommt — und vieles Legitime ist gerade nicht justiziabel."
+   }
+  ]
+ },
+ {
+  "id": 179,
+  "feld": 755,
+  "stufe": 2,
+  "satz": "Der Bonus war bis auf den Cent ___ — und trotzdem trat der halbe Aufsichtsrat empört zurück.",
+  "antwort": "regelkonform",
+  "frage": "Woran misst sich, ob eine Formulierung „stimmt“?",
+  "woerter": [
+   {
+    "wort": "idiomatisch",
+    "regel": "Maßstab ist der gewachsene Sprachgebrauch: So sagt man es wirklich. Ein Satz kann fehlerfrei sein und trotzdem nicht so klingen."
+   },
+   {
+    "wort": "regelkonform",
+    "regel": "Maßstab ist die Vorschrift: kein Verstoß gegen Grammatik oder Norm. Ob ein Muttersprachler es je so sagen würde, bleibt dabei offen."
+   },
+   {
+    "wort": "stilsicher",
+    "regel": "Maßstab ist die Situation: Die Stilebene sitzt — nicht zu salopp, nicht zu geschraubt. Es geht um das Register, nicht um die Üblichkeit."
+   },
+   {
+    "wort": "adäquat",
+    "regel": "Maßstab ist die Sache selbst: Der Ausdruck deckt, worum es geht. Über Stilebene und Klang sagt das nichts — adäquat und trotzdem hölzern ist möglich."
+   }
+  ]
+ },
+ {
+  "id": 1712,
+  "feld": 310,
+  "stufe": 2,
+  "satz": "Rechtlich stand die Verordnung außer Frage; nur glaubte im Dorf niemand mehr an ihre ___.",
+  "antwort": "Legitimität",
+  "frage": "Er darf entscheiden — woraus leitet er das Recht dazu ab?",
+  "woerter": [
+   {
+    "wort": "Souveränität",
+    "regel": "Aus nichts mehr: das letzte Wort, von niemandem verliehen, nicht teilbar. Falsch, sobald die Gewalt von einer höheren Ordnung stammt oder bloß ein Sachgebiet betrifft."
+   },
+   {
+    "wort": "Hoheit",
+    "regel": "Aus einer abgeleiteten Zuständigkeit für EIN Gebiet — Steuer-, Luft-, Kulturhoheit: teilbar, abtretbar. Falsch, wo das unableitbare letzte Wort gemeint ist."
+   },
+   {
+    "wort": "Mandat",
+    "regel": "Aus einem Auftrag: Ein anderer hat es verliehen, es ist befristet und entziehbar. Falsch, wo die Gewalt aus eigenem Recht stammt und niemand sie zurücknehmen kann."
+   },
+   {
+    "wort": "Legitimität",
+    "regel": "Aus Anerkennung — kein Befugnis-Wort: Man kann jede Hoheit und jedes Mandat besitzen und trotzdem nicht legitim sein. Falsch, wo es um die Befugnis selbst geht."
+   }
+  ]
+ },
+ {
+  "id": 261,
+  "feld": 310,
+  "stufe": 2,
+  "satz": "Beraten ließ sich die Rektorin gern, doch die ___ über den Etat gab sie an niemanden ab.",
+  "antwort": "Hoheit",
+  "frage": "Er darf entscheiden — woraus leitet er das Recht dazu ab?",
+  "woerter": [
+   {
+    "wort": "Souveränität",
+    "regel": "Aus nichts mehr: das letzte Wort, von niemandem verliehen, nicht teilbar. Falsch, sobald die Gewalt von einer höheren Ordnung stammt oder bloß ein Sachgebiet betrifft."
+   },
+   {
+    "wort": "Hoheit",
+    "regel": "Aus einer abgeleiteten Zuständigkeit für EIN Gebiet — Steuer-, Luft-, Kulturhoheit: teilbar, abtretbar. Falsch, wo das unableitbare letzte Wort gemeint ist."
+   },
+   {
+    "wort": "Mandat",
+    "regel": "Aus einem Auftrag: Ein anderer hat es verliehen, es ist befristet und entziehbar. Falsch, wo die Gewalt aus eigenem Recht stammt und niemand sie zurücknehmen kann."
+   },
+   {
+    "wort": "Legitimität",
+    "regel": "Aus Anerkennung — kein Befugnis-Wort: Man kann jede Hoheit und jedes Mandat besitzen und trotzdem nicht legitim sein. Falsch, wo es um die Befugnis selbst geht."
+   }
+  ]
+ },
+ {
+  "id": 114,
+  "feld": 316,
+  "stufe": 2,
+  "satz": "Nach zwei Jahren ___ gab es keine Mitte mehr, nur zwei Lager, die einander nichts zugestanden.",
+  "antwort": "Polarisierung",
+  "frage": "Uneinigkeit — reicht sie nur bis zur Sache, bis zur Beziehung oder spaltet sie die Gruppe?",
+  "woerter": [
+   {
+    "wort": "Dissens",
+    "regel": "Nur die Sache steht auseinander, die Beziehung bleibt heil: Man benennt die Differenz offen und arbeitet weiter. Falsch, sobald Feindschaft im Spiel ist."
+   },
+   {
+    "wort": "Zwist",
+    "regel": "Aus der Sachdifferenz ist offener Streit zwischen Parteien geworden, der weiterschwelt: Es gibt einen Streitgegenstand — aber noch keinen Bruch."
+   },
+   {
+    "wort": "Zwietracht",
+    "regel": "Nicht die Sache, der Zusammenhalt ist vergiftet: Sie wird gesät, wirkt ohne Anlass fort und spaltet die Gemeinschaft. Falsch für einen Streit zu zweit."
+   },
+   {
+    "wort": "Polarisierung",
+    "regel": "Die Gruppe sortiert sich in genau zwei Lager, die Mitte verschwindet. Neu ist nicht die Schärfe, sondern die Sortierung — falsch, wo nur zwei Personen streiten."
+   },
+   {
+    "wort": "Zerwürfnis",
+    "regel": "Der Bruch ist vollzogen: Nicht die Sache ist zerbrochen, sondern die Beziehung, meist endgültig. Danach spricht man nicht mehr miteinander."
+   }
+  ]
+ },
+ {
+  "id": 1224,
+  "feld": 329,
+  "stufe": 2,
+  "satz": "Die Lage der Klinik war ___: Noch floss Geld, aber ein einziger ausbleibender Zuschuss hätte gereicht.",
+  "antwort": "prekär",
+  "frage": "Wie weit ist die gefährliche Lage schon wirksam?",
+  "woerter": [
+   {
+    "wort": "konfliktträchtig",
+    "regel": "Noch gar nicht: Der Streit steckt angelegt in der Sache und wartet."
+   },
+   {
+    "wort": "prekär",
+    "regel": "Noch nicht, aber ungesichert: Es geschieht nichts, doch es kann jederzeit kippen."
+   },
+   {
+    "wort": "virulent",
+    "regel": "Es wirkt bereits und drängt sich auf: brennend aktuell, nicht bloß gefährdet."
+   },
+   {
+    "wort": "eskalierend",
+    "regel": "Es verschärft sich in Stufen: Die Bewegung geht aktiv nach oben, nicht bloß Wirkung, sondern Steigerung."
+   }
+  ]
+ },
+ {
+  "id": 942,
+  "feld": 330,
+  "stufe": 2,
+  "satz": "Der Zuwachs im Osten war so ___, dass er den Bundestrend um kein Zehntel verschob.",
+  "antwort": "marginal",
+  "frage": "Warum fällt etwas nicht ins Gewicht?",
+  "woerter": [
+   {
+    "wort": "untergeordnet",
+    "regel": "Nicht klein, sondern nachrangig: Darüber steht etwas Wichtigeres, das zuerst zählt."
+   },
+   {
+    "wort": "marginal",
+    "regel": "Die Größe entscheidet: Es ist zu winzig, um das Ergebnis zu bewegen."
+   },
+   {
+    "wort": "trivial",
+    "regel": "Zu leicht: Die Antwort liegt auf der Hand, deshalb lohnt die Erwähnung nicht."
+   },
+   {
+    "wort": "banal",
+    "regel": "Nicht leicht, sondern platt: Es fehlt jede Originalität, das Gesagte ist abgestanden."
+   }
+  ]
+ },
+ {
+  "id": 1144,
+  "feld": 338,
+  "stufe": 2,
+  "satz": "Dass er die Zahlen kannte, ist ___ belegt; strittig bleibt allein, wann er sie las.",
+  "antwort": "zweifelsohne",
+  "frage": "Wie sicher ist die Aussage — und glaubst du selbst daran oder distanzierst du dich?",
+  "woerter": [
+   {
+    "wort": "zweifelsohne",
+    "regel": "Du behauptest Gewissheit und schneidest den Einwand ab — der Satz wird gesetzt, nicht belegt. Nur setzen, wo du den Widerspruch wirklich für ausgeschlossen hältst."
+   },
+   {
+    "wort": "augenscheinlich",
+    "regel": "Die Quelle ist der Anschein: Es sieht sichtbar so aus, und mehr hast du nicht. Du behauptest damit nicht, geprüft zu haben — du widersprichst aber auch nicht."
+   },
+   {
+    "wort": "mutmaßlich",
+    "regel": "Indizien, kein Beweis: Du hältst es für wahrscheinlich wahr und lässt offen, dass es anders war. Der mutmaßliche Täter war es vermutlich wirklich."
+   },
+   {
+    "wort": "vermeintlich",
+    "regel": "Kein Grad von Sicherheit, sondern ein Widerruf: Du weißt bereits, dass es nicht stimmt — der vermeintliche Täter war es gerade nicht. Als bloßes „wahrscheinlich“ falsch."
+   }
+  ]
+ },
+ {
+  "id": 1143,
+  "feld": 338,
+  "stufe": 2,
+  "satz": "Der Kranführer war ___ unverletzt, doch die Ärztin wollte ihn erst noch durchleuchten.",
+  "antwort": "augenscheinlich",
+  "frage": "Wie sicher ist die Aussage — und glaubst du selbst daran oder distanzierst du dich?",
+  "woerter": [
+   {
+    "wort": "zweifelsohne",
+    "regel": "Du behauptest Gewissheit und schneidest den Einwand ab — der Satz wird gesetzt, nicht belegt. Nur setzen, wo du den Widerspruch wirklich für ausgeschlossen hältst."
+   },
+   {
+    "wort": "augenscheinlich",
+    "regel": "Die Quelle ist der Anschein: Es sieht sichtbar so aus, und mehr hast du nicht. Du behauptest damit nicht, geprüft zu haben — du widersprichst aber auch nicht."
+   },
+   {
+    "wort": "mutmaßlich",
+    "regel": "Indizien, kein Beweis: Du hältst es für wahrscheinlich wahr und lässt offen, dass es anders war. Der mutmaßliche Täter war es vermutlich wirklich."
+   },
+   {
+    "wort": "vermeintlich",
+    "regel": "Kein Grad von Sicherheit, sondern ein Widerruf: Du weißt bereits, dass es nicht stimmt — der vermeintliche Täter war es gerade nicht. Als bloßes „wahrscheinlich“ falsch."
+   }
+  ]
+ },
+ {
+  "id": 1386,
+  "feld": 598,
+  "stufe": 2,
+  "satz": "Zu hart, und die Familie zerbricht; zu weich, und der Junge lernt nichts — die Erziehung blieb eine ___.",
+  "antwort": "Gratwanderung",
+  "frage": "Schwierige Lage – worin besteht die Schwierigkeit?",
+  "woerter": [
+   {
+    "wort": "Zerreißprobe",
+    "regel": "Nicht du musst wählen – es hält oder es reißt: Bedroht ist der Zusammenhalt von Koalition, Ehe, Team."
+   },
+   {
+    "wort": "Gratwanderung",
+    "regel": "Es droht von beiden Seiten zugleich: Zu viel und zu wenig sind gleichermaßen fatal. Solange du balancierst, geht es gut."
+   },
+   {
+    "wort": "Dilemma",
+    "regel": "Zwei benennbare Wege, beide kosten. Du musst wählen – die Frage ist nur noch, was du opferst."
+   },
+   {
+    "wort": "Zwickmühle",
+    "regel": "Es gibt keinen Zug ohne neuen Nachteil – auch das Abwarten ist einer. Nicht die Wahl kostet, jede Bewegung kostet."
+   }
+  ]
+ },
+ {
+  "id": 1206,
+  "feld": 597,
+  "stufe": 2,
+  "satz": "Die Ausschreibung lief seit April, doch die ___ im Lektorat war bis zum Herbst nicht zu besetzen.",
+  "antwort": "Vakanz",
+  "frage": "Oben fehlt jemand — ist die Lücke überbrückt, befristet, umkämpft oder bloß unbesetzt?",
+  "woerter": [
+   {
+    "wort": "Machtvakuum",
+    "regel": "Niemand übt die Macht aus, und niemand ist dafür vorgesehen: Die Leere zieht an — wer zugreift, bekommt sie. Steht ein Nachfolger fest, ist das Wort falsch."
+   },
+   {
+    "wort": "Interregnum",
+    "regel": "Die Lücke ist vorgesehen und befristet: Zwischen zwei rechtmäßigen Herrschaften herrscht niemand, es wird gewartet. Führt jemand die Geschäfte, ist das Wort falsch."
+   },
+   {
+    "wort": "Interim",
+    "regel": "Die Lücke ist überbrückt: Jemand führt ausdrücklich, bis die endgültige Lösung da ist. Ist niemand dafür benannt, ist das Wort falsch."
+   },
+   {
+    "wort": "Vakanz",
+    "regel": "Nicht die Macht fehlt, sondern der Mensch auf dem Posten: Die Stelle ist formal frei und wird ausgeschrieben, das Gefüge um sie herum läuft weiter."
+   }
+  ]
+ },
+ {
+  "id": 1095,
+  "feld": 259,
+  "stufe": 2,
+  "satz": "Was der Berater über die Marktlage 2040 sagte, war ___; Zahlen dafür gab es nicht, nur seine Ahnung.",
+  "antwort": "spekulativ",
+  "frage": "Wie kommt der Gedanke zu seinem Schluss — von oben, von unten, schrittweise oder vorgreifend?",
+  "woerter": [
+   {
+    "wort": "deduktiv",
+    "regel": "Von oben nach unten: Aus der Regel folgt der Einzelfall. Stimmt die Prämisse, ist der Schluss zwingend — kein Gegenbeispiel möglich. Falsch, wo aus Fällen erst die Regel gewonnen wird."
+   },
+   {
+    "wort": "induktiv",
+    "regel": "Von unten nach oben: aus vielen Einzelfällen die Regel. Nie zwingend — ein Gegenbeispiel genügt. Falsch, wo der Fall bereits aus einer geltenden Regel folgt."
+   },
+   {
+    "wort": "diskursiv",
+    "regel": "Nicht die Richtung zählt, sondern der Weg: Schritt für Schritt abwägend, jeder Zwischenschritt begehbar. Das Gegenteil ist die Eingebung, nicht der Fehlschluss."
+   },
+   {
+    "wort": "spekulativ",
+    "regel": "Kein Verfahren, ein Vorgriff: Der Schluss geht weiter, als die Belege tragen. Falsch für jede Begründung, die ihre Schritte offenlegt und sich prüfen lässt."
+   }
+  ]
+ },
+ {
+  "id": 1662,
+  "feld": 613,
+  "stufe": 2,
+  "satz": "Sie will die Kündigung ___ — nicht der Chef soll büßen, das Schreiben selbst soll unwirksam werden.",
+  "antwort": "anfechten",
+  "frage": "Etwas soll nicht gelten — bloße Rüge, Angriff auf die Wirksamkeit oder rundweg abgelehnt?",
+  "woerter": [
+   {
+    "wort": "monieren",
+    "regel": "Es bleibt bei der förmlichen Rüge: Der Mangel wird angemeldet, die Sache selbst läuft weiter. Falsch, wo etwas zurückgehen und geändert werden muss."
+   },
+   {
+    "wort": "beanstanden",
+    "regel": "Geprüft wird gegen eine Norm: Was der Vorgabe nicht entspricht, geht zurück und muss nachgebessert werden — in Kraft bleiben soll der Akt aber. Wer ihn kippen will, beanstandet nicht."
+   },
+   {
+    "wort": "anfechten",
+    "regel": "Nicht bemängelt, sondern rechtlich angegriffen: Die Entscheidung soll fallen, mit Rechtsgrund und Frist. Für eine schiefe Formulierung, die nur korrigiert gehört, ist es zu groß."
+   },
+   {
+    "wort": "verwerfen",
+    "regel": "Kein Verfahren, ein Urteil: Die Sache wird entschieden abgelehnt und kommt nicht mehr in Frage. Falsch, wo man nur einen Mangel rügt und Nachbesserung erwartet."
+   },
+   {
+    "wort": "perhorreszieren",
+    "regel": "Zurückgewiesen mit Grauen: Das Wort trägt die Empörung schon in sich und begründet nichts. Falsch, wo die Ablehnung ruhig geprüft und mit Gründen vorgetragen wird."
+   }
+  ]
+ },
+ {
+  "id": 1655,
+  "feld": 480,
+  "stufe": 2,
+  "satz": "Die Schlichtungskommission wird ___ besetzt: drei Sitze für die Fahrer, drei für den Betrieb.",
+  "antwort": "paritätisch",
+  "frage": "Geht es um Macht, Bereitschaft, Ton oder gezählte Gleichheit?",
+  "woerter": [
+   {
+    "wort": "partnerschaftlich",
+    "regel": "Es geht ums Machtverhältnis, nicht um den Ton: Keiner steht über dem anderen."
+   },
+   {
+    "wort": "kooperativ",
+    "regel": "Nur die Bereitschaft, mitzuziehen — die kann auch der Schwächere aufbringen, der nichts zu sagen hat."
+   },
+   {
+    "wort": "kollegial",
+    "regel": "Der Ton unter Gleichrangigen: freundlich und rücksichtsvoll — über Sache und Macht sagt es nichts."
+   },
+   {
+    "wort": "paritätisch",
+    "regel": "Hier wird gezählt: gleiche Sitze, gleiche Stimmen, gleiche Lasten — Gleichheit auf dem Papier, nicht im Umgang."
+   }
+  ]
+ },
+ {
+  "id": 937,
+  "feld": 478,
+  "stufe": 2,
+  "satz": "Die Kammer vergibt Ausnahmen weiterhin, handhabt sie aber so ___, dass nur Härtefälle durchkommen.",
+  "antwort": "restriktiv",
+  "frage": "Zwingt die Vorschrift zum Tun, engt sie nur ein oder macht sie faktisch unmöglich?",
+  "woerter": [
+   {
+    "wort": "obligatorisch",
+    "regel": "Es geht um Pflicht, nicht um Enge: Vorgeschrieben ist, was zu tun ist — weglassen kannst du es nicht."
+   },
+   {
+    "wort": "restriktiv",
+    "regel": "Verboten wird nichts, nur eingeengt: Der Spielraum bleibt bestehen, aber er wird schmal."
+   },
+   {
+    "wort": "prohibitiv",
+    "regel": "Formal erlaubt, faktisch unmöglich: Die Hürde ist so hoch angesetzt, dass sie niemand mehr nimmt."
+   }
+  ]
+ },
+ {
+  "id": 946,
+  "feld": 488,
+  "stufe": 2,
+  "satz": "Der Zoll auf Stahl war ___: Er sollte die Werke an der Ruhr vor chinesischen Preisen schützen.",
+  "antwort": "protektionistisch",
+  "frage": "Zölle, Quoten, Auflagen — was ist an der Hürde gemeint?",
+  "woerter": [
+   {
+    "wort": "protektionistisch",
+    "regel": "Nennt den Zweck, nicht die Höhe: Die Hürde steht da, um die eigenen Anbieter vor ausländischer Konkurrenz zu schützen."
+   },
+   {
+    "wort": "restriktiv",
+    "regel": "Nennt die Härte, nicht den Zweck: Der Spielraum wird eng — gehandelt werden darf noch."
+   },
+   {
+    "wort": "prohibitiv",
+    "regel": "Die Hürde ist so hoch, dass sie faktisch niemand nimmt: ein Verbot, ohne dass verboten wird."
+   }
+  ]
+ },
+ {
+  "id": 1310,
+  "feld": 187,
+  "stufe": 2,
+  "satz": "Die Kündigung traf ihn hart; ___ räumte er den Schreibtisch, ohne ein Wort zu verlieren.",
+  "antwort": "stoisch",
+  "frage": "Woher kommt die Ruhe — aus Können, Erfahrung, Aushalten, Überlegung oder bloßer Pose?",
+  "woerter": [
+   {
+    "wort": "souverän",
+    "regel": "Die Ruhe kommt aus Können: Er beherrscht die Lage wirklich und könnte eingreifen, wenn er wollte. Wer bloß erträgt, ist nicht souverän."
+   },
+   {
+    "wort": "stoisch",
+    "regel": "Die Ruhe ist Ertragen: Widriges — Schmerz, Ärger, endloses Warten — wird regungslos und klaglos hingenommen, auch wo man kontern könnte. Falsch, wo jemand die Lage beherrscht statt sie zu ertragen."
+   },
+   {
+    "wort": "abgeklärt",
+    "regel": "Die Ruhe stammt aus Erfahrung: Er hat das alles schon gesehen und macht sich nichts mehr vor, nichts überrascht ihn. Auch beim Jungen, der über sein Alter hinaus kühl wirkt."
+   },
+   {
+    "wort": "besonnen",
+    "regel": "Die Ruhe sitzt im Urteil, nicht in der Wirkung: Unter Druck wird abgewogen, statt loszuschlagen. Ob er die Lage im Griff hat, sagt das Wort nicht."
+   },
+   {
+    "wort": "nonchalant",
+    "regel": "Die Ruhe wird vorgeführt: betont beiläufig, als berührte ihn die Sache nicht — ob sie ihn wirklich nicht berührt, sagt das Wort gerade nicht."
+   }
+  ]
+ },
+ {
+  "id": 1284,
+  "feld": 580,
+  "stufe": 2,
+  "satz": "Er klopfte ihr auf die Schulter und überließ ihr ___ den kleineren Auftrag als Trostpreis.",
+  "antwort": "gönnerhaft",
+  "frage": "Der Ton verletzt — worin genau besteht der Verstoß?",
+  "woerter": [
+   {
+    "wort": "impertinent",
+    "regel": "Der Verstoß geht nach vorn: Er nimmt sich heraus, was ihm nicht zusteht — eine Frage, eine Forderung, eine Nähe. Kein Gefälle, ein Übergriff."
+   },
+   {
+    "wort": "herablassend",
+    "regel": "Kein Übergriff, ein Gefälle: Der Ton bleibt freundlich, kommt aber von oben — er lobt dich, wie man einen Schüler lobt. Falsch, wo offen der Respekt fehlt."
+   },
+   {
+    "wort": "gönnerhaft",
+    "regel": "Er gibt etwas — Lob, Hilfe, Nachsicht — und lässt spüren, dass er es geben kann. Ohne Gabe kein Gönner: Verletzend ist nicht der Inhalt, sondern die Großzügigkeit."
+   },
+   {
+    "wort": "despektierlich",
+    "regel": "Verletzt wird ein Rang: Über jemanden, dem Achtung gebührt, wird abschätzig geredet. Er muss nicht dabei sein — es trifft seine Stellung."
+   }
+  ]
+ },
+ {
+  "id": 1353,
+  "feld": 588,
+  "stufe": 2,
+  "satz": "Im Vertrag steht davon kein Wort; die Zusage war ___, jeder Beteiligte hat sie so verstanden.",
+  "antwort": "implizit",
+  "frage": "Es drängt sich nicht auf – warum bemerkt man es kaum?",
+  "woerter": [
+   {
+    "wort": "subtil",
+    "regel": "Es ist gesagt und es wirkt – nur unterhalb der Wahrnehmung. Erst der geschulte Blick sieht, dass überhaupt etwas gewirkt hat."
+   },
+   {
+    "wort": "dezent",
+    "regel": "Es ist gesagt und offen erkennbar, es hält sich nur zurück. Die Unauffälligkeit ist Höflichkeit, nicht Raffinesse."
+   },
+   {
+    "wort": "implizit",
+    "regel": "Es ist gar nicht gesagt worden. Der Sinn steht im Zusammenhang, nicht im Satz – wer nur den Satz liest, findet nichts."
+   }
+  ]
+ },
+ {
+  "id": 742,
+  "feld": 421,
+  "stufe": 2,
+  "satz": "Die Rede war ihr aufgezwungen worden, doch sie hielt sie mit ___ — der Saal stand auf.",
+  "antwort": "Bravour",
+  "frage": "Wie hoch reicht das Können — solide, überragend, glänzend oder vollendet?",
+  "woerter": [
+   {
+    "wort": "Handwerk",
+    "regel": "Das Fundament: die beherrschte Fertigkeit. Lob mit Bodenhaftung — es sagt solide, nicht überragend."
+   },
+   {
+    "wort": "Virtuosität",
+    "regel": "Die technische Spitze: Was er kann, kann sonst keiner. Es geht um das Vermögen der Person."
+   },
+   {
+    "wort": "Bravour",
+    "regel": "Dieselbe Spitze, aber mit Glanz und Wagnis vorgetragen. Bravour will gesehen werden — Virtuosität muss es nicht."
+   },
+   {
+    "wort": "Vollendung",
+    "regel": "Nicht mehr die Person, sondern das Ergebnis: Am Werk ließe sich nichts mehr verbessern."
+   }
+  ]
+ },
+ {
+  "id": 1238,
+  "feld": 604,
+  "stufe": 2,
+  "satz": "Allein in der leeren Kirche, ohne jeden Zuhörer, sang sie mit einer ___, die niemand von ihr verlangte.",
+  "antwort": "Inbrunst",
+  "frage": "Welche Energie ist gemeint — der Drang, der Anlauf, der Vollzug, die Glut oder der Anstoß?",
+  "woerter": [
+   {
+    "wort": "Tatendrang",
+    "regel": "Die Energie drängt hinaus, bevor der Plan steht: viel Ungeduld, noch kein Ziel und noch keine Tat. Sobald angepackt wird, heißt es Elan."
+   },
+   {
+    "wort": "Elan",
+    "regel": "Der Schwung des Loslaufens: Man geht eine Aufgabe damit an — es zählt der Anfang. Über die Tiefe sagt das Wort nichts, und der Schwung kann verfliegen."
+   },
+   {
+    "wort": "Verve",
+    "regel": "Der Schwung im Vollzug: Man trägt vor, spielt, schreibt mit Verve — gemeint ist die Art der Ausführung, nicht der Antrieb dazu. Wer still Akten sortiert, tut es nicht mit Verve."
+   },
+   {
+    "wort": "Inbrunst",
+    "regel": "Glut statt Schwung: Ernst und Tiefe, die ganze Person brennt mit. Man betet mit Inbrunst, geht aber nichts mit Inbrunst an — kein Tempo, keine Frische."
+   },
+   {
+    "wort": "Impetus",
+    "regel": "Angetrieben wird eine Entwicklung, keine Person: Die Reform bekommt neuen Impetus — ein Mensch „hat“ keinen und geht auch nichts „mit Impetus“ an."
+   }
+  ]
+ },
+ {
+  "id": 1408,
+  "feld": 604,
+  "stufe": 2,
+  "satz": "Der neue Bürgermeister platzte vor ___, noch ehe er wusste, welches Problem er zuerst anpacken sollte.",
+  "antwort": "Tatendrang",
+  "frage": "Welche Energie ist gemeint — der Drang, der Anlauf, der Vollzug, die Glut oder der Anstoß?",
+  "woerter": [
+   {
+    "wort": "Tatendrang",
+    "regel": "Die Energie drängt hinaus, bevor der Plan steht: viel Ungeduld, noch kein Ziel und noch keine Tat. Sobald angepackt wird, heißt es Elan."
+   },
+   {
+    "wort": "Elan",
+    "regel": "Der Schwung des Loslaufens: Man geht eine Aufgabe damit an — es zählt der Anfang. Über die Tiefe sagt das Wort nichts, und der Schwung kann verfliegen."
+   },
+   {
+    "wort": "Verve",
+    "regel": "Der Schwung im Vollzug: Man trägt vor, spielt, schreibt mit Verve — gemeint ist die Art der Ausführung, nicht der Antrieb dazu. Wer still Akten sortiert, tut es nicht mit Verve."
+   },
+   {
+    "wort": "Inbrunst",
+    "regel": "Glut statt Schwung: Ernst und Tiefe, die ganze Person brennt mit. Man betet mit Inbrunst, geht aber nichts mit Inbrunst an — kein Tempo, keine Frische."
+   },
+   {
+    "wort": "Impetus",
+    "regel": "Angetrieben wird eine Entwicklung, keine Person: Die Reform bekommt neuen Impetus — ein Mensch „hat“ keinen und geht auch nichts „mit Impetus“ an."
+   }
+  ]
+ },
+ {
+  "id": 1236,
+  "feld": 566,
+  "stufe": 2,
+  "satz": "Er widersprach so ___, dass die Stimme kippte und die Kollegen im Nebenraum die Tür schlossen.",
+  "antwort": "vehement",
+  "frage": "Woher kommt der Nachdruck — aus Haltung, Geltung, Temperament, Anspruch oder Angriff?",
+  "woerter": [
+   {
+    "wort": "dezidiert",
+    "regel": "Der Nachdruck liegt in der Haltung, nicht in der Stimme: Position klar bezogen, kein Vielleicht, keine Hintertür — aber nur in dieser Sache, nicht ausnahmslos."
+   },
+   {
+    "wort": "kategorisch",
+    "regel": "Der Nachdruck liegt im Umfang der Geltung: ohne jedes Wenn und Aber, nie und unter keinen Umständen. Es geht um das Was, nicht um den Ton."
+   },
+   {
+    "wort": "vehement",
+    "regel": "Der Nachdruck kommt aus dem Temperament: heftig, unüberhörbar, die Lautstärke gehört zur Botschaft — über den Geltungsumfang sagt das nichts."
+   },
+   {
+    "wort": "apodiktisch",
+    "regel": "Der Nachdruck kommt aus dem Anspruch, unwiderlegbar zu sein: Er stellt fest, statt zu begründen, und duldet keinen Widerspruch."
+   },
+   {
+    "wort": "polemisch",
+    "regel": "Der Nachdruck richtet sich gegen den Gegner statt für die Sache: zugespitzt, angreifend — nicht mehr ein Standpunkt, sondern eine Waffe."
+   }
+  ]
+ },
+ {
+  "id": 150,
+  "feld": 246,
+  "stufe": 2,
+  "satz": "Als der Name fiel, huschte ein ___ von Röte über ihr Gesicht, mehr war nicht zu sehen.",
+  "antwort": "Anflug",
+  "frage": "Die Regung kommt kurz — färbt sie nur, treibt sie zu einer Tat oder übernimmt sie das Steuer?",
+  "woerter": [
+   {
+    "wort": "Anflug",
+    "regel": "Es färbt nur: eine Spur, die man gerade noch bemerkt — ein Anflug von Reue, von Röte, von Spott. Sie bewegt niemanden zu einer Tat und ist gleich wieder fort."
+   },
+   {
+    "wort": "Anwandlung",
+    "regel": "Eine ganze Regung, aber unerklärlich und vorübergehend: Sie treibt kurz zu einer Tat, die nicht zu dir passt — hinterher wunderst du dich selbst darüber."
+   },
+   {
+    "wort": "Affekt",
+    "regel": "Die Regung übernimmt das Steuer: Du handelst, bevor du denkst, die Vernunft ist für Minuten entmachtet — und für die Tat musst du dich verantworten."
+   }
+  ]
+ },
+ {
+  "id": 993,
+  "feld": 504,
+  "stufe": 2,
+  "satz": "Der Vorsitz wechselte ___, obwohl niemand mit der Amtsführung des Vorgängers unzufrieden war.",
+  "antwort": "turnusmäßig",
+  "frage": "Löst es der Kalender aus, der Anlass oder das Amt?",
+  "woerter": [
+   {
+    "wort": "turnusmäßig",
+    "regel": "Der Kalender löst es aus, nicht der Anlass. Es hätte auch stattgefunden, wenn nichts geschehen wäre."
+   },
+   {
+    "wort": "ad hoc",
+    "regel": "Der Anlass löst es aus, und mit ihm endet es: eigens für diesen Fall — kein Vorlauf, keine Fortsetzung."
+   },
+   {
+    "wort": "ex officio",
+    "regel": "Weder Kalender noch Anlass, sondern das Amt: Es geschieht von selbst, weil die Stellung es verlangt — niemand muss es beantragen."
+   }
+  ]
+ },
+ {
+  "id": 1348,
+  "feld": 194,
+  "stufe": 2,
+  "satz": "Aus drei Nebensätzen des Protokolls schloss sie ___, wer die Sitzung vorzeitig verlassen hatte.",
+  "antwort": "scharfsinnig",
+  "frage": "Wodurch überzeugt eine Untersuchung: durch Genauigkeit, durch Tiefe oder durch Schärfe?",
+  "woerter": [
+   {
+    "wort": "akribisch",
+    "regel": "Gelobt wird die Genauigkeit am Material: nichts übersehen, jede Fußnote geprüft. Sagt nichts über Erkenntnis — man kann akribisch an der Oberfläche bleiben."
+   },
+   {
+    "wort": "tiefschürfend",
+    "regel": "Gelobt wird, dass es unter die Oberfläche geht: nicht das Symptom, die Frage dahinter. Ein Einzeiler kann das nie sein, dafür braucht es einen Weg."
+   },
+   {
+    "wort": "scharfsinnig",
+    "regel": "Gelobt wird ein einziger Schnitt: Er sieht die Verbindung, die alle übersahen. Das passt in einen Satz und braucht weder Länge noch Vollständigkeit."
+   }
+  ]
+ },
+ {
+  "id": 1393,
+  "feld": 100,
+  "stufe": 3,
+  "satz": "Statt zum Antrag Stellung zu nehmen, ritt er auf dem Wort „zeitnah“ herum – ___ bis zur Pause.",
+  "antwort": "Wortklauberei",
+  "frage": "Steckt Scharfsinn dahinter, Kleinlichkeit oder Streit ums Wort?",
+  "woerter": [
+   {
+    "wort": "Spitzfindigkeit",
+    "regel": "Der Scharfsinn ist echt, nur das Ziel stimmt nicht: eine raffinierte, oft elegante Ausflucht — man muss die Klugheit widerwillig anerkennen."
+   },
+   {
+    "wort": "Haarspalterei",
+    "regel": "Kein Scharfsinn, nur Kleinlichkeit: Getrennt wird, was sachlich längst dasselbe ist — niemand bewundert das."
+   },
+   {
+    "wort": "Wortklauberei",
+    "regel": "Nicht am Gedanken, am Wortlaut: Gestritten wird über die Formulierung, nicht über die Unterscheidung."
+   }
+  ]
+ },
+ {
+  "id": 1392,
+  "feld": 605,
+  "stufe": 3,
+  "satz": "Ob die Verspätung nun zwölf oder dreizehn Minuten betrug, änderte am Anschlusszug nichts: ___.",
+  "antwort": "Haarspalterei",
+  "frage": "Das Zuviel einer Tugend — was genau wird übertrieben?",
+  "woerter": [
+   {
+    "wort": "Übereifer",
+    "regel": "Übertrieben wird der Eifer: Er tut zu viel, zu schnell, ungefragt — und schießt übers Ziel hinaus."
+   },
+   {
+    "wort": "Pedanterie",
+    "regel": "Übertrieben wird die Genauigkeit im Ausführen: Jede Kleinigkeit muss stimmen, das Ganze gerät aus dem Blick."
+   },
+   {
+    "wort": "Prinzipienreiterei",
+    "regel": "Übertrieben wird der Grundsatz: Er gilt auch dort, wo er dem Einzelfall sichtbar nicht passt."
+   },
+   {
+    "wort": "Haarspalterei",
+    "regel": "Übertrieben wird das Unterscheiden im Streitgespräch: Getrennt wird, wo der Unterschied längst nichts mehr trägt."
+   }
+  ]
+ },
+ {
+  "id": 47,
+  "feld": 342,
+  "stufe": 3,
+  "satz": "Der Rückzug aufs Land ist ein ___, der seit Horaz jede Generation neu beschäftigt.",
+  "antwort": "Topos",
+  "frage": "Vorgeprägte Rede — trägt sie noch etwas, ist sie abgenutzt oder war sie nie gefüllt?",
+  "woerter": [
+   {
+    "wort": "Topos",
+    "regel": "Das wiederkehrende Denk- oder Bildmuster, das man feststellt, ohne zu tadeln: der Wald als Zuflucht. Falsch, wo man Leere rügen will — im Topos steckt der ganze Gehalt noch drin."
+   },
+   {
+    "wort": "Schlagwort",
+    "regel": "Verkürzt, aber wirksam: Es sagt etwas und kann eine Debatte prägen. Hohl ist es nicht von selbst — falsch, wo gerade der fehlende Gehalt der Vorwurf sein soll."
+   },
+   {
+    "wort": "Floskel",
+    "regel": "Die ganze abgegriffene Wendung, die einmal Sinn hatte und heute nur den Redefluss füllt: „Wir nehmen das sehr ernst.“ Falsch beim einzelnen großen Wort."
+   },
+   {
+    "wort": "Höflichkeitsfloskel",
+    "regel": "Hier ist die Leere der Zweck, nicht der Mangel: „Mit freundlichen Grüßen“ soll nichts bedeuten, sondern den Umgang glätten. Niemand erwartet Gehalt, niemand wird getäuscht."
+   },
+   {
+    "wort": "Worthülse",
+    "regel": "Das einzelne große Wort, das Gehalt verspricht und keinen liefert: „Zukunftsfähigkeit“, „Wertigkeit“. Nicht abgenutzt, sondern nie gefüllt — falsch bei der bloß abgeschliffenen Wendung."
+   }
+  ]
+ },
+ {
+  "id": 1164,
+  "feld": 436,
+  "stufe": 3,
+  "satz": "Die Kolumne ahmte das Managerdeutsch so genau nach, dass es sich selbst blamierte: eine ___.",
+  "antwort": "Persiflage",
+  "frage": "Was tut die Nachahmung mit ihrem Vorbild — ehren, verspotten oder herunterziehen?",
+  "woerter": [
+   {
+    "wort": "Pastiche",
+    "regel": "Die Nachahmung dient dem Vorbild: derselbe Stil noch einmal, ohne Spitze — Hommage oder Fingerübung. Niemand wird lächerlich; sobald ein Stachel darin steckt, ist es eine Persiflage."
+   },
+   {
+    "wort": "Persiflage",
+    "regel": "Die Nachahmung wendet sich gegen das Vorbild: Der Stil wird genau getroffen und dabei ausgehebelt. Der Spott gilt der Machart — ohne Spott keine Persiflage."
+   },
+   {
+    "wort": "Travestie",
+    "regel": "Der Stoff bleibt, der Ton fällt: hoher Gegenstand in niederer Sprache. Nur wenn der Absturz zwischen Stoff und Ton der Witz ist — der fremde Stil wird gerade nicht nachgeahmt."
+   }
+  ]
+ },
+ {
+  "id": 1170,
+  "feld": 320,
+  "stufe": 3,
+  "satz": "Erst als der Kanon öffentlich als elitär verrufen war, schrieb er seine ___ – verteidigen, nicht bereuen.",
+  "antwort": "Apologie",
+  "frage": "Wie antwortet man auf den Angriff — bestreiten, rechtfertigen oder zurückschlagen?",
+  "woerter": [
+   {
+    "wort": "Dementi",
+    "regel": "Sie bestreiten die Tatsache: An der Sache sei nichts dran — knapp, amtlich, ohne Argument."
+   },
+   {
+    "wort": "Apologie",
+    "regel": "Du bestreitest nichts, du rechtfertigst: Die angegriffene Person oder Lehre wird ausführlich verteidigt."
+   },
+   {
+    "wort": "Polemik",
+    "regel": "Du verteidigst nicht, du schlägst zurück — der Hieb geht auf den Gegner, oft auf die Person."
+   }
+  ]
+ },
+ {
+  "id": 1162,
+  "feld": 738,
+  "stufe": 3,
+  "satz": "Der Leitartikel teilte aus, doch hinter jeder Spitze stand ein Argument — ___, die noch überzeugen will.",
+  "antwort": "Polemik",
+  "frage": "Die zugespitzte Rede — gegen wen oder wofür zielt sie, und in welcher Form?",
+  "woerter": [
+   {
+    "wort": "Polemik",
+    "regel": "Zielt auf den Gegner in einer Sachfrage: scharf, oft persönlich — aber es bleibt ein Streit unter Streitenden, der Angegriffene kann antworten. Argumentiert wird noch."
+   },
+   {
+    "wort": "Demagogie",
+    "regel": "Zielt auf die Menge, nicht auf den Gegner: Schmeichelei nach innen, Feindbild nach außen. Kalte Technik — die Empörung des Publikums ist Werkzeug, nicht das Gefühl des Redners."
+   },
+   {
+    "wort": "Diatribe",
+    "regel": "Zielt auf niemanden mehr, sie entlädt sich: die Schmährede, in der die Wut die Form übernommen hat. Kein Kalkül wie die Demagogie, kein Gegenüber wie die Polemik."
+   },
+   {
+    "wort": "Pamphlet",
+    "regel": "Keine Tonlage, sondern Textsorte: die gedruckte Streitschrift, parteiisch, oft anonym, mit Adresse und Zweck. Was jemand mündlich vorträgt, ist kein Pamphlet — sei es noch so scharf."
+   },
+   {
+    "wort": "Plädoyer",
+    "regel": "Zielt für etwas statt gegen jemanden: dieselbe Leidenschaft, aber sie wirbt. Es heißt immer „Plädoyer für“, nie „Plädoyer gegen“."
+   }
+  ]
+ },
+ {
+  "id": 301,
+  "feld": 322,
+  "stufe": 3,
+  "satz": "Statt in der Sache zu widersprechen, meldete die Fraktion zu jedem Absatz Redebedarf an: reine ___.",
+  "antwort": "Obstruktion",
+  "frage": "Wie stellt man sich gegen die Ordnung: offen, bewaffnet, verdeckt, blockierend oder im Wort?",
+  "woerter": [
+   {
+    "wort": "Rebellion",
+    "regel": "Der Bruch wird offen ausgetragen, die Ordnung soll fallen. Rebellion will erkannt werden — sie scheitert lieber sichtbar, als verdeckt zu wirken. Waffen sind möglich, aber nicht gefordert."
+   },
+   {
+    "wort": "Insurrektion",
+    "regel": "Bewaffnet und gegen den Staat: Hier fällt die Gewaltschwelle. Falsch für jede Erhebung, die ohne Waffen bleibt — dann heißt es Rebellion."
+   },
+   {
+    "wort": "Subversion",
+    "regel": "Weder Sturz noch Stillstand: Die Ordnung soll äußerlich bestehen bleiben und innen den Halt verlieren. Erkannt zu werden, beendet sie."
+   },
+   {
+    "wort": "Obstruktion",
+    "regel": "Kein Bruch, sondern Bremse: Sie benutzt die Regeln der Ordnung — Anträge, Fristen, Vetos —, damit nichts vorangeht. Ziel ist Stillstand, nicht Sturz; sie bleibt formal im Recht."
+   },
+   {
+    "wort": "Dissidenz",
+    "regel": "Nur das Wort: Man weicht öffentlich von der Linie ab, ohne die Ordnung anzugreifen. Falsch, sobald gehandelt und nicht bloß widersprochen wird."
+   }
+  ]
+ },
+ {
+  "id": 327,
+  "feld": 761,
+  "stufe": 3,
+  "satz": "Kein Wort des Textes war verboten, und doch wirkte er ___: Die Ordnung bröckelte von innen.",
+  "antwort": "subversiv",
+  "frage": "Auflehnung gegen die Ordnung: Wie weit ist sie gediehen, und wer wirkt auf wen?",
+  "woerter": [
+   {
+    "wort": "aufrührerisch",
+    "regel": "Der Aufruf steckt in der Sache selbst — in der Rede, der Schrift, der Stimmung. Ein Anstifter muss dahinter gar nicht stehen."
+   },
+   {
+    "wort": "aufwieglerisch",
+    "regel": "Hier gibt es immer einen Täter, der auf andere einwirkt: Er stachelt die Menge gezielt auf. Der Vorwurf gilt der Absicht."
+   },
+   {
+    "wort": "aufständisch",
+    "regel": "Kein Aufruf mehr, sondern Tat: Wer aufständisch ist, hat sich schon offen erhoben."
+   },
+   {
+    "wort": "subversiv",
+    "regel": "Kein lauter Aufruf, sondern leises Unterwandern: Die Ordnung wird von innen ausgehöhlt statt offen angegriffen."
+   },
+   {
+    "wort": "aufmüpfig",
+    "regel": "Nur Widerworte gegen die Autorität, kein Umsturz: Das Mundwerk begehrt auf, die Ordnung bleibt unangetastet."
+   }
+  ]
+ },
+ {
+  "id": 996,
+  "feld": 504,
+  "stufe": 3,
+  "satz": "Gewählt wurde sie nie: Als Kämmerin saß sie ___ in jedem Finanzausschuss der Stadt.",
+  "antwort": "ex officio",
+  "frage": "Löst es der Kalender aus, der Anlass oder das Amt?",
+  "woerter": [
+   {
+    "wort": "turnusmäßig",
+    "regel": "Der Kalender löst es aus, nicht der Anlass. Es hätte auch stattgefunden, wenn nichts geschehen wäre."
+   },
+   {
+    "wort": "ad hoc",
+    "regel": "Der Anlass löst es aus, und mit ihm endet es: eigens für diesen Fall — kein Vorlauf, keine Fortsetzung."
+   },
+   {
+    "wort": "ex officio",
+    "regel": "Weder Kalender noch Anlass, sondern das Amt: Es geschieht von selbst, weil die Stellung es verlangt — niemand muss es beantragen."
+   }
+  ]
+ },
+ {
+  "id": 516,
+  "feld": 267,
+  "stufe": 3,
+  "satz": "Sie trat an, den Mythos der neutralen Redaktion zu ___: Übrig blieben nur Interessen, keine Instanz.",
+  "antwort": "dekonstruieren",
+  "frage": "Wie geht man mit dem Sinn um — aufnehmen, entschlüsseln, deuten, umbiegen oder aufbrechen?",
+  "woerter": [
+   {
+    "wort": "rezipieren",
+    "regel": "Reine Aufnahme: Man verarbeitet das Werk geistig und legt noch gar nichts aus."
+   },
+   {
+    "wort": "dechiffrieren",
+    "regel": "Der Sinn ist da, nur verschlüsselt – es gibt genau eine richtige Lösung, keine Deutungsfrage."
+   },
+   {
+    "wort": "auslegen",
+    "regel": "Der Sinn ist offen und muss gedeutet werden – die Deutung dient dem Text und bleibt an ihm überprüfbar."
+   },
+   {
+    "wort": "umdeuten",
+    "regel": "Man unterlegt einen anderen Sinn – die Deutung geht gegen den Text, nicht aus ihm hervor."
+   },
+   {
+    "wort": "dekonstruieren",
+    "regel": "Nicht deuten, sondern aufbrechen: Man zerlegt den Text und zeigt, auf welchen unausgesprochenen Voraussetzungen er ruht."
+   }
+  ]
+ },
+ {
+  "id": 500,
+  "feld": 267,
+  "stufe": 3,
+  "satz": "Welchen Fristbeginn der Vertrag meint, muss das Gericht ___ – gebunden an den Wortlaut, nicht an Absichten.",
+  "antwort": "auslegen",
+  "frage": "Wie geht man mit dem Sinn um — aufnehmen, entschlüsseln, deuten, umbiegen oder aufbrechen?",
+  "woerter": [
+   {
+    "wort": "rezipieren",
+    "regel": "Reine Aufnahme: Man verarbeitet das Werk geistig und legt noch gar nichts aus."
+   },
+   {
+    "wort": "dechiffrieren",
+    "regel": "Der Sinn ist da, nur verschlüsselt – es gibt genau eine richtige Lösung, keine Deutungsfrage."
+   },
+   {
+    "wort": "auslegen",
+    "regel": "Der Sinn ist offen und muss gedeutet werden – die Deutung dient dem Text und bleibt an ihm überprüfbar."
+   },
+   {
+    "wort": "umdeuten",
+    "regel": "Man unterlegt einen anderen Sinn – die Deutung geht gegen den Text, nicht aus ihm hervor."
+   },
+   {
+    "wort": "dekonstruieren",
+    "regel": "Nicht deuten, sondern aufbrechen: Man zerlegt den Text und zeigt, auf welchen unausgesprochenen Voraussetzungen er ruht."
+   }
+  ]
+ },
+ {
+  "id": 263,
+  "feld": 314,
+  "stufe": 3,
+  "satz": "Als man ihm die ___ abnahm — Dienstwagen, Schlüsselkarte, Eckbüro —, blieb von der Autorität nichts.",
+  "antwort": "Insignien",
+  "frage": "Woran erkennt man den Rang — am Ding oder am Menschen?",
+  "woerter": [
+   {
+    "wort": "Insignien",
+    "regel": "An Dingen: Krone, Amtskette, Eckbüro. Rang zum Anfassen — und darum abnehmbar."
+   },
+   {
+    "wort": "Gravitas",
+    "regel": "Am Gewicht der Person: würdevoller Ernst, der ohne Worte Autorität schafft. Man nimmt ihn ernst."
+   },
+   {
+    "wort": "Grandezza",
+    "regel": "An der Form des Auftretens: erhabene Ruhe, Größe der Geste. Man bewundert sie — Autorität muss daraus nicht folgen."
+   },
+   {
+    "wort": "Habitus",
+    "regel": "Am Unwillkürlichen: Gang, Ton und Geschmack verraten die Herkunft, auch gegen den Willen. Nicht Rang, sondern Prägung — und nicht ablegbar."
+   }
+  ]
+ },
+ {
+  "id": 747,
+  "feld": 415,
+  "stufe": 3,
+  "satz": "Was einst Handschrift war, erstarrte zum ___: Jeder neue Roman zitiert nur noch den vorigen.",
+  "antwort": "Manierismus",
+  "frage": "Woran scheitert der Stil — am Gefühl, an der Feinheit, an der Wiederholung oder am Prunk?",
+  "woerter": [
+   {
+    "wort": "Kitsch",
+    "regel": "Der Fehlgriff liegt im Gefühl: Rührung auf Bestellung, ohne Substanz dahinter."
+   },
+   {
+    "wort": "Preziosität",
+    "regel": "Der Fehlgriff liegt in der Feinheit: Es wollte zu erlesen sein. Das Gesuchte selbst ist die Peinlichkeit."
+   },
+   {
+    "wort": "Manierismus",
+    "regel": "Der Fehlgriff liegt in der Wiederholung: Der Stil dreht sich um sich selbst, wo Erfindung nötig wäre."
+   },
+   {
+    "wort": "Ostentation",
+    "regel": "Der Fehlgriff liegt im Aufwand: Der Prunk ist da, damit er gesehen wird."
+   }
+  ]
+ },
+ {
+  "id": 191,
+  "feld": 372,
+  "stufe": 3,
+  "satz": "Der Sieg von 1974 steht in den ___ des Vereins — kein Trainer kann ihn je wieder herausstreichen.",
+  "antwort": "Annalen",
+  "frage": "Rückblick aufs Vergangene — bloße Liste, erzählter Verlauf oder gewichtetes Fazit?",
+  "woerter": [
+   {
+    "wort": "Annalen",
+    "regel": "Das Raster ist der Kalender: Jahr für Jahr, Eintrag neben Eintrag, ungewichtet. Wo die Chronik einen Verlauf zeigt, zeigen Annalen eine Liste — niemand erzählt einen Zusammenhang."
+   },
+   {
+    "wort": "Chronik",
+    "regel": "Ein fortlaufender Verlauf, keine bloße Liste: Sie hält fest, was in welcher Reihenfolge geschah, und schreibt weiter mit — ein Fazit zieht sie nicht."
+   },
+   {
+    "wort": "Retrospektive",
+    "regel": "Der Zeitraum ist abgeschlossen: Jetzt wird gewichtet, zusammengefasst und ein Fazit gezogen. Falsch, solange noch laufend mitgeschrieben wird."
+   }
+  ]
+ },
+ {
+  "id": 573,
+  "feld": 372,
+  "stufe": 3,
+  "satz": "Nach ihrem Rücktritt ordnete das Museum die vierzig Jahre neu und zog Bilanz: eine ___.",
+  "antwort": "Retrospektive",
+  "frage": "Rückblick aufs Vergangene — bloße Liste, erzählter Verlauf oder gewichtetes Fazit?",
+  "woerter": [
+   {
+    "wort": "Annalen",
+    "regel": "Das Raster ist der Kalender: Jahr für Jahr, Eintrag neben Eintrag, ungewichtet. Wo die Chronik einen Verlauf zeigt, zeigen Annalen eine Liste — niemand erzählt einen Zusammenhang."
+   },
+   {
+    "wort": "Chronik",
+    "regel": "Ein fortlaufender Verlauf, keine bloße Liste: Sie hält fest, was in welcher Reihenfolge geschah, und schreibt weiter mit — ein Fazit zieht sie nicht."
+   },
+   {
+    "wort": "Retrospektive",
+    "regel": "Der Zeitraum ist abgeschlossen: Jetzt wird gewichtet, zusammengefasst und ein Fazit gezogen. Falsch, solange noch laufend mitgeschrieben wird."
+   }
+  ]
+ },
+ {
+  "id": 1208,
+  "feld": 374,
+  "stufe": 3,
+  "satz": "Den Streicherteppich im Refrain hat der Produzent bewusst gesetzt: eine ___ an seinen Lehrmeister.",
+  "antwort": "Reminiszenz",
+  "frage": "Der Blick zurück — sehnt er sich, vergoldet er oder klingt nur ein Detail an?",
+  "woerter": [
+   {
+    "wort": "Nostalgie",
+    "regel": "Ein Gefühl, kein Urteil: Man will nicht bloß erinnern, man will zurück. Nostalgie beschönigt nichts, sie vermisst — ob das Bild überhaupt stimmt, prüft dabei niemand."
+   },
+   {
+    "wort": "Verklärung",
+    "regel": "Nicht das Gefühl, das Bild verschiebt sich: Der Abstand legt einen milden Glanz über das Vergangene, es wird schöner, als es war — ob jemand zurückwill, spielt keine Rolle."
+   },
+   {
+    "wort": "Reminiszenz",
+    "regel": "Weder Gefühl noch Bild, nur ein Anklang: ein einzelnes Detail, das Früheres zitiert — zählbar, man kann sie im Text zeigen."
+   }
+  ]
+ },
+ {
+  "id": 1240,
+  "feld": 347,
+  "stufe": 3,
+  "satz": "Niemand wollte diese Jahre zurück, doch im Rückblick legte sich eine milde ___ über die harten Anfänge.",
+  "antwort": "Verklärung",
+  "frage": "Was bleibt von Werk oder Person — und in welcher Gestalt?",
+  "woerter": [
+   {
+    "wort": "Rezeptionsgeschichte",
+    "regel": "Der Gegenstand ist nicht das Werk, sondern seine Leser: Wie hat jede Epoche es anders gelesen?"
+   },
+   {
+    "wort": "Nachleben",
+    "regel": "Die Sache selbst wirkt weiter: Die Idee ist noch tätig, lange nachdem ihr Urheber tot ist."
+   },
+   {
+    "wort": "Nachklang",
+    "regel": "Nur ein Rest, der noch schwingt: Es wirkt nichts mehr, es ist bloß noch spürbar."
+   },
+   {
+    "wort": "Verklärung",
+    "regel": "Was bleibt, ist geschönt: Nicht das Werk wirkt fort, sondern ein milderes Bild von ihm."
+   }
+  ]
+ },
+ {
+  "id": 1414,
+  "feld": 54,
+  "stufe": 3,
+  "satz": "Kein Umsturz war nötig; es genügte, das Vertrauen in die Vorsitzende Monat für Monat leise zu ___.",
+  "antwort": "unterminieren",
+  "frage": "Offen oder verdeckt, mit einem Schlag oder Stück für Stück?",
+  "woerter": [
+   {
+    "wort": "obstruieren",
+    "regel": "Offen, aber ohne Schlag: Man legt das Verfahren lahm, statt das Vorhaben zu zerstören — es stirbt am Stillstand, nicht am Angriff."
+   },
+   {
+    "wort": "torpedieren",
+    "regel": "Offen und mit einem Schlag: Der Angriff ist für alle sichtbar, das Vorhaben ist auf einen Streich erledigt."
+   },
+   {
+    "wort": "hintertreiben",
+    "regel": "Verdeckt und hinter den Kulissen: Der Betroffene merkt, dass nichts gelingt — aber nicht, wer es verhindert."
+   },
+   {
+    "wort": "unterminieren",
+    "regel": "Verdeckt und allmählich: Die Grundlage wird ausgehöhlt. Es steht noch — bis es von selbst einbricht."
+   }
+  ]
+ },
+ {
+  "id": 1066,
+  "feld": 529,
+  "stufe": 3,
+  "satz": "Nehmen wir ___ an, der Zeuge log: Dann müsste die Kamera ihn um halb elf zeigen — und das prüfen wir.",
+  "antwort": "hypothetisch",
+  "frage": "Eine ungesicherte Annahme — mit welchem Recht?",
+  "woerter": [
+   {
+    "wort": "hypothetisch",
+    "regel": "Angenommen, um geprüft zu werden. Die Vorläufigkeit ist Methode, kein Makel."
+   },
+   {
+    "wort": "spekulativ",
+    "regel": "Der Vorwurf: Die Vermutung greift weiter aus, als die Belege tragen."
+   },
+   {
+    "wort": "heuristisch",
+    "regel": "Muss gar nicht stimmen — sie soll nur weiterhelfen. Faustregel, nicht Wahrheitsanspruch."
+   },
+   {
+    "wort": "tentativ",
+    "regel": "Unter Vorbehalt vorgetragen: kein Prüfverfahren dahinter, nur die Zurückhaltung des Sprechers, der die eigene Korrektur schon ankündigt."
+   }
+  ]
+ },
+ {
+  "id": 153,
+  "feld": 252,
+  "stufe": 3,
+  "satz": "Sein Modell war elegant hergeleitet, nur hatte er es nie an der ___ geprüft.",
+  "antwort": "Empirie",
+  "frage": "Worauf stützt sich das Urteil?",
+  "woerter": [
+   {
+    "wort": "Augenschein",
+    "regel": "Ein einziger Blick, unmittelbar und ungeprüft — deshalb sagt man vorsichtig: dem Augenschein NACH."
+   },
+   {
+    "wort": "Empirie",
+    "regel": "Nicht ein Blick, sondern viele, systematisch gesammelt. Der Einzelfall zählt hier nichts."
+   },
+   {
+    "wort": "Evidenz",
+    "regel": "Die Belege selbst und ihre Tragkraft — nicht woher sie stammen, sondern ob sie die Behauptung halten."
+   },
+   {
+    "wort": "Indizienbeweis",
+    "regel": "Ein direkter Beleg fehlt: Erst die geschlossene Kette von Verdachtsmomenten trägt den Schluss."
+   }
+  ]
+ },
+ {
+  "id": 271,
+  "feld": 316,
+  "stufe": 3,
+  "satz": "Der ___ um das Erbe flammte bei jedem Weihnachtsessen auf, und doch kam wieder jeder.",
+  "antwort": "Zwist",
+  "frage": "Uneinigkeit — reicht sie nur bis zur Sache, bis zur Beziehung oder spaltet sie die Gruppe?",
+  "woerter": [
+   {
+    "wort": "Dissens",
+    "regel": "Nur die Sache steht auseinander, die Beziehung bleibt heil: Man benennt die Differenz offen und arbeitet weiter. Falsch, sobald Feindschaft im Spiel ist."
+   },
+   {
+    "wort": "Zwist",
+    "regel": "Aus der Sachdifferenz ist offener Streit zwischen Parteien geworden, der weiterschwelt: Es gibt einen Streitgegenstand — aber noch keinen Bruch."
+   },
+   {
+    "wort": "Zwietracht",
+    "regel": "Nicht die Sache, der Zusammenhalt ist vergiftet: Sie wird gesät, wirkt ohne Anlass fort und spaltet die Gemeinschaft. Falsch für einen Streit zu zweit."
+   },
+   {
+    "wort": "Polarisierung",
+    "regel": "Die Gruppe sortiert sich in genau zwei Lager, die Mitte verschwindet. Neu ist nicht die Schärfe, sondern die Sortierung — falsch, wo nur zwei Personen streiten."
+   },
+   {
+    "wort": "Zerwürfnis",
+    "regel": "Der Bruch ist vollzogen: Nicht die Sache ist zerbrochen, sondern die Beziehung, meist endgültig. Danach spricht man nicht mehr miteinander."
+   }
+  ]
+ },
+ {
+  "id": 272,
+  "feld": 240,
+  "stufe": 3,
+  "satz": "Seit der verrissenen Rezension führen die beiden Kritiker eine ___: Jede Kolumne ist eine Retourkutsche.",
+  "antwort": "Fehde",
+  "frage": "Woran hängt der Konflikt — an der Sache, am Anlass, an der Person, oder ist er schon vorbei?",
+  "woerter": [
+   {
+    "wort": "Dissens",
+    "regel": "Die Uneinigkeit betrifft die Sachfrage, nicht die Personen: Man schätzt einander und ist verschiedener Meinung. Falsch, sobald das Verhältnis beschädigt ist."
+   },
+   {
+    "wort": "Zwist",
+    "regel": "Es wird gestritten, aber um etwas: Der Streit hängt an Anlässen, die sich ausräumen ließen, und die Beziehung hält ihn aus. Falsch für den endgültigen Bruch."
+   },
+   {
+    "wort": "Fehde",
+    "regel": "Der Anlass ist gleichgültig geworden, die Gegnerschaft richtet sich auf die Person und nährt sich selbst — über Jahre. Falsch für den einmaligen Zusammenstoß."
+   },
+   {
+    "wort": "Zerwürfnis",
+    "regel": "Nicht der Streit, sein Ergebnis: Man streitet nicht mehr, weil man nicht mehr miteinander verkehrt. Falsch, solange die Parteien noch aufeinander einreden."
+   }
+  ]
+ },
+ {
+  "id": 270,
+  "feld": 316,
+  "stufe": 3,
+  "satz": "Seit dem ___ von 2019 gehen Vater und Tochter nicht einmal mehr zu denselben Beerdigungen.",
+  "antwort": "Zerwürfnis",
+  "frage": "Uneinigkeit — reicht sie nur bis zur Sache, bis zur Beziehung oder spaltet sie die Gruppe?",
+  "woerter": [
+   {
+    "wort": "Dissens",
+    "regel": "Nur die Sache steht auseinander, die Beziehung bleibt heil: Man benennt die Differenz offen und arbeitet weiter. Falsch, sobald Feindschaft im Spiel ist."
+   },
+   {
+    "wort": "Zwist",
+    "regel": "Aus der Sachdifferenz ist offener Streit zwischen Parteien geworden, der weiterschwelt: Es gibt einen Streitgegenstand — aber noch keinen Bruch."
+   },
+   {
+    "wort": "Zwietracht",
+    "regel": "Nicht die Sache, der Zusammenhalt ist vergiftet: Sie wird gesät, wirkt ohne Anlass fort und spaltet die Gemeinschaft. Falsch für einen Streit zu zweit."
+   },
+   {
+    "wort": "Polarisierung",
+    "regel": "Die Gruppe sortiert sich in genau zwei Lager, die Mitte verschwindet. Neu ist nicht die Schärfe, sondern die Sortierung — falsch, wo nur zwei Personen streiten."
+   },
+   {
+    "wort": "Zerwürfnis",
+    "regel": "Der Bruch ist vollzogen: Nicht die Sache ist zerbrochen, sondern die Beziehung, meist endgültig. Danach spricht man nicht mehr miteinander."
+   }
+  ]
+ },
+ {
+  "id": 1717,
+  "feld": 316,
+  "stufe": 3,
+  "satz": "Man protokollierte den ___ beim Tempolimit und arbeitete am nächsten Punkt der Tagesordnung weiter.",
+  "antwort": "Dissens",
+  "frage": "Uneinigkeit — reicht sie nur bis zur Sache, bis zur Beziehung oder spaltet sie die Gruppe?",
+  "woerter": [
+   {
+    "wort": "Dissens",
+    "regel": "Nur die Sache steht auseinander, die Beziehung bleibt heil: Man benennt die Differenz offen und arbeitet weiter. Falsch, sobald Feindschaft im Spiel ist."
+   },
+   {
+    "wort": "Zwist",
+    "regel": "Aus der Sachdifferenz ist offener Streit zwischen Parteien geworden, der weiterschwelt: Es gibt einen Streitgegenstand — aber noch keinen Bruch."
+   },
+   {
+    "wort": "Zwietracht",
+    "regel": "Nicht die Sache, der Zusammenhalt ist vergiftet: Sie wird gesät, wirkt ohne Anlass fort und spaltet die Gemeinschaft. Falsch für einen Streit zu zweit."
+   },
+   {
+    "wort": "Polarisierung",
+    "regel": "Die Gruppe sortiert sich in genau zwei Lager, die Mitte verschwindet. Neu ist nicht die Schärfe, sondern die Sortierung — falsch, wo nur zwei Personen streiten."
+   },
+   {
+    "wort": "Zerwürfnis",
+    "regel": "Der Bruch ist vollzogen: Nicht die Sache ist zerbrochen, sondern die Beziehung, meist endgültig. Danach spricht man nicht mehr miteinander."
+   }
+  ]
+ },
+ {
+  "id": 7,
+  "feld": 242,
+  "stufe": 3,
+  "satz": "Drei Ministerien, zwei Verbände, ein Wahlkampf – in dieser ___ wusste niemand mehr, wer was wollte.",
+  "antwort": "Gemengelage",
+  "frage": "Es geht nicht weiter — woran hakt es?",
+  "woerter": [
+   {
+    "wort": "Gemengelage",
+    "regel": "Nichts zwingt dich; es ist nur zu unübersichtlich — zu viele Interessen greifen ineinander."
+   },
+   {
+    "wort": "Zielkonflikt",
+    "regel": "Die Lage ist völlig klar — nur schließen zwei berechtigte Ziele einander aus. Kein Leiden, sondern Sachlogik."
+   },
+   {
+    "wort": "Dilemma",
+    "regel": "Du musst wählen, und beide Wege sind schlecht. Die Entscheidung steht noch aus."
+   },
+   {
+    "wort": "Zwickmühle",
+    "regel": "Du steckst schon drin: Jeder Zug, den du jetzt machst, verschlechtert deine Lage weiter."
+   },
+   {
+    "wort": "Patt",
+    "regel": "Es liegt nicht an dir: Zwei Seiten blockieren sich gegenseitig, keiner kann noch ziehen."
+   }
+  ]
+ },
+ {
+  "id": 1151,
+  "feld": 546,
+  "stufe": 3,
+  "satz": "Am Tisch fiel ihr das rettende ___ ein, und am Morgen danach wusste es niemand mehr.",
+  "antwort": "Bonmot",
+  "frage": "Ein Satz wird zitiert — trägt ihn die Form, der Inhalt, der Urheber oder der Moment?",
+  "woerter": [
+   {
+    "wort": "Aphorismus",
+    "regel": "Die Form trägt: eine geschriebene literarische Gattung, kunstvoll gebaut, gern paradox. Er will überraschen und nachklingen — nicht belehren, nicht die Runde gewinnen."
+   },
+   {
+    "wort": "Sentenz",
+    "regel": "Der Inhalt trägt: Sie behauptet eine allgemeine Lebenswahrheit und meint es ernst — sie belehrt, wo der Aphorismus bloß zuspitzt."
+   },
+   {
+    "wort": "Diktum",
+    "regel": "Der Urheber trägt: Zitiert wird der Satz, weil DIESER Kopf ihn gesagt hat, meist zu einer bestimmten Sache. Ohne den Namen bliebe nichts übrig."
+   },
+   {
+    "wort": "Bonmot",
+    "regel": "Der Moment trägt: gesprochen, gesellig, funkelnd zugespitzt. Er will die Runde gewinnen, nicht überdauern — danach ist er verbraucht."
+   }
+  ]
+ },
+ {
+  "id": 782,
+  "feld": 802,
+  "stufe": 3,
+  "satz": "Für den Ballsaal ließ die Stiftung jede Leuchte nach Fotos von 1912 ___ nachbauen.",
+  "antwort": "stilecht",
+  "frage": "Woher bezieht ein Werk seine Formen — und wie geht es mit fremden Quellen um?",
+  "woerter": [
+   {
+    "wort": "eklektisch",
+    "regel": "Nur wenn aus vielen Quellen zugleich geschöpft wird, ohne sich einer zu verschreiben: Bauhaus neben Barock — ob das Offenheit oder Beliebigkeit ist, lässt das Wort bewusst offen."
+   },
+   {
+    "wort": "epigonal",
+    "regel": "Nur bei EINEM nachgeahmten Vorbild und fehlender eigener Kraft: Der Stil stimmt, aber er gehört einem anderen — immer abwertend."
+   },
+   {
+    "wort": "stilecht",
+    "regel": "Nur wenn ein einziger Stil konsequent getroffen ist: Treue zur Vorlage als Können, nicht als Mangel — Fremdes hat hier nichts zu suchen."
+   },
+   {
+    "wort": "genuin",
+    "regel": "Nur wenn gar kein fremder Fundus im Spiel ist: Die Form stammt aus der Sache selbst, nicht aus dem Zitatenschatz anderer."
+   }
+  ]
+ },
+ {
+  "id": 189,
+  "feld": 370,
+  "stufe": 3,
+  "satz": "Kaum war der Fürst zurück im Schloss, begann die ___: Zensur, Adelsprivilegien, entlassene Beamte.",
+  "antwort": "Restauration",
+  "frage": "Was geschieht mit dem Alten — und wer treibt es?",
+  "woerter": [
+   {
+    "wort": "Erneuerung",
+    "regel": "Die Sache bleibt, ihre Substanz wird ausgetauscht — repariert, aufgefrischt, ersetzt."
+   },
+   {
+    "wort": "Renaissance",
+    "regel": "Niemand stellt sie her: Etwas längst Aufgegebenes kommt von selbst zurück und wird wieder geschätzt."
+   },
+   {
+    "wort": "Restauration",
+    "regel": "Das Alte wird wieder eingesetzt — von oben und gegen den Lauf der Dinge. Wer das Wort benutzt, meint meist Rückschritt."
+   }
+  ]
+ },
+ {
+  "id": 186,
+  "feld": 377,
+  "stufe": 3,
+  "satz": "Erst die Nachgeborenen zogen den Strich: Was 1789 begann und 1815 endete, gilt ihnen als eigene ___.",
+  "antwort": "Epoche",
+  "frage": "Was hält den Zeitabschnitt zusammen — der Verlauf, das Gepräge oder die eine prägende Kraft?",
+  "woerter": [
+   {
+    "wort": "Phase",
+    "regel": "Der Verlauf macht sie: ein Abschnitt in etwas Größerem, das nach ihr weiterläuft — und sie kann wiederkommen. Über den Charakter der Zeit sagt sie nichts; sie passt auch auf Krankheit und Projekt."
+   },
+   {
+    "wort": "Epoche",
+    "regel": "Das Gepräge macht sie: ein eigener Geist, ein Stil — Barock, Romantik. Ihre Grenze zieht erst der Rückblick; wer drinsteckt, merkt ihr Ende nicht und benennt sie nicht."
+   },
+   {
+    "wort": "Zeitalter",
+    "regel": "Die eine beherrschende Kraft macht es: Dampf, Aufklärung, Rechner. Die Ränder bleiben unscharf, und man kann es benennen, während man mitten darin steht."
+   }
+  ]
+ },
+ {
+  "id": 566,
+  "feld": 518,
+  "stufe": 3,
+  "satz": "Zwischen dem Davor und dem Danach gibt es für die Familie keine Brücke mehr; der Unfall war die ___.",
+  "antwort": "Zäsur",
+  "frage": "Was genau bricht: die Richtung, der Zusammenhang, die Strukturen, die Epoche, die Deutung?",
+  "woerter": [
+   {
+    "wort": "Wendepunkt",
+    "regel": "Ein Punkt im Verlauf, an dem die Richtung kippt: Dieselbe Größe fällt jetzt, statt zu steigen. Ohne ein Vorher und Nachher derselben Sache kein Wendepunkt."
+   },
+   {
+    "wort": "Zäsur",
+    "regel": "Kein Richtungswechsel, sondern ein Schnitt: ein Davor und ein Danach, ab hier zählt man neu. Wohin es danach geht, sagt das Wort gerade nicht."
+   },
+   {
+    "wort": "Umbruch",
+    "regel": "Kein Punkt, sondern eine Phase: Die alten Strukturen lösen sich auf, während man zusieht — das Neue steht noch nicht."
+   },
+   {
+    "wort": "Zeitenwende",
+    "regel": "Nicht ein Verlauf endet, sondern die Regeln, unter denen alle Verläufe liefen: Danach zählt man anders. Für ein einzelnes Ereignis zu dick aufgetragen."
+   },
+   {
+    "wort": "Paradigmenwechsel",
+    "regel": "Nicht die Welt ändert sich, sondern die Brille: Dieselben Tatsachen werden plötzlich anders gedeutet. Falsch, wo sich die Verhältnisse selbst wandeln."
+   }
+  ]
+ },
+ {
+  "id": 880,
+  "feld": 464,
+  "stufe": 3,
+  "satz": "Der Vorstand beschloss die ___: Zwei Werke werden zusammengelegt, das Produkt bleibt dasselbe.",
+  "antwort": "Restrukturierung",
+  "frage": "Umbau, Wesenswechsel, subjektloses Geschehen oder bloßer Austausch?",
+  "woerter": [
+   {
+    "wort": "Restrukturierung",
+    "regel": "Beschlossen und meist schmerzhaft, aber das Geschäft bleibt dasselbe: Bereiche werden zusammengelegt, Stellen fallen weg."
+   },
+   {
+    "wort": "Transformation",
+    "regel": "Kein Umbau, sondern ein Wesenswechsel: Am Ende tut das Haus etwas anderes als vorher."
+   },
+   {
+    "wort": "Umbruch",
+    "regel": "Hat kein Subjekt: Niemand beschließt einen Umbruch, er geschieht — die alten Strukturen halten dem Druck nicht mehr stand."
+   },
+   {
+    "wort": "Erneuerung",
+    "regel": "Ersetzen statt Umbauen: Was verbraucht war, wird ausgetauscht — Struktur und Ausrichtung bleiben."
+   }
+  ]
+ },
+ {
+  "id": 735,
+  "feld": 423,
+  "stufe": 3,
+  "satz": "Am Grab standen Abgeordnete jeder ___ — der Streit über den Haushalt ruhte für einen Vormittag.",
+  "antwort": "Couleur",
+  "frage": "Meint es das Lager, den nachweisbaren Ursprung oder den fertigen Charakter?",
+  "woerter": [
+   {
+    "wort": "Couleur",
+    "regel": "Die Zugehörigkeit: zu welchem Lager, welcher Richtung. Fast nur weltanschaulich — und ohne Vorwurf: gleich welcher Couleur."
+   },
+   {
+    "wort": "Provenienz",
+    "regel": "Die Herkunft: aus welcher Schule, Werkstatt, Denktradition etwas stammt. Nachweisbar, nicht bloß behauptet."
+   },
+   {
+    "wort": "Gepräge",
+    "regel": "Weder Lager noch Ursprung, sondern das Ergebnis: der Charakter, den etwas dauerhaft trägt."
+   }
+  ]
+ },
+ {
+  "id": 624,
+  "feld": 390,
+  "stufe": 3,
+  "satz": "Der Saal ist ___: Hier wurde 1949 verhandelt — heute tagt darin ein Kegelverein.",
+  "antwort": "geschichtsträchtig",
+  "frage": "Blickt es zurück, prägt es, beginnt es eine Zeit oder währt es Jahrhunderte?",
+  "woerter": [
+   {
+    "wort": "geschichtsträchtig",
+    "regel": "Nach hinten aufgeladen: Hier ist Geschichte passiert — über die Wirkung in die Zukunft sagt es nichts."
+   },
+   {
+    "wort": "epochal",
+    "regel": "Nach vorn gerichtet: Es prägt seine Epoche und wirkt über sie hinaus — beendet sie aber nicht."
+   },
+   {
+    "wort": "epochemachend",
+    "regel": "Eine Stufe darüber: Mit ihm beginnt die neue Zeit, die alte ist damit vorbei."
+   },
+   {
+    "wort": "säkular",
+    "regel": "Kein Urteil über den Rang, ein Maß für die Frist: Die Wirkung zieht sich über Jahrhunderte. (Das Wort heißt auch 'weltlich' — hier nicht gemeint.)"
+   }
+  ]
+ },
+ {
+  "id": 181,
+  "feld": 284,
+  "stufe": 3,
+  "satz": "Ihr Anspruch auf Anerkennung mochte berechtigt sein, ___ war er nicht — kein Gericht nimmt so etwas an.",
+  "antwort": "justiziabel",
+  "frage": "Ein Anspruch — worauf beruft er sich?",
+  "woerter": [
+   {
+    "wort": "regelkonform",
+    "regel": "Nur die Form stimmt: Er verstößt gegen keine Vorschrift. Ob er berechtigt ist, sagt das Wort nicht — auch Schädliches kann regelkonform sein."
+   },
+   {
+    "wort": "legitim",
+    "regel": "Er wird als berechtigt anerkannt — dafür braucht es keinen Paragrafen. Legitimes kann sogar gegen die geltende Regel stehen."
+   },
+   {
+    "wort": "justiziabel",
+    "regel": "Ein Gericht kann darüber entscheiden. Das sagt nichts darüber, wer recht bekommt — und vieles Legitime ist gerade nicht justiziabel."
+   }
+  ]
+ },
+ {
+  "id": 29,
+  "feld": 257,
+  "stufe": 3,
+  "satz": "Der Zentralstaat handelt hier ___: Er springt erst ein, wenn die Kommune es nicht mehr schafft.",
+  "antwort": "subsidiär",
+  "frage": "Wie zwingend gilt eine Regel?",
+  "woerter": [
+   {
+    "wort": "obligatorisch",
+    "regel": "Immer und für alle: Es gibt keinen Fall, in dem man es weglassen darf."
+   },
+   {
+    "wort": "dispositiv",
+    "regel": "Gilt nur, solange die Beteiligten nichts anderes vereinbaren — die Regel ist abwählbar."
+   },
+   {
+    "wort": "subsidiär",
+    "regel": "Greift nur im Ausfall: Erst wenn die untere Ebene nicht mehr reicht, kommt die höhere. Ausnahme, nicht Regel."
+   },
+   {
+    "wort": "komplementär",
+    "regel": "Tritt gleichrangig NEBEN das andere und ergänzt es — sie ersetzt nichts und springt für nichts ein."
+   }
+  ]
+ },
+ {
+  "id": 161,
+  "feld": 259,
+  "stufe": 3,
+  "satz": "Aus zweihundert Fällen leitete die Kommission ihre Regel ___ ab — ein einziger Ausreißer hätte sie gekippt.",
+  "antwort": "induktiv",
+  "frage": "Wie kommt der Gedanke zu seinem Schluss — von oben, von unten, schrittweise oder vorgreifend?",
+  "woerter": [
+   {
+    "wort": "deduktiv",
+    "regel": "Von oben nach unten: Aus der Regel folgt der Einzelfall. Stimmt die Prämisse, ist der Schluss zwingend — kein Gegenbeispiel möglich. Falsch, wo aus Fällen erst die Regel gewonnen wird."
+   },
+   {
+    "wort": "induktiv",
+    "regel": "Von unten nach oben: aus vielen Einzelfällen die Regel. Nie zwingend — ein Gegenbeispiel genügt. Falsch, wo der Fall bereits aus einer geltenden Regel folgt."
+   },
+   {
+    "wort": "diskursiv",
+    "regel": "Nicht die Richtung zählt, sondern der Weg: Schritt für Schritt abwägend, jeder Zwischenschritt begehbar. Das Gegenteil ist die Eingebung, nicht der Fehlschluss."
+   },
+   {
+    "wort": "spekulativ",
+    "regel": "Kein Verfahren, ein Vorgriff: Der Schluss geht weiter, als die Belege tragen. Falsch für jede Begründung, die ihre Schritte offenlegt und sich prüfen lässt."
+   }
+  ]
+ },
+ {
+  "id": 262,
+  "feld": 313,
+  "stufe": 3,
+  "satz": "Im Konflikt zwischen Haushalt und Bündnistreue berief sich der Kanzler auf den ___ der Außenpolitik.",
+  "antwort": "Primat",
+  "frage": "Eine Seite steht oben — bloßer Vorsprung, erlittene Macht, anerkannte Führung oder Vorrang?",
+  "woerter": [
+   {
+    "wort": "Übergewicht",
+    "regel": "Nur ein messbarer Vorsprung: Er reicht, um eine Abstimmung zu kippen — nicht, um zu bestimmen. Noch keine Herrschaft."
+   },
+   {
+    "wort": "Dominanz",
+    "regel": "Sichtbares Überragen in der Praxis — im Zweikampf, im Markt, im Gespräch. Es entsteht keine Ordnung und niemand erkennt etwas an; das Wort sagt nur, wer oben liegt."
+   },
+   {
+    "wort": "Vorherrschaft",
+    "regel": "Die Übermacht engt ein: Den anderen bleibt kaum Handlungsfreiheit. Sie wird erlitten, nicht anerkannt — genau darin liegt der Unterschied zur Hegemonie."
+   },
+   {
+    "wort": "Hegemonie",
+    "regel": "Führung mit Zustimmung: Die anderen erkennen sie an und ordnen sich in ihr Gefüge ein. Falsch, wo bloß einer der Stärkere ist und ihm niemand folgt."
+   },
+   {
+    "wort": "Primat",
+    "regel": "Kein Machtwort, ein Rangwort: Es misst keine Stärke, sondern sagt, was im Konflikt den Ausschlag geben soll — der Primat der Politik."
+   }
+  ]
+ }
+]

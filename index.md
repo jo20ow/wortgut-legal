@@ -9,7 +9,7 @@ title: Wortgut
 
 Wortgut ist für deutsche Muttersprachler — kein Sprachkurs. Es macht deinen Wortschatz *größer und schärfer*: neue treffende Wörter, und die Grenze zum Nachbarwort, damit du genau das sagst, was du meinst.
 
-[**Im App Store laden**](https://apps.apple.com/app/id6763940052) · Für Android bald verfügbar
+[**Im App Store laden**]({% include applink.html ct="web-start" %}) · Für Android [suchen wir Testpersonen](mailto:support@wortgut.app?subject=Android-Test)
 
 ## Zwei Dinge, die Wortgut kann
 
@@ -25,6 +25,8 @@ Wortgut ist für deutsche Muttersprachler — kein Sprachkurs. Es macht deinen W
 - Jeden Tag fünf neue Wörter und fünf Übungen gratis, die ganze Bibliothek offen
 
 ## Probier es gleich aus
+
+[**Zum Wortschatz-Test**](/test/): zwölf Sätze, mehrere Wörter passen, eines trifft.
 
 Zu 30 ähnlichen Wörtern findest du hier die kurze Antwort, Beispiele und eine kleine Übung:
 

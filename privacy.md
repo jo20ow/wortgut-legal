@@ -90,11 +90,15 @@ Die Website liegt bei **GitHub Pages**, einem Dienst der GitHub, Inc., 88 Colin 
 
 Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO. Unser Interesse ist, die Website sicher und zuverlässig bereitzustellen. Dabei können Daten in die USA gelangen. GitHub ist nach eigenen Angaben unter dem EU-U.S. Data Privacy Framework zertifiziert. Einzelheiten und Angaben zur Speicherdauer finden Sie in der [Datenschutzerklärung von GitHub](https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement).
 
-Die Website setzt **keine Cookies**, misst keine Besuche und lädt keine Schriften oder Skripte von Dritten. Die Übungen laufen in Ihrem Browser, Ihre Antworten werden weder gespeichert noch übertragen. Auf Apple-Geräten kann der Browser Safari oben einen Hinweis auf die App einblenden. Diesen Hinweis erzeugt Safari selbst.
+Die Website setzt **keine Cookies**, misst keine Besuche und lädt keine Schriften oder Skripte von Dritten. Die Übungen und der Wortschatz-Test laufen in Ihrem Browser, Ihre Antworten werden weder gespeichert noch übertragen. Schicken Sie einen Test weiter, stehen im Link nur die Nummer des Tests und Ihre Punktzahl. Auf Apple-Geräten kann der Browser Safari oben einen Hinweis auf die App einblenden. Diesen Hinweis erzeugt Safari selbst.
+
+Unsere Links zum App Store können eine Kampagnenkennung enthalten, zum Beispiel „web-test“. Apple zeigt uns dazu nur zusammengefasste Zahlen, etwa wie viele Downloads über einen Weg kamen. Einzelne Personen können wir daran nicht erkennen.
 
 ## 12. Wenn Sie uns schreiben
 
 Schreiben Sie uns eine E-Mail, verarbeiten wir Ihre Adresse und Ihre Nachricht, um Ihnen zu antworten. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO, wenn es um Ihren Vertrag über die App geht, sonst Art. 6 Abs. 1 lit. f DSGVO. Unser Interesse ist dann, Ihre Anfrage zu beantworten. Unser E-Mail-Postfach liegt bei der Proton AG in der Schweiz. Für die Schweiz hat die EU-Kommission ein angemessenes Datenschutzniveau festgestellt. Wir löschen Ihre Nachricht, sobald sie nicht mehr gebraucht wird und keine gesetzliche Aufbewahrungspflicht besteht.
+
+Melden Sie sich für den Test der Android-App, tragen wir Ihre E-Mail-Adresse in die Testerliste bei Google Play ein, damit Google Ihnen die Testversion freischaltet. Das geschieht nur auf Ihre Meldung hin (Art. 6 Abs. 1 lit. a DSGVO). Sie können jederzeit absagen, dann entfernen wir Ihre Adresse.
 
 ## 13. Ihre Rechte nach DSGVO
 

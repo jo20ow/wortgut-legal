@@ -3,6 +3,8 @@ description: Drück aus, was du wirklich meinst.
 url: "https://wortgut.app"
 lang: de
 app_id: "6763940052"
+# Anbieter-Kennung aus App Store Connect (Analytics, Kampagnenlink). Leer: normale Links ohne Kampagne.
+app_pt:
 
 plugins:
   - jekyll-seo-tag
@@ -15,9 +17,18 @@ collections:
 
 defaults:
   - scope:
+      path: ""
+    values:
+      image:
+        path: /assets/teilen.png
+        width: 1200
+        height: 630
+        alt: "Welches Wort trifft? Ein Satz mit Lücke und vier ähnliche Wörter zur Auswahl."
+  - scope:
       type: unterschied
     values:
       layout: unterschied
 
 exclude:
   - README.md
+  - werkzeug/

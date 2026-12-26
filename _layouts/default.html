@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
-<meta name="apple-itunes-app" content="app-id={{ site.app_id }}">
+<meta name="apple-itunes-app" content="app-id={{ site.app_id }}{% if site.app_pt %}, affiliate-data=pt={{ site.app_pt }}&amp;ct=web-banner{% endif %}">
 {% seo %}
 <link rel="stylesheet" href="{{ '/assets/stil.css' | relative_url }}">
 </head>
@@ -13,8 +13,9 @@
 <header class="kopf">
   <a class="marke" href="/">Wortgut</a>
   <nav aria-label="Hauptmenü">
+    <a href="/test/">Test</a>
     <a href="/unterschied/">Wortunterschiede</a>
-    <a href="https://apps.apple.com/de/app/id{{ site.app_id }}">App laden</a>
+    <a href="{% include applink.html ct="web-menue" %}">App laden</a>
   </nav>
 </header>
 <main id="inhalt">
