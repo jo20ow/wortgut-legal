@@ -34,7 +34,7 @@ Die folgenden Daten werden ausschließlich in der App-Sandbox auf Ihrem Gerät a
 - **Tagesstatistiken:** Anzahl wiederholter Karten pro Tag, Streak
 - **Einstellungen:** Schwierigkeitsfilter, Sortierung der Wortliste, Erinnerungszeit, Onboarding-Status
 - **Eigene Beispielsätze**, die Sie zu einem Wort schreiben — nur lokal, ohne Auswertung
-- **Feedback-Notizen:** wenn Sie eine Antwort als „auch richtig" markieren, wird das in einer lokalen Datei (`feedback.jsonl`) auf Ihrem Gerät vermerkt
+- **Feedback-Notizen** (Android, auf iOS nur bis Version 2.1): wenn Sie eine Antwort als „auch richtig" markieren, wird das in einer lokalen Datei (`feedback.jsonl`) auf Ihrem Gerät vermerkt
 
 Diese Daten werden **nicht an uns übermittelt**. Wenn Sie die App löschen, werden sie gelöscht.
 
@@ -82,7 +82,7 @@ Die App fordert **keine Push-Benachrichtigungen** an. Erinnerungen (z.B. täglic
 
 ## 10. Löschung Ihrer Daten
 
-„Fortschritt zurücksetzen" in den Einstellungen löscht die Lerndaten. Die **Deinstallation der App entfernt alle** oben genannten Daten restlos, einschließlich der Feedback-Datei.
+„Fortschritt zurücksetzen" in den Einstellungen löscht Lernfortschritt und Statistiken. Ihre eigenen Beispielsätze und Einstellungen bleiben dabei erhalten. Die **Deinstallation der App entfernt alle** oben genannten Daten restlos, einschließlich der Feedback-Datei.
 
 ## 11. Website wortgut.app
 

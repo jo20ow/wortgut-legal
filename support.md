@@ -24,11 +24,11 @@ Nach der Kündigung bleibt der Plus-Zugriff bis zum Ende des bezahlten Zeitraums
 
 ### Ich habe Wortgut Plus auf einem Gerät gekauft, aber auf einem anderen Gerät ist Plus nicht freigeschaltet.
 
-Tippen Sie in der App auf das Profilsymbol → „Käufe wiederherstellen". Stellen Sie sicher, dass Sie auf beiden Geräten mit derselben Apple-ID angemeldet sind.
+Tippen Sie in der App oben auf das Zahnrad und dann auf „Käufe wiederherstellen". Stellen Sie sicher, dass Sie auf beiden Geräten mit derselben Apple-ID angemeldet sind.
 
 ### Ich glaube, eine Antwort in einer Übung wurde fälschlich als falsch markiert.
 
-In der Quiz-Ansicht erscheint nach einer falsch markierten Antwort der Link „Meine Antwort ist auch richtig". Mit einem Tap markieren Sie das Item — wir prüfen solche Hinweise und ergänzen alternative Antworten in zukünftigen App-Updates.
+Schreiben Sie uns an [support@wortgut.app](mailto:support@wortgut.app). Nennen Sie bitte die Aufgabe und Ihre Antwort, am besten mit einem Bildschirmfoto. Wir prüfen jeden Hinweis und berichtigen Fehler mit einem der nächsten Updates.
 
 ### Ich möchte eine Erstattung.
 
@@ -36,11 +36,11 @@ Erstattungen werden ausschließlich von Apple bearbeitet. Bitte stellen Sie Ihre
 
 ### Werden meine Lerndaten zwischen meinen Geräten synchronisiert?
 
-In der aktuellen Version (v1.0) werden Lernfortschritt und Einstellungen lokal auf jedem Gerät gespeichert. Eine geräteübergreifende Synchronisation über iCloud ist für eine zukünftige Version geplant.
+Nein. Lernfortschritt und Einstellungen liegen nur auf dem Gerät, auf dem Sie lernen.
 
 ### Kann ich Wortgut auf meinem iPad nutzen?
 
-Wortgut ist für das iPhone optimiert. Die App ist auf dem iPad nicht regulär verfügbar.
+Wortgut ist für das iPhone gemacht. Auf dem iPad lässt sich die App laden, sie erscheint dort aber in der iPhone-Ansicht.
 
 ## Weitere Informationen
 

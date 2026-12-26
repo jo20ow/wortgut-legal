@@ -6,14 +6,17 @@ permalink: /terms/
 
 # Nutzungsbedingungen — Wortgut
 
-**Stand:** 26. April 2026
+**Stand:** 26. Dezember 2026
 
 ## 1. Geltungsbereich
 
 Diese Nutzungsbedingungen gelten für die Nutzung der iOS-Anwendung **Wortgut** (im Folgenden „App"). Anbieter ist:
 
-Johannes Weisser
-Frankfurt am Main, Deutschland
+Johannes Weisser<br>
+c/o MDC#weisser<br>
+Welserstraße 3<br>
+87463 Dietmannsried<br>
+Deutschland<br>
 E-Mail: [support@wortgut.app](mailto:support@wortgut.app)
 
 Die App wird ausschließlich über den Apple App Store vertrieben. Es gelten ergänzend die [Lizenzbestimmungen für Apple-Endbenutzer](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/).
@@ -22,8 +25,8 @@ Die App wird ausschließlich über den Apple App Store vertrieben. Es gelten erg
 
 Wortgut ist eine Lern-App für gehobenen deutschen Wortschatz. Die App enthält:
 
-- einen kostenlosen Bereich („Free") mit 50 ausgewählten Wörtern und allen Übungsmodi auf diese Wörter
-- ein optionales Abonnement („Wortgut Plus") mit Zugriff auf alle Wörter sowie Plus-Funktionen (Schwierigkeitsfilter, Lernhistorie pro Wort, 30-Tage-Heatmap)
+- einen kostenlosen Bereich: jeden Tag bis zu fünf neue Wörter und fünf Übungsaufgaben, dazu alle fälligen Wiederholungen und die ganze Bibliothek. Am ersten Lerntag gilt diese Tagesgrenze nicht.
+- ein optionales Abonnement („Wortgut Plus") ohne diese Tagesgrenze und mit weiteren Funktionen: Situations-Pakete, Schreibaufgaben, Lernhistorie pro Wort und eine Übersicht Ihrer Lerntage aus den letzten 13 Wochen
 - regelmäßige Inhaltsaktualisierungen für Plus-Abonnenten
 
 Wir behalten uns vor, Funktionen zu ändern, hinzuzufügen oder einzustellen.
@@ -37,7 +40,7 @@ Wortgut Plus wird in zwei Varianten angeboten:
 - **Monatlich:** Verlängert sich monatlich
 - **Jährlich:** Verlängert sich jährlich
 
-Die jeweils aktuellen Preise werden vor dem Kauf in der App angezeigt.
+Die jeweils aktuellen Preise werden vor dem Kauf in der App angezeigt. Gibt es eine kostenlose Testphase, nennt die App vor dem Kauf auch deren Dauer.
 
 ### 3.2 Automatische Verlängerung
 
@@ -67,7 +70,7 @@ Die in der App enthaltenen Wörter, Definitionen, Beispielsätze und Übungen si
 
 ### 4.2 Ihre Eingaben
 
-Wenn Sie über die Feedback-Funktion eine Antwort als „auch richtig" markieren, wird dies lokal auf Ihrem Gerät gespeichert. Wir haben darauf keinen Zugriff, sofern Sie uns die Datei nicht selbst zusenden.
+Sätze und Texte, die Sie in der App schreiben, gehören Ihnen und bleiben auf Ihrem Gerät. Wir haben darauf keinen Zugriff.
 
 ## 5. Verfügbarkeit
 
@@ -95,9 +98,9 @@ Es gilt deutsches Recht unter Ausschluss des UN-Kaufrechts. Verbraucher, die in 
 
 Gerichtsstand ist — soweit gesetzlich zulässig — Frankfurt am Main.
 
-## 9. Online-Streitbeilegung
+## 9. Verbraucherschlichtung
 
-Die EU-Kommission stellt eine Plattform zur Online-Streitbeilegung bereit: [ec.europa.eu/consumers/odr](https://ec.europa.eu/consumers/odr). Wir sind nicht verpflichtet und nicht bereit, an einem Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.
+Wir sind nicht verpflichtet und nicht bereit, an einem Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.
 
 ## 10. Salvatorische Klausel
 
