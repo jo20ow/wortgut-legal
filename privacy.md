@@ -6,16 +6,19 @@ permalink: /privacy/
 
 # Datenschutzerklärung — Wortgut
 
-**Stand:** 20. September 2026
+**Stand:** 26. Dezember 2026
 
-Diese Erklärung gilt für **Wortgut für iOS** und **Wortgut für Android**. Wo sich die beiden unterscheiden, steht es ausdrücklich dabei.
+Diese Erklärung gilt für **Wortgut für iOS**, **Wortgut für Android** und die **Website wortgut.app**. Die Abschnitte 2 bis 10 beschreiben die Apps, Abschnitt 11 die Website und Abschnitt 12 Ihre E-Mails an uns. Wo sich iOS und Android unterscheiden, steht es ausdrücklich dabei.
 
 ## 1. Verantwortlicher
 
-Verantwortlich für die Datenverarbeitung in den Anwendungen **Wortgut** (iOS und Android) ist:
+Verantwortlich für die Datenverarbeitung in den Anwendungen **Wortgut** (iOS und Android) und auf der Website wortgut.app ist:
 
-Johannes Weisser
-Frankfurt am Main, Deutschland
+Johannes Weisser<br>
+c/o MDC#weisser<br>
+Welserstraße 3<br>
+87463 Dietmannsried<br>
+Deutschland<br>
 E-Mail: [support@wortgut.app](mailto:support@wortgut.app)
 
 ## 2. Überblick
@@ -81,18 +84,34 @@ Die App fordert **keine Push-Benachrichtigungen** an. Erinnerungen (z.B. täglic
 
 „Fortschritt zurücksetzen" in den Einstellungen löscht die Lerndaten. Die **Deinstallation der App entfernt alle** oben genannten Daten restlos, einschließlich der Feedback-Datei.
 
-## 11. Ihre Rechte nach DSGVO
+## 11. Website wortgut.app
 
-Da wir keine personenbezogenen Daten erheben oder speichern, gibt es bei uns keinen Datensatz, auf den sich Ihre Rechte (Auskunft, Berichtigung, Löschung, Einschränkung, Widerspruch, Datenübertragbarkeit) beziehen könnten.
+Die Website liegt bei **GitHub Pages**, einem Dienst der GitHub, Inc., 88 Colin P. Kelly Jr. St., San Francisco, USA, und der GitHub B.V., Prins Bernhardplein 200, Amsterdam, Niederlande. Wenn Sie eine Seite aufrufen, erhält GitHub technisch notwendige Daten wie Ihre IP-Adresse, den Zeitpunkt und die abgerufene Datei, um die Seite auszuliefern. Nach eigenen Angaben speichert GitHub die IP-Adresse aus Sicherheitsgründen. Wir selbst sehen diese Daten nicht und können keine einzelnen Besuche nachvollziehen.
+
+Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO. Unser Interesse ist, die Website sicher und zuverlässig bereitzustellen. Dabei können Daten in die USA gelangen. GitHub ist nach eigenen Angaben unter dem EU-U.S. Data Privacy Framework zertifiziert. Einzelheiten und Angaben zur Speicherdauer finden Sie in der [Datenschutzerklärung von GitHub](https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement).
+
+Die Website setzt **keine Cookies**, misst keine Besuche und lädt keine Schriften oder Skripte von Dritten. Die Übungen laufen in Ihrem Browser, Ihre Antworten werden weder gespeichert noch übertragen. Auf Apple-Geräten kann der Browser Safari oben einen Hinweis auf die App einblenden. Diesen Hinweis erzeugt Safari selbst.
+
+## 12. Wenn Sie uns schreiben
+
+Schreiben Sie uns eine E-Mail, verarbeiten wir Ihre Adresse und Ihre Nachricht, um Ihnen zu antworten. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO, wenn es um Ihren Vertrag über die App geht, sonst Art. 6 Abs. 1 lit. f DSGVO. Unser Interesse ist dann, Ihre Anfrage zu beantworten. Unser E-Mail-Postfach liegt bei der Proton AG in der Schweiz. Für die Schweiz hat die EU-Kommission ein angemessenes Datenschutzniveau festgestellt. Wir löschen Ihre Nachricht, sobald sie nicht mehr gebraucht wird und keine gesetzliche Aufbewahrungspflicht besteht.
+
+## 13. Ihre Rechte nach DSGVO
+
+Sie haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung und Datenübertragbarkeit.
+
+**Widerspruch:** Soweit wir Daten auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO verarbeiten, können Sie dem aus Gründen, die sich aus Ihrer besonderen Situation ergeben, jederzeit widersprechen. Eine E-Mail an [support@wortgut.app](mailto:support@wortgut.app) genügt.
+
+Ihre Lerndaten liegen nur auf Ihrem Gerät. Wir haben darauf keinen Zugriff und können sie deshalb weder einsehen noch herausgeben oder löschen. Das können Sie selbst tun, siehe Abschnitt 10.
 
 Daten, die Apple oder Google im Zuge des jeweiligen Stores oder der In-App-Käufe verarbeiten, fallen unter deren Verantwortung. Wenden Sie sich für Auskunfts- oder Löschungsansprüche bezüglich dieser Daten an Apple bzw. Google.
 
 Sie haben das Recht, sich bei einer Datenschutzaufsichtsbehörde zu beschweren — in Deutschland je nach Bundesland zuständig (Hessen: [Hessischer Beauftragter für Datenschutz und Informationsfreiheit](https://datenschutz.hessen.de)).
 
-## 12. Kontakt
+## 14. Kontakt
 
 Bei Fragen zum Datenschutz: [support@wortgut.app](mailto:support@wortgut.app)
 
-## 13. Änderungen dieser Erklärung
+## 15. Änderungen dieser Erklärung
 
-Wir können diese Datenschutzerklärung anpassen, wenn sich die App ändert. Die jeweils aktuelle Version finden Sie unter [https://wortgut.app/privacy](https://wortgut.app/privacy).
+Wir können diese Datenschutzerklärung anpassen, wenn sich die Apps oder die Website ändern. Die jeweils aktuelle Version finden Sie unter [https://wortgut.app/privacy](https://wortgut.app/privacy).

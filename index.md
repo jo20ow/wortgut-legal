@@ -35,6 +35,7 @@ Zu 30 ähnlichen Wörtern findest du hier die kurze Antwort, Beispiele und eine 
 
 ## Rechtliches
 
+- [Impressum](/impressum/)
 - [Datenschutzerklärung](/privacy/)
 - [Nutzungsbedingungen](/terms/)
 - [Support](/support/)
