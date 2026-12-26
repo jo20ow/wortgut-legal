@@ -8,7 +8,7 @@ kurz: "„Plausibel“ leuchtet ein. „Schlüssig“ folgt logisch. „Stichhal
 woerter:
   - wort: "plausibel"
     kern: "Es leuchtet ein"
-    text: "Der erste Eindruck stimmt. Geprüft hat es noch niemand."
+    text: "Auf den ersten Blick passt alles. Ob es wahr ist, sagt das Wort nicht."
     beispiel: "Die Ausrede klang plausibel, bis jemand im Fahrtenbuch nachschlug."
   - wort: "schlüssig"
     kern: "Es folgt logisch"
@@ -17,11 +17,11 @@ woerter:
   - wort: "stichhaltig"
     kern: "Es hält Einwänden stand"
     text: "Jemand hat nach Lücken gesucht und keine gefunden."
-    beispiel: "Drei Prüfer nahmen sich den Einwand vor: stichhaltig."
+    beispiel: "Drei Prüfer suchten nach Lücken in der Begründung und fanden keine: Sie war stichhaltig."
   - wort: "triftig"
     kern: "Der Grund wiegt schwer genug"
     text: "Hier zählt das Gewicht. Der Grund rechtfertigt, was du getan hast."
-    beispiel: "Wer die Sitzung schwänzt, braucht einen triftigen Grund."
+    beispiel: "Wer der Prüfung fernbleibt, braucht einen triftigen Grund."
 merk: "Plausibel klingt gut. Schlüssig folgt. Stichhaltig hält. Triftig wiegt."
 aufgaben:
   - satz: "Auf den ersten Blick wirkt die Erklärung ___. Nachgeprüft hat sie noch niemand."
@@ -46,4 +46,4 @@ app: "„plausibel“, „schlüssig“, „stichhaltig“ und „triftig“"
 
 Alle vier loben eine Begründung, aber jedes Wort verspricht etwas anderes. Am wenigsten verspricht „plausibel“: Eine Ausrede kann plausibel sein und trotzdem gelogen. „Stichhaltig“ solltest du dir aufheben, bis jemand ernsthaft widersprochen hat.
 
-„Schlüssig“ wird im Alltag oft im Sinn von „überzeugend“ gebraucht. In einer Argumentation lohnt es sich, genauer zu sein. Dann kannst du sagen: Der Gedanke ist schlüssig, aber die Voraussetzung stimmt nicht.
+„Schlüssig“ wird im Alltag oft im Sinn von „überzeugend“ gebraucht. In einer Argumentation lohnt es sich, genauer zu sein. Dann kannst du sagen: Der Gedanke ist schlüssig, aber die Voraussetzung stimmt nicht. Manche Logikbücher sind noch strenger. Dort heißt so ein Schluss nur „gültig“, und „schlüssig“ verlangt zusätzlich wahre Voraussetzungen.

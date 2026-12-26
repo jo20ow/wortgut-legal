@@ -9,7 +9,7 @@ woerter:
   - wort: "strategisch"
     kern: "Der Blick reicht bis zum Ziel"
     text: "Es gibt einen Plan, und jeder Schritt dient ihm."
-    beispiel: "Der Verzicht auf das Werk war strategisch: Er finanzierte die Übernahme, auf die sie seit Jahren hinarbeitete."
+    beispiel: "Der Verkauf des Werks war strategisch: Er finanzierte die Übernahme, auf die sie seit Jahren hinarbeitete."
   - wort: "taktisch"
     kern: "Der Blick reicht bis zum nächsten Zug"
     text: "Klug gewählt für genau diese Lage. Was danach kommt, ist eine andere Frage."

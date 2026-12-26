@@ -31,6 +31,6 @@ aufgaben:
 verwandt: ["offenbar-offensichtlich", "vermeintlich-mutmasslich", "explizit-implizit"]
 ---
 
-Im Alltag sagen viele „scheinbar“, wenn sie „anscheinend“ meinen: „Er ist scheinbar krank.“ Wer es streng liest, versteht: Er tut nur so. In einer Mail an die Chefin wird aus einer harmlosen Vermutung dann ein Vorwurf.
+Im Alltag sagen viele „scheinbar“, wenn sie „anscheinend“ meinen: „Er ist scheinbar krank.“ Wer es streng liest, versteht: In Wahrheit ist er gesund. In einer Mail an die Chefin wird aus einer harmlosen Vermutung dann ein Vorwurf.
 
-Auch die Grammatik trennt die beiden. „Scheinbar“ kann vor einem Substantiv stehen, „ein scheinbarer Widerspruch“. „Anscheinend“ kann das nicht. Es begleitet immer den ganzen Satz.
+Auch die Grammatik trennt die beiden. „Scheinbar“ kann vor einem Substantiv stehen, „ein scheinbarer Widerspruch“. „Anscheinend“ ist im heutigen Standarddeutsch fast immer Adverb: „Er hat anscheinend recht.“

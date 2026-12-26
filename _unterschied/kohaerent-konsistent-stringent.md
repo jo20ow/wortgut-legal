@@ -12,7 +12,7 @@ woerter:
     beispiel: "Über zwanzig Jahre urteilte die Kammer konsistent."
   - wort: "kohärent"
     kern: "Ein roter Faden"
-    text: "Die Teile greifen ineinander. Es fehlt nicht nur der Widerspruch, es gibt einen Zusammenhang."
+    text: "Die Teile greifen ineinander und gehören zusammen. Dass sie sich nicht widersprechen, reicht dafür nicht."
     beispiel: "Erst die Überarbeitung machte aus dem Text ein kohärentes Ganzes."
   - wort: "stringent"
     kern: "Kein Umweg"
@@ -40,4 +40,4 @@ Ein Text kann konsistent sein und trotzdem nicht kohärent. Zehn Sätze über ze
 
 Für Hausarbeiten hilft diese Aufteilung: Begriffe verwendest du konsistent, also immer in derselben Bedeutung. Deine Argumentation ist stringent. Das Kapitel als Ganzes ist kohärent.
 
-In der Sprachwissenschaft gibt es noch ein Nachbarwort. Kohäsion meint die sprachliche Verknüpfung durch Pronomen und Bindewörter, Kohärenz den Zusammenhang im Sinn.
+In der Sprachwissenschaft gibt es noch ein Nachbarwort. Kohäsion meint die sprachliche Verknüpfung, etwa durch Pronomen und Bindewörter, Kohärenz den Zusammenhang im Sinn.

@@ -4,11 +4,11 @@ description: "Weißer Schimmel, nie und nimmer, beredtes Schweigen: So untersche
 h1: "Pleonasmus, Tautologie oder Oxymoron?"
 teaser: "Doppelt, gleichrangig doppelt oder widersprüchlich."
 gruppe: "Ton und Stil"
-kurz: "Ein „Pleonasmus“ hängt ein überflüssiges Beiwort an: weißer Schimmel. Eine „Tautologie“ sagt dasselbe mit zwei gleichrangigen Wörtern: nie und nimmer. Ein „Oxymoron“ verbindet, was sich widerspricht: beredtes Schweigen."
+kurz: "Ein „Pleonasmus“ sagt etwas, das im anderen Wort schon steckt: weißer Schimmel. Eine „Tautologie“ sagt dasselbe mit zwei gleichrangigen Wörtern: nie und nimmer. Ein „Oxymoron“ verbindet, was sich widerspricht: beredtes Schweigen."
 woerter:
   - wort: "Pleonasmus"
-    kern: "Das Beiwort ist zu viel"
-    text: "Was es sagt, steckt schon im Hauptwort."
+    kern: "Ein Wort ist überflüssig"
+    text: "Was es sagt, steckt schon im anderen. Meist ist es ein Beiwort."
     beispiel: "weißer Schimmel, alter Greis"
   - wort: "Tautologie"
     kern: "Zweimal dasselbe"
@@ -18,7 +18,7 @@ woerter:
     kern: "Ein gewollter Widerspruch"
     text: "Zwei Wörter schließen sich aus, und daraus entsteht der Sinn."
     beispiel: "beredtes Schweigen, bittersüß"
-merk: "Pleonasmus: Das Beiwort kann weg. Tautologie: Eins von beiden kann weg. Oxymoron: Keins kann weg."
+merk: "Pleonasmus: Eins steckt im anderen. Tautologie: Beide sagen dasselbe. Oxymoron: Beide widersprechen sich."
 aufgaben:
   - satz: "Stilmittel in „tote Leiche“: ___."
     antwort: "Pleonasmus"

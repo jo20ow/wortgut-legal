@@ -24,9 +24,9 @@ aufgaben:
     antwort: "trivial"
     optionen: ["trivial", "banal", "profan"]
     warum: "Es geht um die Schwierigkeit."
-  - satz: "„Am Ende zählt nur die Liebe.“ Nach zweihundert Seiten ist das eine ___ Einsicht."
-    antwort: "banale"
-    optionen: ["triviale", "banale", "profane"]
+  - satz: "Technisch ist der Film brillant, aber seine Botschaft ist ___: Sei einfach du selbst."
+    antwort: "banal"
+    optionen: ["banal", "profan"]
     warum: "Der Gedanke ist abgedroschen."
   - satz: "Die Kapelle dient heute ___ Zwecken: Lager, Büro, Fahrradkeller."
     antwort: "profanen"
@@ -39,3 +39,5 @@ app: "„trivial“, „banal“ und „profan“"
 In der Mathematik ist „trivial“ ein sachliches Wort. Im Gespräch wirkt es schnell überheblich, denn es sagt auch: Das müsstest du wissen. In „Trivialliteratur“ steckt noch eine andere Abwertung, nämlich Unterhaltung ohne Anspruch.
 
 „Banal“ trifft meist härter, weil es den Gedanken selbst kleinmacht. Eine triviale Frage ist leicht, eine banale ist langweilig.
+
+Ganz sauber ist die Grenze nur in Mathematik und Technik. Sonst überschneiden sich die Wörter: Auch „triviale Weisheiten“ sind abgedroschen. Wenn es dir um den platten Gedanken geht, ist „banal“ eindeutiger.

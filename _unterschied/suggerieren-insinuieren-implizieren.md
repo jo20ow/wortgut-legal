@@ -36,6 +36,6 @@ verwandt: ["explizit-implizit", "ironisch-sarkastisch-zynisch", "vermeintlich-mu
 app: "„suggerieren“ und „insinuieren“"
 ---
 
-Achte auf die Absicht. Suggerieren und insinuieren kann nur jemand, der etwas erreichen will, und sei es durch ein Bild. Implizieren können auch bloße Sätze und Tatsachen.
+Achte auf die Absicht. Hinter „suggerieren“ vermutet man meist eine, auch wenn Bilder oder Zahlen das tun: „Die Grafik suggeriert einen Zusammenhang.“ Hinter „insinuieren“ steckt immer eine. „Implizieren“ kommt ohne aus.
 
 „Insinuieren“ ist selbst ein scharfes Wort. Wer dir vorwirft, du insinuierst etwas, sagt damit: Du unterstellst hintenherum und stehst nicht dazu. Wenn du nur meinst, dass etwas missverständlich klang, ist „suggerieren“ oder „nahelegen“ fairer.

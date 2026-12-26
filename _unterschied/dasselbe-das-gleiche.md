@@ -9,7 +9,7 @@ woerter:
   - wort: "dasselbe"
     kern: "Ein einziges Exemplar"
     text: "Die Sache gibt es nur einmal, und alle haben mit genau ihr zu tun."
-    beispiel: "Die Zwillinge tragen dasselbe Kleid, es hängt abwechselnd in beiden Schränken."
+    beispiel: "Die Zwillinge tragen abwechselnd dasselbe Kleid, sie haben nur eins."
   - wort: "das gleiche"
     kern: "Zwei Exemplare derselben Art"
     text: "Die Dinge stimmen in allem Wichtigen überein, aber es sind mehrere."
@@ -35,4 +35,4 @@ Im Alltag geht beides durcheinander, und meist versteht man sich trotzdem. Wer s
 
 Genau sein solltest du dort, wo ein Missverständnis droht. „Beide tranken aus demselben Glas“ ist etwas anderes als „Beide tranken aus dem gleichen Glas“.
 
-Zur Schreibweise: „derselbe, dieselbe, dasselbe“ schreibst du zusammen, „der gleiche, die gleiche, das gleiche“ getrennt. Folgt kein Substantiv mehr, wird es groß: „Ich nehme das Gleiche.“
+Zur Schreibweise: „derselbe, dieselbe, dasselbe“ schreibst du zusammen und immer klein. „Am selben Tag“ und „im selben Haus“ stehen getrennt. „Das Gleiche“ schreibst du groß, wenn es für sich allein steht: „Ich nehme das Gleiche.“ Ist ein genanntes Substantiv mitgemeint, bleibt es klein: „Dein Rad ist toll, ich will das gleiche.“

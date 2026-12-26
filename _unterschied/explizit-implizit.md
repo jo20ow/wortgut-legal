@@ -31,7 +31,7 @@ aufgaben:
 verwandt: ["anscheinend-scheinbar", "suggerieren-insinuieren-implizieren", "ambiguitaet-ambivalenz"]
 ---
 
-Aus dem Impliziten entstehen die meisten Missverständnisse. „Es zieht“ ist explizit eine Feststellung und implizit die Bitte, das Fenster zu schließen. Wer nur das Explizite hört, bleibt sitzen.
+Aus dem Impliziten entstehen viele Missverständnisse. „Es zieht“ ist explizit eine Feststellung und implizit die Bitte, das Fenster zu schließen. Wer nur das Explizite hört, bleibt sitzen.
 
 In der Psychologie trennt man so zwei Arten von Wissen. Explizites Wissen kannst du in Worte fassen, etwa Jahreszahlen. Implizites Wissen zeigst du, ohne es erklären zu können, etwa beim Fahrradfahren.
 

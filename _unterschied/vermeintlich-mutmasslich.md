@@ -32,6 +32,6 @@ verwandt: ["anscheinend-scheinbar", "fraglich-fragwuerdig", "plausibel-schluessi
 app: "„mutmaßlich“ und „vermeintlich“"
 ---
 
-In Berichten über Straftaten ist der Unterschied heikel. Wer verdächtigt wird, ist der mutmaßliche Täter, bis ein Gericht entschieden hat. Schreibst du „vermeintlich“, sprichst du ihn frei.
+In Berichten über Straftaten ist der Unterschied heikel. Solange niemand rechtskräftig verurteilt ist, schreibst du höchstens „der mutmaßliche Täter“, und auch das nur bei handfesten Hinweisen. Neutraler ist „der Verdächtige“. Schreibst du dagegen „vermeintlich“, sagst du: Er war es nicht.
 
 Das dritte Wort in der Reihe ist „angeblich“. Damit gibst du nur weiter, was jemand behauptet, und gehst auf Abstand. Beim angeblichen Arzt sagt jemand, er sei Arzt, und du hast deine Zweifel.

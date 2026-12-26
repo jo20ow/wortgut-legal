@@ -13,17 +13,17 @@ woerter:
   - wort: "Reliabilität"
     kern: "Egal, wie oft man misst"
     text: "Das Instrument ist zuverlässig. Unter gleichen Bedingungen zeigt es denselben Wert."
-    beispiel: "Die Waage zeigt jeden Morgen dasselbe: hohe Reliabilität."
+    beispiel: "Derselbe Stein, zehnmal gewogen, zehnmal derselbe Wert: hohe Reliabilität."
   - wort: "Validität"
     kern: "Das Richtige gemessen"
     text: "Das Instrument erfasst das Gemeinte und nicht etwas, das sich bloß leicht zählen lässt."
     beispiel: "Der Test ordnet die Bewerber stets gleich. Ob er Eignung erfasst, ist die Frage der Validität."
 merk: "Wer misst? Objektivität. Wie stabil? Reliabilität. Was eigentlich? Validität."
 aufgaben:
-  - satz: "Dreimal gemessen, dreimal derselbe Wert: Das spricht für die ___ des Geräts, noch nicht für das richtige Ergebnis."
+  - satz: "Montag Stufe 3, Dienstag Stufe 8, obwohl sich nichts geändert hat: Dem Fragebogen fehlt es an ___."
     antwort: "Reliabilität"
-    optionen: ["Reliabilität", "Validität"]
-    warum: "Bei Wiederholung kommt dasselbe heraus."
+    optionen: ["Reliabilität", "Objektivität"]
+    warum: "Bei Wiederholung kommt jedes Mal etwas anderes heraus."
   - satz: "Egal, welche Lehrerin den Test auswertet, die Punktzahl ist dieselbe. Das spricht für seine ___."
     antwort: "Objektivität"
     optionen: ["Objektivität", "Validität"]

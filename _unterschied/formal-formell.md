@@ -9,7 +9,7 @@ woerter:
   - wort: "formal"
     kern: "Die Form, nicht der Inhalt"
     text: "Es geht um Aufbau, Frist, Regeln und Äußeres. Was drinsteht, bleibt außen vor."
-    beispiel: "Formal war die Kündigung tadellos: Frist gewahrt, Unterschrift echt. Begründet war sie mit keinem Wort."
+    beispiel: "Formal war der Antrag tadellos: Frist gewahrt, jedes Feld ausgefüllt. Überzeugt hat er niemanden."
   - wort: "formell"
     kern: "Förmlich, nach den Umgangsformen"
     text: "Es geht um Ton, Kleidung und offizielle Wege. Das Gegenteil ist locker."

@@ -8,19 +8,19 @@ kurz: "„Ambiguität“ ist Mehrdeutigkeit: Etwas lässt sich verschieden verst
 woerter:
   - wort: "Ambiguität"
     kern: "Mehrere Lesarten"
-    text: "Ein Satz, ein Bild oder eine Geste lässt mehr als eine Deutung zu, und keine setzt sich durch."
+    text: "Ein Satz, ein Bild oder eine Geste lässt mehr als eine Deutung zu."
     beispiel: "Die Ambiguität des Romanschlusses löst sich auch beim dritten Lesen nicht auf."
   - wort: "Ambivalenz"
     kern: "Zwei Gefühle zugleich"
     text: "Dieselbe Sache zieht dich an und stößt dich ab."
-    beispiel: "Sie freute sich auf die neue Stadt und weinte um die alte. Ihre Ambivalenz war echt."
+    beispiel: "Sie wollte den Umzug und fürchtete ihn. Ihre Ambivalenz war ihr anzumerken."
 merk: "Ambiguität steckt im Text, Ambivalenz in dir."
 aufgaben:
   - satz: "Der Vertragstext war ___: Beide Seiten lasen etwas anderes heraus."
     antwort: "ambig"
     optionen: ["ambig", "ambivalent"]
     warum: "Der Text lässt zwei Lesarten zu."
-  - satz: "Er will die Beförderung und fürchtet sie zugleich. Seine Haltung ist ___."
+  - satz: "Er liebt seine Heimatstadt und hält es dort keine drei Tage aus. Sein Verhältnis zu ihr ist ___."
     antwort: "ambivalent"
     optionen: ["ambig", "ambivalent"]
     warum: "Zwei gegensätzliche Gefühle gelten derselben Sache."

@@ -8,7 +8,7 @@ kurz: "„Effektiv“ fragt, ob etwas wirkt. „Effizient“ fragt, wie viel Auf
 woerter:
   - wort: "effektiv"
     kern: "Es wirkt"
-    text: "Das Wort misst nur das Ergebnis. Was es gekostet hat, spielt keine Rolle."
+    text: "Das Wort misst das Ergebnis. Was es gekostet hat, bleibt offen."
     beispiel: "Das Medikament ist gegen Migräne hoch effektiv, trotz Nebenwirkungen."
   - wort: "effizient"
     kern: "Viel Wirkung für wenig Aufwand"
@@ -31,6 +31,6 @@ aufgaben:
 verwandt: ["zweck-ziel", "strategisch-taktisch", "konsequent-konsistent"]
 ---
 
-Beides kann getrennt auftreten. Du kannst sehr effizient arbeiten und trotzdem am falschen Thema sitzen: schnell viel erledigt, nur nicht das, worauf es ankam. Eine bekannte Faustregel aus der Managementlehre sagt es so: Effektiv heißt, die richtigen Dinge zu tun. Effizient heißt, die Dinge richtig zu tun.
+Beides kann getrennt auftreten. Du kannst sehr effizient arbeiten und trotzdem am falschen Thema sitzen: schnell viel erledigt, nur nicht das, worauf es ankam. Eine bekannte Faustregel aus der Managementlehre sagt es so: Effektiv heißt, die richtigen Dinge zu tun. Effizient heißt, die Dinge richtig zu tun. Im Alltag steht „effektiv“ oft auch dort, wo „effizient“ genauer wäre.
 
 „Effektiv“ hat noch eine zweite Bedeutung, nämlich „tatsächlich“. So sind der effektive Jahreszins und die effektive Arbeitszeit gemeint. Mit Wirkung hat das nichts zu tun.

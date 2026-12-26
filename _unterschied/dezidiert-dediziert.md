@@ -31,6 +31,6 @@ aufgaben:
 verwandt: ["explizit-implizit", "formal-formell", "autoritaer-autoritativ-autokratisch"]
 ---
 
-Der Fehler läuft fast immer in eine Richtung: Jemand schreibt „dediziert“ und meint „ausdrücklich“ oder „gezielt“. Eine dezidierte Meinung gibt es, eine dedizierte nicht.
+Verwechselt wird in beide Richtungen. Eine dezidierte Meinung gibt es, eine dedizierte nicht. Einen dedizierten Server gibt es, ein dezidierter wäre einer mit festen Ansichten.
 
 Wenn du unsicher bist, nimm das deutsche Wort. „Entschieden“ ersetzt das eine, „eigens dafür“ das andere, und beide versteht jeder.

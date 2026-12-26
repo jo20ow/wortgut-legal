@@ -8,7 +8,7 @@ kurz: "Das „Ziel“ ist, was du erreichen willst. Der „Zweck“ ist, wozu et
 woerter:
   - wort: "Ziel"
     kern: "Wohin?"
-    text: "Ein Zustand, den du erreichst oder verfehlst. Danach ist es erledigt."
+    text: "Ein Zustand, den du erreichst oder verfehlst."
     beispiel: "Das Ziel ist, bis Mai tausend Mitglieder zu haben."
   - wort: "Zweck"
     kern: "Wozu?"
@@ -24,13 +24,15 @@ aufgaben:
     antwort: "Das Ziel"
     optionen: ["Der Zweck", "Das Ziel"]
     warum: "Am Jahresende lässt sich ablesen, ob es erreicht ist."
-  - satz: "___ heiligt die Mittel, sagen manche."
-    antwort: "Der Zweck"
-    optionen: ["Der Zweck", "Das Ziel"]
-    warum: "So lautet die Redewendung: Das Wozu soll das Wie rechtfertigen."
+  - satz: "Ein Dosenöffner hat ___, aber keinen Willen."
+    antwort: "einen Zweck"
+    optionen: ["einen Zweck", "ein Ziel"]
+    warum: "Er dient zu etwas, erreichen will er nichts."
 verwandt: ["motiv-motivation", "strategisch-taktisch", "effizient-effektiv"]
 ---
 
-Ein Ziel hat ein Ende, ein Zweck bleibt. Ein Verein kann das Ziel haben, bis Mai ein neues Becken zu bauen, und den Zweck, dass Kinder schwimmen lernen. Steht das Becken, ist das Ziel erreicht, der Zweck gilt weiter.
+Ein Ziel kannst du meist abhaken, ein Zweck bleibt. Ein Verein kann das Ziel haben, bis Mai ein neues Becken zu bauen, und den Zweck, dass Kinder schwimmen lernen. Steht das Becken, ist das Ziel erreicht, der Zweck gilt weiter.
 
 Dinge haben Zwecke, aber keine Ziele. Ein Hammer will nirgendwohin. In Projektanträgen hilft deshalb diese Reihenfolge: erst der Zweck, dann das Ziel, dann die Maßnahme.
+
+Im Alltag überschneiden sich die Wörter. In „Der Zweck heiligt die Mittel“ meint „Zweck“ fast dasselbe wie „Ziel“.

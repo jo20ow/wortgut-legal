@@ -9,7 +9,7 @@ woerter:
   - wort: "Hypothese"
     kern: "Sie wird geprüft"
     text: "Vorher steht fest, welches Ergebnis sie umwerfen würde."
-    beispiel: "Die Hypothese hielt zwei Jahre, dann widerlegte sie eine einzige Messung."
+    beispiel: "Zwei Jahre hielt sich die Hypothese, dann wurde sie durch neue Messungen widerlegt."
   - wort: "These"
     kern: "Sie wird verteidigt"
     text: "Jemand vertritt sie und begründet sie gegen Einwände."
@@ -38,6 +38,6 @@ app: "„Hypothese“, „These“ und „Annahme“"
 
 Frag dich, woran der Satz scheitern könnte. Eine Hypothese scheitert an Messwerten, eine These am besseren Argument. Eine Annahme scheitert gar nicht, solange du sie nur zum Weiterdenken brauchst.
 
-Für Abschlussarbeiten heißt das: Hypothesen gehören in empirische Arbeiten, Thesen in argumentierende. Annahmen legst du in beiden offen, damit man weiß, worauf alles ruht.
+Für Abschlussarbeiten heißt das: Hypothesen gehören vor allem in quantitative Arbeiten, Thesen in argumentierende. Annahmen legst du in beiden offen, damit man weiß, worauf alles ruht.
 
 Im Alltag sagt man oft „These“ zu jeder Vermutung. In einer wissenschaftlichen Arbeit fällt das auf.

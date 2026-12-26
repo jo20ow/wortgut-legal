@@ -8,7 +8,7 @@ kurz: "Eine „Methode“ ist ein einzelnes Verfahren. Die „Methodik“ ist da
 woerter:
   - wort: "Methode"
     kern: "Ein einzelnes Verfahren"
-    text: "Interview, Experiment, Umfrage: Jede davon kannst du für sich beschreiben."
+    text: "Interview, Experiment, Umfrage: Jedes dieser Verfahren kannst du für sich beschreiben."
     beispiel: "Das Interview ist eine Methode der Sozialforschung."
   - wort: "Methodik"
     kern: "Das geordnete Ganze"
@@ -20,7 +20,7 @@ aufgaben:
     antwort: "Methode"
     optionen: ["Methode", "Methodik"]
     warum: "Gefragt ist nach einem einzelnen Verfahren."
-  - satz: "Stichprobe, Fragebogen, Auswertung: Das Kapitel zur ___ beschreibt das gesamte Vorgehen."
+  - satz: "Nicht ein einzelnes Verfahren steht in der Kritik, sondern der ganze Aufbau der Studie: ihre ___."
     antwort: "Methodik"
     optionen: ["Methode", "Methodik"]
     warum: "Hier geht es um das Zusammenspiel."

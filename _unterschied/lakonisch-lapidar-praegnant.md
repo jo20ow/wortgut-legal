@@ -24,10 +24,10 @@ aufgaben:
     antwort: "lapidar"
     optionen: ["lapidar", "prägnant"]
     warum: "Die Sache ist ihr gleichgültig."
-  - satz: "Zwei Zeilen, und jeder wusste, was zu tun war: eine ___ Anweisung."
+  - satz: "Kurz, genau und vollständig: Das war eine ___ Zusammenfassung."
     antwort: "prägnante"
     optionen: ["lakonische", "lapidare", "prägnante"]
-    warum: "Kurz und trotzdem vollständig."
+    warum: "Nur „prägnant“ verspricht, dass nichts fehlt."
   - satz: "Das Dach war weg, das Auto auch. „Frische Luft haben wir jetzt“, meinte er ___."
     antwort: "lakonisch"
     optionen: ["lakonisch", "prägnant"]

@@ -16,14 +16,14 @@ woerter:
     beispiel: "Der Tippfehler im Titel war so offensichtlich, dass ihn jeder sofort sah."
 merk: "Offenbar: Ich schließe es. Offensichtlich: Man sieht es."
 aufgaben:
-  - satz: "Genau weiß ich es nicht, aber sie hat ___ gekündigt."
+  - satz: "Du willst höflich bleiben: „Du hast die Mail ___ nicht gelesen.“"
     antwort: "offenbar"
     optionen: ["offenbar", "offensichtlich"]
-    warum: "Du lässt eine Unsicherheit offen, das passt nur zu „offenbar“."
-  - satz: "Das ist kein ___ Fehler, man findet ihn nur mit der Lupe."
-    antwort: "offensichtlicher"
-    optionen: ["offenbarer", "offensichtlicher"]
-    warum: "Es geht darum, ob man ihn gleich sieht."
+    warum: "„Offenbar“ lässt Platz für eine Erklärung, „offensichtlich“ klingt nach Vorwurf."
+  - satz: "Der Trick war so ___, dass selbst die Kinder lachten."
+    antwort: "offensichtlich"
+    optionen: ["offenbar", "offensichtlich"]
+    warum: "Alle durchschauten ihn sofort."
   - satz: "Der Riss in der Scheibe war so ___, dass niemand danach fragen musste."
     antwort: "offensichtlich"
     optionen: ["offenbar", "offensichtlich"]
@@ -34,3 +34,5 @@ verwandt: ["anscheinend-scheinbar", "vermeintlich-mutmasslich", "explizit-impliz
 Die beiden liegen nah beieinander, und als Adverb werden sie oft gleich verwendet. Was sie trennt, ist die Sicherheit, mit der du auftrittst.
 
 Das hört man vor allem in Vorwürfen. „Du hast die Mail offensichtlich nicht gelesen“ lässt keinen Ausweg. „Du hast die Mail offenbar nicht gelesen“ lässt Platz für eine Erklärung. Wenn du es dir mit jemandem nicht verderben willst, nimm „offenbar“.
+
+Vor einem Substantiv verschwindet der Unterschied: Ein offenbarer Irrtum ist ein offensichtlicher Irrtum.
