@@ -28,7 +28,7 @@ Wortgut ist für deutsche Muttersprachler — kein Sprachkurs. Es macht deinen W
 
 [**Zum Wortschatz-Test**](/test/): zwölf Sätze, mehrere Wörter passen, eines trifft.
 
-Zu 30 ähnlichen Wörtern findest du hier die kurze Antwort, Beispiele und eine kleine Übung:
+Zu 50 ähnlichen Wortpaaren findest du hier die kurze Antwort, Beispiele und eine kleine Übung:
 
 - [Anscheinend oder scheinbar?](/unterschied/anscheinend-scheinbar/)
 - [Kohärent, konsistent oder stringent?](/unterschied/kohaerent-konsistent-stringent/)
