@@ -16,10 +16,10 @@ woerter:
     beispiel: "Die Vernunft siegte: Er ließ das Auto stehen und nahm den Zug."
 merk: "Der Verstand weiß, dass die dritte Portion zu viel ist. Die Vernunft lässt sie stehen."
 aufgaben:
-  - satz: "Endlich nahm er ___ an und ging zum Arzt."
+  - satz: "Mit Fieber lief er den Marathon mit, gegen jede ___."
     antwort: "Vernunft"
     optionen: ["Vernunft", "Verstand"]
-    warum: "„Vernunft annehmen“ heißt: endlich das Kluge tun."
+    warum: "„Gegen jede Vernunft“ heißt: obwohl klar war, dass es unklug ist."
   - satz: "Bei dem Sturm aufs Dach? Bist du noch bei ___?"
     antwort: "Verstand"
     optionen: ["Vernunft", "Verstand"]
@@ -31,6 +31,6 @@ aufgaben:
 verwandt: ["ethik-moral", "rational-rationell", "deduktiv-induktiv"]
 ---
 
-Bei den Adjektiven ist der Abstand noch größer. „Vernünftig“ ist, wer klug und maßvoll handelt. „Verständig“ ist, wer etwas einsieht, und „verständlich“ ist, was sich leicht begreifen lässt.
+Bei den Adjektiven rücken die Wörter zusammen. „Vernünftig“ und „verständig“ heißen beide ungefähr: einsichtig und besonnen. „Verständlich“ ist etwas anderes, nämlich was sich leicht begreifen lässt.
 
 In der Philosophie Immanuel Kants haben beide Wörter feste Rollen. Der Verstand ordnet mit Begriffen, was wir sehen und hören. Die Vernunft will darüber hinaus und fragt nach dem Ganzen, etwa nach Freiheit oder Gott. Seine „Kritik der reinen Vernunft“ untersucht, wie weit sie dabei kommt.

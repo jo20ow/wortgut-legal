@@ -24,7 +24,7 @@ aufgaben:
     antwort: "Moral"
     optionen: ["Ethik", "Moral"]
     warum: "So heißt die Lehre, die man aus einer Geschichte zieht."
-  - satz: "„Abschreiben ist gemein.“ Das gehört zur ___ jeder Schulklasse."
+  - satz: "„Petzen ist gemein.“ Das gehört zur ___ fast jeder Schulklasse."
     antwort: "Moral"
     optionen: ["Ethik", "Moral"]
     warum: "Es ist eine gelebte Regel, keine Untersuchung."
@@ -32,6 +32,8 @@ verwandt: ["vernunft-verstand", "legal-legitim", "diskurs-debatte-diskussion"]
 ---
 
 Im Alltag gehen „unmoralisch“ und „unethisch“ durcheinander. Einen Unterschied hört man trotzdem: „Unethisch“ sagt man eher bei Berufen und Verfahren, etwa bei einem Tierversuch. „Unmoralisch“ zielt eher auf das persönliche Verhalten.
+
+Manchmal meint „Ethik“ auch die Grundsätze selbst, etwa in „Berufsethik“ oder „christliche Ethik“.
 
 „Moral“ hat außerdem einen Beigeschmack, den „Ethik“ nicht hat. Wer moralisiert, erhebt den Zeigefinger.
 

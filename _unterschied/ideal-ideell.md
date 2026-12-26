@@ -4,7 +4,7 @@ description: "„Ideal“ heißt vollkommen passend, „ideell“ heißt geistig
 h1: "Ideal oder ideell?"
 teaser: "Perfekt oder nicht materiell."
 gruppe: "Klassische Verwechslungen"
-kurz: "„Ideal“ heißt: besser geht es nicht. „Ideell“ heißt: Es geht um Ideen und Werte, nicht um Geld oder Dinge."
+kurz: "„Ideal“ heißt: Besser geht es nicht. „Ideell“ heißt: Es geht um Ideen und Werte, nicht um Geld oder Dinge."
 woerter:
   - wort: "ideal"
     kern: "Genau richtig"

@@ -4,7 +4,7 @@ description: "Ein Klischee ist abgegriffen, ein Stereotyp ein Bild von einer Gru
 h1: "Klischee, Stereotyp oder Vorurteil?"
 teaser: "Abgegriffen, verallgemeinert oder verurteilt."
 gruppe: "Gefühl und Haltung"
-kurz: "Ein „Klischee“ ist eine abgegriffene Vorstellung. Ein „Stereotyp“ ist ein festes Bild von einer ganzen Gruppe. Ein „Vorurteil“ ist ein Urteil über jemanden, den man nicht kennt."
+kurz: "Ein „Klischee“ ist eine abgegriffene Vorstellung. Ein „Stereotyp“ ist ein festes Bild von einer ganzen Gruppe. Ein „Vorurteil“ ist eine ungeprüfte, meist schlechte Meinung über Menschen oder Dinge."
 woerter:
   - wort: "Klischee"
     kern: "Tausendmal gesehen"
@@ -15,8 +15,8 @@ woerter:
     text: "Viele teilen dieselbe Vorstellung von einer Gruppe. Sie kann auch freundlich gemeint sein."
     beispiel: "Das Stereotyp vom sparsamen Schwaben kennt man sogar im Norden."
   - wort: "Vorurteil"
-    kern: "Verurteilt vor dem Kennenlernen"
-    text: "Aus dem Bild wird eine Meinung über einen Menschen, meist eine schlechte. Geprüft hat sie niemand."
+    kern: "Beurteilt vor dem Kennenlernen"
+    text: "Aus dem Bild wird ein Urteil, meist ein schlechtes. Geprüft hat es niemand."
     beispiel: "Gegen das Vorurteil, Quereinsteiger könnten nichts, kämpfte sie monatelang an."
 merk: "Das Klischee langweilt. Das Stereotyp vereinfacht. Das Vorurteil verletzt."
 aufgaben:
@@ -35,7 +35,7 @@ aufgaben:
 verwandt: ["neid-eifersucht-missgunst", "toleranz-akzeptanz", "vermeintlich-mutmasslich"]
 ---
 
-Die drei hängen oft zusammen. „Junge Leute sind unzuverlässig“ ist ein Stereotyp. Wer deshalb erwartet, dass die neue Kollegin zu spät kommt, hat ein Vorurteil. Wer sie deshalb nicht einstellt, diskriminiert sie.
+Die drei hängen oft zusammen. „Junge Leute sind unzuverlässig“ ist ein Stereotyp. Wer deshalb erwartet, dass die junge Bewerberin zu spät kommt, hat ein Vorurteil. Wer sie deshalb nicht einstellt, diskriminiert sie.
 
 Auch freundliche Stereotype können stören. „Frauen sind einfühlsam“ klingt nett und legt trotzdem alle auf eine Rolle fest.
 

@@ -13,8 +13,8 @@ woerter:
   - wort: "Parodie"
     kern: "Sie macht etwas nach"
     text: "Du musst das Vorbild kennen. Der Witz entsteht, weil alles stimmt und doch verrutscht ist."
-    beispiel: "Seine Parodie auf den Wetterbericht hatte jede Handbewegung, nur ging es um die Laune des Chefs."
-merk: "Die Satire fragt: Was läuft hier falsch? Die Parodie fragt: Erkennst du, wen ich meine?"
+    beispiel: "In seiner Parodie auf den Wetterbericht stimmte jede Handbewegung, nur ging es um die Laune des Chefs."
+merk: "Die Satire fragt: Was läuft hier falsch? Die Parodie fragt: Erkennst du das Vorbild?"
 aufgaben:
   - satz: "Gleiche Melodie, gleicher Reim, nur geht es jetzt um einen Staubsauger: eine ___ auf den Schlager von 1982."
     antwort: "Parodie"
@@ -35,4 +35,4 @@ Beides kann zusammenkommen. Wer eine Regierungserklärung parodiert, um die Regi
 
 Die „Persiflage“ ist mit der Parodie verwandt. Sie ahmt ebenfalls nach, spottet aber feiner und meist über eine Haltung oder einen Stil, zum Beispiel über den Ton in Weinbeschreibungen.
 
-„Ironie“ ist keine Gattung, sondern ein Mittel: Du sagst das Gegenteil von dem, was du meinst. Satire arbeitet oft damit, muss es aber nicht.
+„Ironie“ ist keine Gattung, sondern ein Mittel: Du sagst etwas anderes, als du meinst, oft das Gegenteil. Satire arbeitet oft damit, muss es aber nicht.

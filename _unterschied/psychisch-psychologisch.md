@@ -33,4 +33,4 @@ verwandt: ["technisch-technologisch", "rational-rationell", "ideal-ideell"]
 
 Die Endung „-logisch“ hilft: Sie weist auf eine Lehre hin, wie bei „biologisch“ oder „soziologisch“. „Psychologische Probleme“ sagt man im Alltag oft. Genau genommen wären das Probleme des Fachs, gemeint sind psychische.
 
-„Psychologisch“ kann außerdem geschickt heißen. „Das war psychologisch klug“ bedeutet: Jemand wusste, wie Menschen reagieren.
+„Psychologisch“ kann umgangssprachlich auch geschickt heißen. „Das war nicht sehr psychologisch von dir“ bedeutet: Du hast nicht bedacht, wie Menschen reagieren.

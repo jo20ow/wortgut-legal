@@ -20,10 +20,10 @@ aufgaben:
     antwort: "technischen"
     optionen: ["technischen", "technologischen"]
     warum: "Ein Gerät ist kaputt."
-  - satz: "Das Labor verkauft keine Geräte, sondern sein Verfahren. Sein ___ Vorsprung beträgt Jahre."
+  - satz: "Das Land will bei Chips nicht länger von fremdem Wissen abhängen und strebt nach ___ Souveränität."
     antwort: "technologischer"
     optionen: ["technischer", "technologischer"]
-    warum: "Der Vorsprung liegt im Wissen, wie man etwas herstellt."
+    warum: "Es geht darum, die Verfahren selbst zu beherrschen. „Technologische Souveränität“ ist ein fester Ausdruck."
   - satz: "___ ist ihr Klavierspiel perfekt, nur berührt es niemanden."
     antwort: "Technisch"
     optionen: ["Technisch", "Technologisch"]
@@ -33,4 +33,4 @@ verwandt: ["psychisch-psychologisch", "methode-methodik", "effizient-effektiv"]
 
 Im Englischen heißt „technology“ oft einfach Technik. Von dort kommt die Mode, jedes Gerät eine „Technologie“ zu nennen. Auf Deutsch reicht fast immer „Technik“, und meistens passt „technisch“.
 
-Wenn du unsicher bist, frag dich, ob du es reparieren könntest. Reparieren lässt sich nur Technisches.
+Wenn du unsicher bist, frag dich, worum es geht. Um ein Gerät oder die Ausführung? Dann „technisch“. Um das Wissen, wie man etwas herstellt? Dann „technologisch“.

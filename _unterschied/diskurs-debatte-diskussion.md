@@ -28,13 +28,13 @@ aufgaben:
     antwort: "einer Diskussion"
     optionen: ["einer Diskussion", "einem Diskurs"]
     warum: "Hier reden ein paar Leute kurz über eine Frage."
-  - satz: "Ihr Buch verfolgt ___ über Arbeit seit 1900, von der Sonntagspredigt bis zur Talkshow."
-    antwort: "den Diskurs"
-    optionen: ["den Diskurs", "die Diskussion"]
-    warum: "Gemeint ist, wie eine Gesellschaft über lange Zeit davon spricht."
+  - satz: "Wie nennt die Soziologie alles, was eine Gesellschaft über lange Zeit zu einem Thema sagt und schreibt? ___."
+    antwort: "Diskurs"
+    optionen: ["Diskurs", "Debatte", "Diskussion"]
+    warum: "Das ist mehr als ein einzelnes Gespräch. Bücher, Reden und Talkshows gehören alle dazu."
 verwandt: ["hypothese-these-annahme", "methode-methodik", "ethik-moral"]
 ---
 
-„Diskurs“ ist kein feineres Wort für „Gespräch“. „Wir hatten einen Diskurs über den Urlaub“ klingt aufgeblasen, gemeint war eine Diskussion.
+Im Wörterbuch steht „Diskurs“ auch schlicht für eine Erörterung. „Wir hatten einen Diskurs über den Urlaub“ klingt heute trotzdem aufgeblasen, „Diskussion“ genügt.
 
-In Geistes- und Sozialwissenschaften ist „Diskurs“ ein Fachwort, und es kommt darauf an, auf wen du dich berufst. Bei Jürgen Habermas ist es ein Gespräch, in dem das bessere Argument zählen soll. Bei Michel Foucault sind es die Regeln, die bestimmen, was in einer Zeit überhaupt gesagt werden kann. In einer Hausarbeit solltest du sagen, welchen Begriff du meinst.
+In Geistes- und Sozialwissenschaften ist „Diskurs“ ein Fachwort, und es kommt darauf an, auf wen du dich berufst. Bei Jürgen Habermas ist es ein Gespräch, in dem das bessere Argument zählen soll. Bei Michel Foucault ist es ein Sprechen und Schreiben, das Regeln folgt. Sie bestimmen, was in einer Zeit überhaupt gesagt werden kann. In einer Hausarbeit solltest du sagen, welchen Begriff du meinst.

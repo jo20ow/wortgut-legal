@@ -23,7 +23,7 @@ aufgaben:
   - satz: "„Der Prüfer war ein Eisblock.“ Dieser Satz enthält eine ___."
     antwort: "Metapher"
     optionen: ["Metapher", "Allegorie"]
-    warum: "Ein Wort aus der Kälte wird auf einen Menschen übertragen."
+    warum: "Ein Wort für gefrorenes Wasser wird auf einen Menschen übertragen."
   - satz: "Ein Gerippe mit Sense und Stundenglas ist eine ___ des Todes."
     antwort: "Allegorie"
     optionen: ["Metapher", "Allegorie"]

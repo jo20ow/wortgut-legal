@@ -31,6 +31,6 @@ aufgaben:
 verwandt: ["effizient-effektiv", "vernunft-verstand", "ideal-ideell"]
 ---
 
-„Rationalisieren“ gehört, anders als es klingt, meist zu „rationell“: Ein Betrieb rationalisiert, wenn er Abläufe verschlankt, oft auf Kosten von Stellen. In der Psychologie heißt „rationalisieren“ etwas anderes, nämlich ein Verhalten im Nachhinein vernünftig begründen.
+„Rationalisieren“ klingt nach „rational“, gehört aber meist zu „rationell“: Ein Betrieb rationalisiert, wenn er Abläufe verschlankt, oft auf Kosten von Stellen. In der Psychologie heißt „rationalisieren“ etwas anderes, nämlich ein Verhalten im Nachhinein vernünftig begründen.
 
-In der Mathematik gibt es nur rationale Zahlen. Der Name kommt vom lateinischen „ratio“ in der Bedeutung Verhältnis: Man kann sie als Bruch schreiben.
+In der Mathematik heißt es immer „rationale Zahlen“, nie „rationelle“. Der Name kommt vom lateinischen „ratio“ in der Bedeutung Verhältnis: Man kann sie als Bruch aus ganzen Zahlen schreiben.

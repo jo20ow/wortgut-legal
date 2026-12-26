@@ -23,7 +23,7 @@ aufgaben:
   - satz: "Die Spülmaschine war nur der ___ für den Streit, gekriselt hatte es seit Jahren."
     antwort: "Anlass"
     optionen: ["Anlass", "Grund"]
-    warum: "Sie hat den Streit ausgelöst, nicht verursacht."
+    warum: "Sie hat den Streit nur ausgelöst. Der eigentliche Grund lag tiefer."
   - satz: "Als ___ des Stromausfalls fanden die Techniker einen durchgebissenen Draht."
     antwort: "Ursache"
     optionen: ["Ursache", "Anlass"]
@@ -39,4 +39,4 @@ verwandt: ["kausalitaet-korrelation", "motiv-motivation", "zweck-ziel"]
 
 Andersherum geht es nicht. Für eine Entscheidung hat man Gründe, keine Ursachen. „Die Ursache meiner Kündigung“ klingt, als wäre sie dir passiert.
 
-„Anlass“ kann außerdem eine Gelegenheit sein: ein festlicher Anlass, aus gegebenem Anlass. Mit Auslösen hat das nur noch wenig zu tun.
+„Anlass“ kann außerdem eine Gelegenheit sein: ein festlicher Anlass, ein besonderer Anlass. Mit Auslösen hat das nur noch wenig zu tun.

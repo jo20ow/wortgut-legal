@@ -8,7 +8,7 @@ kurz: "„Resistenz“ heißt: Etwas kann dir nichts anhaben. „Resilienz“ he
 woerter:
   - wort: "Resistenz"
     kern: "Es prallt ab"
-    text: "Ein Angriff bleibt ohne Wirkung. Das Wort ist in Medizin, Biologie und Technik zu Hause."
+    text: "Ein Angriff bleibt ganz oder weitgehend ohne Wirkung. Das Wort ist in Medizin, Biologie und Technik zu Hause."
     beispiel: "Die Resistenz des Keims macht drei von vier Antibiotika nutzlos."
   - wort: "Resilienz"
     kern: "Man kommt wieder hoch"

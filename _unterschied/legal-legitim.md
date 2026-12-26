@@ -31,6 +31,6 @@ aufgaben:
 verwandt: ["autoritaer-autoritativ-autokratisch", "ethik-moral", "fraglich-fragwuerdig"]
 ---
 
-Die beiden Wörter können auseinanderfallen. Ein Steuertrick kann legal sein und trotzdem empören. Umgekehrt halten manche einen Sitzstreik für legitim, obwohl er gegen Vorschriften verstößt. Wer dann nur sagt „Das war legal“, hat die eigentliche Kritik nicht beantwortet.
+Die beiden Wörter können auseinanderfallen. Ein Steuertrick kann legal sein und trotzdem empören. Wer dann nur sagt: „Das war legal“, hat die eigentliche Kritik nicht beantwortet. Umgekehrt halten manche einen Sitzstreik für legitim, obwohl er gegen Vorschriften verstößt.
 
 „Legitim“ hat noch eine ältere Bedeutung: rechtmäßig im Sinn von anerkannt. So spricht man von der legitimen Regierung oder vom legitimen Erben. Die Substantive heißen „Legalität“ und „Legitimität“.

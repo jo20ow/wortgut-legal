@@ -24,10 +24,10 @@ aufgaben:
     antwort: "Epochen"
     optionen: ["Epochen", "Ären"]
     warum: "Das sind große Abschnitte der Kunstgeschichte."
-  - satz: "Mit der letzten Dampflok ging 1977 im westdeutschen Bahnverkehr eine ___ zu Ende."
-    antwort: "Ära"
+  - satz: "Im Deutschunterricht kommt die Romantik als ___ der Literaturgeschichte vor."
+    antwort: "Epoche"
     optionen: ["Epoche", "Ära"]
-    warum: "Eine Technik hat diese Zeit geprägt."
+    warum: "Sie ist ein Abschnitt der Geschichte mit eigenem Gepräge."
 verwandt: ["gleichzeitig-zeitgleich", "technisch-technologisch", "trivial-banal-profan"]
 ---
 
